@@ -1,4 +1,5 @@
 import { useState, useEffect, Suspense, lazy } from "react";
+// memek
 import {
   BrowserRouter as Router,
   Routes,
