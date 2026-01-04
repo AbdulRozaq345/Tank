@@ -1,7 +1,4 @@
-// tytd
 import { useState, useEffect, Suspense, lazy } from "react";
-// memek
-// patan ganteng banget ambatukammmm
 import {
   BrowserRouter as Router,
   Routes,
