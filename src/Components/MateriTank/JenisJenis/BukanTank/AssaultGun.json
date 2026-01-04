@@ -1,0 +1,48 @@
+﻿{
+  "title": "",
+  "pengenalan": "",
+  "karakteristik": "",
+  "sejarah": "",
+  "jenis_tanks": [
+    {
+      "id": 1,
+      "judul": "",
+      "negara": "",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 2,
+      "judul": "",
+      "negara": "",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 3,
+      "judul": "",
+      "negara": "",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    }
+  ],
+  "referensi": ["", "", ""],
+  "card_tank": {
+    "judul": "",
+    "gambar": "",
+    "keterangan_gambar": "",
+    "kelas": "",
+    "peran": "",
+    "senjata_utama": "",
+    "perlindungan": ""
+  }
+}

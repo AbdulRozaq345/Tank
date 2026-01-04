@@ -1,0 +1,9 @@
+@import "tailwindcss";
+:root {
+  font-family: "Merriweather", Avenir, Helvetica, Arial, sans-serif;
+  color: #3b2a1a;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

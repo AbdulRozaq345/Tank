@@ -1,0 +1,154 @@
+{
+  "Tankette": {
+    "pendahuluan": "",
+    "karakteristik": "",
+    "sejarah": "",
+    "jenis_jenis": "",
+    "referensi": "",
+    "tank_id": 1
+  },
+  "Light_Tank": {
+    "pendahuluan": "",
+    "karakteristik": "",
+    "sejarah": "",
+    "jenis_jenis": "",
+    "referensi": "",
+    "tank_id": 2
+  },
+  "Medium_Tank": {
+    "pendahuluan": "",
+    "karakteristik": "",
+    "sejarah": "",
+    "jenis_jenis": "",
+    "referensi": "",
+    "tank_id": 3
+  },
+  "Cruiser_Tank": {
+    "pendahuluan": "",
+    "karakteristik": "",
+    "sejarah": "",
+    "jenis_jenis": "",
+    "referensi": "",
+    "tank_id": 4
+  },
+  "Infantry_Tank": {
+    "pendahuluan": "",
+    "karakteristik": "",
+    "sejarah": "",
+    "jenis_jenis": "",
+    "referensi": "",
+    "tank_id": 5
+  },
+  "Heavy_Tank": {
+    "pendahuluan": "",
+    "karakteristik": "",
+    "sejarah": "",
+    "jenis_jenis": "",
+    "referensi": "",
+    "tank_id": 6
+  },
+  "Super_Heavy_Tank": {
+    "pendahuluan": "",
+    "karakteristik": "",
+    "sejarah": "",
+    "jenis_jenis": "",
+    "referensi": "",
+    "tank_id": 7
+  },
+  "Main_Battle_Tank": {
+    "pendahuluan": "",
+    "karakteristik": "",
+    "sejarah": "",
+    "jenis_jenis": "",
+    "referensi": "",
+    "tank_id": 8
+  },
+  "Amphibious_Tank": {
+    "pendahuluan": "",
+    "karakteristik": "",
+    "sejarah": "",
+    "jenis_jenis": "",
+    "referensi": "",
+    "tank_id": 9
+  },
+  "Airborne_Tank": {
+    "pendahuluan": "",
+    "karakteristik": "",
+    "sejarah": "",
+    "jenis_jenis": "",
+    "referensi": "",
+    "tank_id": 10
+  },
+  "Assault_Gun": {
+    "pendahuluan": "",
+    "karakteristik": "",
+    "sejarah": "",
+    "jenis_jenis": "",
+    "referensi": "",
+    "tank_id": 11
+  },
+  "Tank_Destroyer": {
+    "pendahuluan": "",
+    "karakteristik": "",
+    "sejarah": "",
+    "jenis_jenis": "",
+    "referensi": "",
+    "tank_id": 12
+  },
+  "SPA": {
+    "pendahuluan": "",
+    "karakteristik": "",
+    "sejarah": "",
+    "jenis_jenis": "",
+    "referensi": "",
+    "tank_id": 13
+  },
+  "SPAA": {
+    "pendahuluan": "",
+    "karakteristik": "",
+    "sejarah": "",
+    "jenis_jenis": "",
+    "referensi": "",
+    "tank_id": 14
+  },
+  "IFV": {
+    "pendahuluan": "",
+    "karakteristik": "",
+    "sejarah": "",
+    "jenis_jenis": "",
+    "referensi": "",
+    "tank_id": 15
+  },
+  "APC": {
+    "pendahuluan": "",
+    "karakteristik": "",
+    "sejarah": "",
+    "jenis_jenis": "",
+    "referensi": "",
+    "tank_id": 16
+  },
+  "MRAP": {
+    "pendahuluan": "",
+    "karakteristik": "",
+    "sejarah": "",
+    "jenis_jenis": "",
+    "referensi": "",
+    "tank_id": 17
+  },
+  "AAV": {
+    "pendahuluan": "",
+    "karakteristik": "",
+    "sejarah": "",
+    "jenis_jenis": "",
+    "referensi": "",
+    "tank_id": 18
+  },
+  "Armored_Car": {
+    "pendahuluan": "",
+    "karakteristik": "",
+    "sejarah": "",
+    "jenis_jenis": "",
+    "referensi": "",
+    "tank_id": 19
+  }
+}

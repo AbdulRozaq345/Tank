@@ -1,0 +1,267 @@
+{
+  "title": "Tankette",
+  "pengenalan": "Tankette, atau sering disebut tanket, merupakan istilah yang digunakan untuk menyebut kendaraan lapis baja berantai berukuran sangat kecil, dengan dimensi yang mendekati kendaraan sipil seperti mobil. Kendaraan ini dikembangkan dan digunakan terutama untuk mendukung infanteri ringan serta melaksanakan tugas pengintaian di medan pertempuran. Dengan ukuran yang ringkas dan bobot yang ringan, tankette dirancang untuk memberikan mobilitas tinggi, meskipun dengan tingkat perlindungan dan daya tembak yang terbatas dibandingkan tank tempur utama.",
+
+  "karakteristik": "Tankette merupakan kendaraan lapis baja berantai berukuran sangat kecil dengan bobot ringan, umumnya di bawah 6 ton, yang dirancang untuk mobilitas tinggi dan kemudahan produksi. Kendaraan ini biasanya diawaki oleh satu hingga dua personel, sehingga satu awak sering merangkap beberapa peran sekaligus, seperti pengemudi, komandan, dan penembak. Persenjataan utama tankette umumnya berupa senapan mesin, sehingga kemampuannya terbatas pada penindakan terhadap infanteri dan sasaran ringan, serta tidak dimaksudkan untuk menghadapi tank atau kendaraan lapis baja berat. Perlindungan lapis bajanya tergolong sangat tipis dan hanya efektif terhadap peluru ringan serta serpihan, membuatnya rentan terhadap senjata anti-tank. Dari sisi mobilitas, tankette memiliki kemampuan gerak yang cukup baik di jalan dan medan ringan, namun terbatas di medan berat akibat tenaga mesin dan sistem suspensi yang sederhana. Secara operasional, tankette digunakan untuk tugas pengintaian, patroli, penghubung antarunit, dan dukungan ringan bagi infanteri, tetapi tidak berperan sebagai unsur utama dalam pertempuran lapis baja.",
+
+  "sejarah": "Konsep tankette muncul pada periode pasca–Perang Dunia I, ketika banyak negara mulai mengevaluasi kembali penggunaan kendaraan lapis baja dalam skala besar. Pengalaman perang menunjukkan bahwa tank berat relatif mahal, lambat diproduksi, dan sulit dikerahkan secara massal. Dalam konteks tersebut, tankette dikembangkan sebagai solusi kendaraan lapis baja ringan yang murah, mudah diproduksi, dan dapat digunakan untuk mendukung infanteri serta tugas pengintaian.\n\nPerkembangan awal tankette paling menonjol terjadi di Britania Raya pada akhir 1920-an melalui desain Carden-Loyd. Model ini menjadi dasar bagi berbagai pengembangan di negara lain, baik melalui produksi lisensi maupun peniruan desain. Pada periode yang sama, beberapa negara Eropa dan Asia mulai mengadopsi konsep serupa dengan menyesuaikan kebutuhan doktrin militernya masing-masing.\n\nPada dekade 1930-an, tankette digunakan secara luas oleh berbagai angkatan darat, termasuk Italia, Jepang, Uni Soviet, dan Polandia. Kendaraan ini sering dimasukkan ke dalam unit infanteri sebagai unsur pendukung bergerak. Namun, pengalaman tempur awal—termasuk dalam konflik regional sebelum dan pada tahap awal Perang Dunia II—menunjukkan bahwa tankette memiliki keterbatasan serius dalam perlindungan dan daya tembak.\n\nMemasuki Perang Dunia II, meningkatnya efektivitas senjata anti-tank portabel dan senapan mesin berat menyebabkan tingkat kerugian tankette menjadi sangat tinggi. Akibatnya, banyak negara mulai mengurangi penggunaannya atau mengalihfungsikannya untuk tugas non-tempur langsung, seperti pengintaian terbatas, pelatihan, atau kendaraan utilitas. Setelah pertengahan perang, konsep tankette secara bertahap ditinggalkan dan digantikan oleh kendaraan lapis baja ringan yang lebih besar dan lebih terlindungi, seperti light tank dan armoured personnel carrier awal.\n\nDengan demikian, tankette menempati posisi historis sebagai tahap awal evolusi kendaraan lapis baja ringan, yang mencerminkan transisi doktrin militer dari eksperimen pasca–Perang Dunia I menuju sistem kendaraan tempur yang lebih matang pada era Perang Dunia II.",
+
+  "jenis_tanks": [
+    {
+      "id": 1,
+      "judul": "Carden-Loyd Mark VI",
+      "negara": "Britania Raya",
+      "gambar": ["Carden_Loyd_Mark_VI.jpg"],
+      "credits": [
+        "https://commons.wikimedia.org/wiki/File:Carden-Loyd_Mk.VI_Str%C3%A4ngn%C3%A4s_12.08.11_(3a).JPG"
+      ],
+      "deskripsi": "Carden-Loyd Mark VI merupakan tankette paling berpengaruh dan menjadi dasar pengembangan tankette di berbagai negara. Kendaraan ini dikembangkan pada akhir 1920-an oleh Carden-Loyd Tractors Ltd dan kemudian diproduksi oleh Vickers-Armstrong. Tankette ini diawaki oleh dua orang dan dipersenjatai dengan satu senapan mesin. Lapisan bajanya tipis dan hanya memberikan perlindungan terhadap peluru ringan. Carden-Loyd Mark VI digunakan terutama untuk pengintaian dan dukungan infanteri ringan, serta diekspor atau diproduksi lisensi oleh banyak negara.",
+      "spesifikasi": "Carden-Loyd Mark VI memiliki spesifikasi yang mencerminkan konsep kendaraan tempur sangat ringan pada masanya. Kendaraan ini diawaki oleh dua orang, yaitu pengemudi dan penembak, dengan konfigurasi internal yang sederhana. Persenjataan utamanya berupa satu pucuk senapan mesin, yang berfungsi untuk memberikan tembakan dukungan ringan. Bobotnya berkisar antara 1,5 hingga 2 ton, menjadikannya mudah digerakkan dan relatif lincah dibandingkan kendaraan lapis baja yang lebih besar. Carden-Loyd Mark VI digunakan pada akhir 1920-an hingga awal 1930-an, sesuai dengan kebutuhan militer saat itu akan kendaraan lapis baja kecil dan ringan.",
+      "prototype": false
+    },
+    {
+      "id": 2,
+      "judul": "T-27",
+      "negara": "Uni Soviet",
+      "gambar": ["T-27.jpg"],
+      "credits": [
+        "https://commons.wikimedia.org/wiki/File:T-27_Tankette_(37521535260).jpg"
+      ],
+      "deskripsi": "T-27 merupakan tankette buatan Uni Soviet yang dikembangkan pada awal 1930-an berdasarkan desain Carden-Loyd Mark VI yang dibeli melalui lisensi. Kendaraan ini diproduksi secara massal dan digunakan secara luas oleh Tentara Merah. T-27 digunakan untuk pengintaian, pengamanan wilayah, dan dukungan infanteri, terutama pada tahap awal modernisasi pasukan lapis baja Soviet.\n\nMeskipun jumlah produksinya besar, pengalaman operasional menunjukkan bahwa T-27 sangat rentan terhadap senjata anti-tank ringan, sehingga perannya mulai ditinggalkan sebelum Perang Dunia II mencapai puncaknya.",
+      "spesifikasi": "Tank T-27 memiliki spesifikasi yang mencerminkan konsep tankette ringan Uni Soviet pada awal perkembangannya. Kendaraan ini diawaki oleh dua orang, terdiri atas pengemudi dan penembak, dengan ruang internal yang sangat terbatas. Persenjataan utamanya berupa satu pucuk senapan mesin kaliber 7,62 mm yang digunakan untuk dukungan tembakan ringan terhadap infanteri. Bobot T-27 sekitar 2,7 ton, sehingga relatif ringan dan mudah digerakkan, meskipun perlindungan lapis bajanya sangat terbatas. Tankette ini digunakan pada periode awal hingga pertengahan 1930-an, terutama untuk peran pengintaian dan tugas pendukung non-garis depan.",
+      "prototype": false
+    },
+    {
+      "id": 3,
+      "judul": "CV-33 / L3/33",
+      "negara": "Italia",
+      "gambar": ["CV-33.jpg"],
+      "credits": [
+        "https://commons.wikimedia.org/wiki/File:CV-33_light_scout_tank_front-right_2016_Military_Museum_Beijing.jpg"
+      ],
+      "deskripsi": "CV-33, yang kemudian dikenal sebagai L3/33, merupakan tankette utama Angkatan Darat Italia pada periode antar-perang. Kendaraan ini dirancang untuk mendukung infanteri dan operasi kolonial. Varian lanjutannya, L3/35, memiliki peningkatan kecil pada persenjataan dan sistem mekanis. Tankette ini digunakan dalam berbagai konflik, termasuk di Ethiopia, Perang Saudara Spanyol, dan tahap awal Perang Dunia II. Pengalaman tempur menunjukkan bahwa kendaraan ini sangat terbatas dalam perlindungan dan daya tembak.",
+      "spesifikasi": "CV-33 memiliki spesifikasi yang mencerminkan desain tankette Italia pada masa antarperang. Kendaraan ini diawaki oleh dua orang, yaitu pengemudi dan penembak, dengan ruang tempur yang sangat terbatas. Persenjataan utamanya berupa dua pucuk senapan mesin yang dipasang pada bagian depan untuk memberikan dukungan tembakan ringan. Bobot CV-33 sekitar 3 ton, sehingga tergolong ringan dan memiliki mobilitas yang cukup baik, meskipun perlindungan lapis bajanya tipis. Tankette ini digunakan sejak dekade 1930-an hingga awal 1940-an dalam berbagai operasi militer Italia.",
+      "prototype": false
+    },
+    {
+      "id": 4,
+      "judul": "Type 94",
+      "negara": "Jepang",
+      "gambar": ["Type_94.jpg"],
+      "credits": [
+        "https://commons.wikimedia.org/wiki/File:US_Army_52539_Japanese_Tank_-_Type_94,_Chu_Sensha_-_Initial_production,_1935_-_Weight,_8.5_tons.jpg"
+      ],
+      "deskripsi": "Type 94 merupakan tankette yang dikembangkan oleh Jepang pada pertengahan 1930-an. Kendaraan ini digunakan secara luas di Asia Timur dan Asia Tenggara, terutama untuk pengintaian dan dukungan unit infanteri di wilayah dengan infrastruktur terbatas. Dibandingkan tankette Eropa, Type 94 memiliki jangkauan operasional yang cukup baik dan adaptasi terhadap medan tropis, namun tetap memiliki kelemahan utama pada perlindungan dan daya tembak.",
+      "spesifikasi": "Type 94 Jepang memiliki spesifikasi yang menunjukkan perannya sebagai tankette ringan untuk kebutuhan militer pada akhir dekade 1930-an. Kendaraan ini diawaki oleh dua orang, terdiri atas pengemudi dan penembak, dengan konfigurasi sederhana dan ruang internal yang terbatas. Persenjataannya umumnya berupa senapan mesin, meskipun pada beberapa varian dipasang meriam ringan untuk meningkatkan daya tembak. Bobot Type 94 sekitar 3,5 ton, sehingga tetap tergolong ringan dan memiliki mobilitas yang baik di medan operasi Asia Timur. Kendaraan ini digunakan sejak akhir 1930-an dan terus beroperasi hingga masa Perang Dunia II.",
+      "prototype": false
+    },
+    {
+      "id": 5,
+      "judul": "TK-3 & TKS",
+      "negara": "Polandia",
+      "gambar": ["TKS.jpg", "TK-3.jpg"],
+      "credits": [
+        "https://commons.wikimedia.org/wiki/File:TK-S_Tankette_(37784463982).jpg",
+        "https://commons.wikimedia.org/wiki/File:TK-3_z_dzia%C5%82kiem_20_mm_Solothurn.jpg"
+      ],
+      "deskripsi": "TK-3 dan pengembangannya, TKS, merupakan tankette buatan Polandia yang dikembangkan berdasarkan konsep Carden-Loyd. TKS merupakan versi yang lebih maju dengan perlindungan dan ergonomi sedikit lebih baik. Beberapa unit TKS dipersenjatai dengan senjata otomatis yang lebih kuat. Tankette ini digunakan oleh Polandia pada awal Perang Dunia II, namun menghadapi keterbatasan serius saat berhadapan dengan kendaraan lapis baja Jerman.",
+      "spesifikasi": "Tankette Polandia TK-3 dan TKS merupakan kendaraan lapis baja ringan berawak dua orang, terdiri dari pengemudi dan komandan yang sekaligus bertindak sebagai penembak. Kendaraan ini dipersenjatai senapan mesin kaliber 7,92 mm sebagai standar, sementara sebagian kecil varian TKS dilengkapi kanon otomatis 20 mm untuk meningkatkan daya tembus terhadap target lapis baja ringan. Bobot tempurnya berada di kisaran 2,5 hingga 3 ton, mencerminkan perannya sebagai kendaraan pengintai dan pendukung infanteri. Tankette ini digunakan oleh Polandia sejak awal 1930-an hingga 1939, terutama menjelang dan selama tahap awal Perang Dunia II.",
+      "prototype": false
+    },
+    {
+      "id": 6,
+      "judul": "AH_IV",
+      "negara": "Ceko",
+      "gambar": ["AH-IV.jpg"],
+      "credits": [
+        "https://commons.wikimedia.org/wiki/File:AH-IV_Czechoslovak_tank_original_prototype.jpg#/media/File:AH-IV_Czechoslovak_tank_original_prototype.jpg"
+      ],
+      "deskripsi": "AH-IV adalah tankette buatan Cekoslowakia yang dikembangkan oleh ČKD pada pertengahan 1930-an sebagai kendaraan pengintai dan pendukung infanteri ringan; kendaraan ini diawaki dua orang, dipersenjatai senapan mesin, memiliki lapisan baja tipis yang hanya melindungi dari senjata ringan, serta mengutamakan mobilitas dan kesederhanaan mekanis dibanding daya tembak dan perlindungan, dan meskipun tidak digunakan luas oleh militer Cekoslowakia sendiri, AH-IV cukup sukses sebagai produk ekspor dan dioperasikan oleh beberapa negara seperti Rumania, Iran, Swedia, dan Ethiopia, sehingga sering dipandang sebagai representasi tahap akhir konsep tankette sebelum jenis ini ditinggalkan karena keterbatasannya dalam peperangan modern.",
+      "spesifikasi": "**AH-IV** merupakan tankette Cekoslowakia rancangan ČKD dengan konfigurasi **awak 2 orang** (pengemudi dan komandan/penembak). Bobot tempurnya berada di kisaran **3,5–4 ton**, panjang sekitar **3,2 m**, lebar ±**1,7 m**, dan tinggi ±**1,7 m**. Kendaraan ini menggunakan **mesin bensin Praga 4-silinder** berkekuatan sekitar **55–60 hp**, dipadukan dengan transmisi manual, yang memberikan kecepatan maksimum di jalan sekitar **40–45 km/jam** dan jarak jelajah ±**150 km**. Sistem suspensi menggunakan **leaf spring** sederhana, sesuai dengan fokus desain pada keandalan dan kemudahan perawatan.\n\nPersenjataan standar AH-IV terdiri dari **dua senapan mesin kaliber 7,92 mm** (satu di depan, satu di kubah kecil/posisi atas), tanpa meriam. Ketebalan lapisan baja berkisar **5–12 mm**, cukup untuk menahan tembakan senjata ringan dan serpihan, tetapi tidak efektif melawan senjata anti-tank. AH-IV tidak dilengkapi radio sebagai standar pada banyak varian awal. Spesifikasi ini bervariasi tergantung negara pengguna (misalnya varian **R-1 Rumania** atau **Strv m/37 Swedia**), namun secara umum AH-IV diklasifikasikan sebagai **kendaraan pengintai dan pendukung infanteri ringan**, bukan tank tempur utama.",
+      "prototype": true
+    },
+    {
+      "id": 7,
+      "judul": "Skoda MU-4",
+      "negara": "Ceko",
+      "gambar": ["Skoda-MU-4.jpg"],
+      "credits": [
+        "https://commons.wikimedia.org/wiki/File:MU-4_Tank.jpg#/media/File:MU-4_Tank.jpg"
+      ],
+      "deskripsi": "Škoda MU-4 adalah prototipe tankette amfibi buatan Cekoslowakia yang dikembangkan oleh Škoda Works pada awal 1930-an sebagai bagian dari eksperimen kendaraan lapis baja ringan. Kendaraan ini dirancang untuk peran pengintaian, dengan awak 2 orang, bobot sekitar 3–4 ton, lapisan baja tipis, dan persenjataan ringan berupa senapan mesin, mencerminkan pendekatan tankette pada periode antar-perang yang menekankan mobilitas dan ukuran kecil.\n\nCiri utama MU-4 adalah kemampuan amfibi, dicapai melalui lambung kedap air dan sistem propulsi air (baling-baling), memungkinkan kendaraan menyeberangi sungai tanpa persiapan khusus. Namun, seperti banyak tankette sejenis, MU-4 menghadapi keterbatasan serius dalam perlindungan, daya tembak, dan stabilitas tempur, sehingga tidak diadopsi secara luas dan berhenti pada tahap prototipe. MU-4 terutama bernilai sebagai contoh pendekatan eksperimental Cekoslowakia dalam mencari kendaraan pengintai ringan sebelum konsep tankette ditinggalkan.",
+      "spesifikasi": "**Škoda MU-4** adalah **tankette amfibi prototipe** dengan **awak 2 orang** (pengemudi dan komandan/penembak). Bobotnya berada di kisaran **3–4 ton**, dengan dimensi kompak khas tankette (panjang sekitar **3 m**, lebar ±**1,7 m**, tinggi ±**1,6 m**). Kendaraan ini menggunakan **mesin bensin Škoda 4-silinder** berkekuatan sekitar **30–40 hp**, memberikan kecepatan maksimum di darat sekitar **30–35 km/jam**, sementara di air kecepatan hanya beberapa km/jam menggunakan **baling-baling**. Jarak jelajah di darat relatif terbatas, sesuai perannya sebagai kendaraan pengintai jarak dekat.\n\nPersenjataan MU-4 terdiri dari **satu atau dua senapan mesin kaliber ringan** (umumnya 7,92 mm), tanpa meriam. **Lapisan baja tipis**, sekitar **5–10 mm**, hanya efektif terhadap senjata ringan dan serpihan. Lambungnya dirancang **kedap air** untuk operasi amfibi, tetapi kompromi desain tersebut memperburuk stabilitas dan perlindungan. Tidak dilengkapi radio sebagai standar. Secara keseluruhan, spesifikasi MU-4 mencerminkan pendekatan eksperimental awal 1930-an, dan keterbatasannya membuat kendaraan ini **tidak masuk produksi massal**.",
+      "prototype": true
+    },
+    {
+      "id": 8,
+      "judul": "Tancik vz. 33",
+      "negara": "Ceko",
+      "gambar": ["Tancik-vz.-33.jpg"],
+      "credits": [
+        "hhttps://commons.wikimedia.org/wiki/File:Tan%C4%8D%C3%ADk_T%C4%8D_vz._33_v_Milovic%C3%ADch.jpg#/media/File:Tan%C4%8D%C3%ADk_T%C4%8D_vz._33_v_Milovic%C3%ADch.jpg"
+      ],
+      "deskripsi": "Tančík vz. 33 adalah tankette standar Angkatan Darat Cekoslowakia yang dikembangkan oleh ČKD pada awal 1930-an, berdasarkan pengalaman dengan Carden-Loyd Inggris. Kendaraan ini dirancang untuk pengintaian dan pendukung infanteri ringan, dengan awak 2 orang (pengemudi dan komandan/penembak). Bobot tempurnya sekitar 2,7–3 ton, dipersenjatai dua senapan mesin 7,92 mm, dan dilindungi lapisan baja tipis ±6–12 mm. Penggeraknya adalah mesin bensin Praga 4-silinder ~30 hp, memberi kecepatan maksimum sekitar 30 km/jam di jalan.\n\nDalam praktik, vz. 33 menunjukkan keterbatasan serius: visibilitas kru rendah, perlindungan minim, dan daya tembak tidak memadai terhadap ancaman modern. Akibatnya, meski sempat dioperasikan dalam jumlah terbatas pada 1930-an, kendaraan ini cepat dianggap usang dan kemudian dialihkan ke peran sekunder seperti pelatihan. Secara historis, Tančík vz. 33 mencerminkan fase transisi doktrin antar-perang sebelum Cekoslowakia beralih ke tank ringan yang lebih layak tempur, seperti LT vz. 34 dan LT vz. 35.",
+      "spesifikasi": "**Tančík vz. 33** adalah tankette Cekoslowakia dengan **awak 2 orang** (pengemudi dan komandan/penembak), bobot tempur sekitar **2,7–3 ton**, panjang ±**3,1 m**, lebar ±**1,7 m**, dan tinggi sekitar **1,4 m**. Kendaraan ini digerakkan oleh **mesin bensin Praga 4-silinder berdaya ±30 hp**, dengan transmisi manual dan suspensi sederhana, menghasilkan kecepatan maksimum sekitar **30 km/jam** di jalan dan jarak jelajah kurang lebih **100–150 km**.\n\nPersenjataannya terdiri dari **dua senapan mesin 7,92 mm vz.26**, tanpa persenjataan meriam. Lapisan baja memiliki ketebalan sekitar **6–12 mm**, cukup untuk perlindungan dari senjata ringan dan serpihan, tetapi tidak efektif melawan senjata anti-tank. Tančík vz. 33 umumnya **tidak dilengkapi radio**, dan keterbatasan ruang internal serta visibilitas kru menjadi masalah utama dalam operasionalnya, sehingga kendaraan ini cepat dianggap tidak memadai untuk pertempuran modern.",
+      "prototype": false
+    },
+    {
+      "id": 9,
+      "judul": "Renault UE Chenillette",
+      "negara": "Prancis",
+      "gambar": ["Renault_UE_chenillette.jpg"],
+      "credits": ["Renault UE Chenillette"],
+      "deskripsi": "Renault UE Chenillette adalah kendaraan lapis baja ringan berantai buatan Prancis yang dikembangkan pada awal 1930-an, bukan tank tempur murni, melainkan kendaraan angkut amunisi dan logistik untuk mendukung unit infanteri. Kendaraan ini diawaki 2 orang, berbobot sekitar 2,6–2,7 ton, berdimensi sangat kompak, dan digerakkan oleh mesin bensin Renault 4-silinder ~38 hp, dengan kecepatan maksimum sekitar 30 km/jam di jalan dan jarak jelajah ±100 km.\n\nRenault UE umumnya tidak dipersenjatai dan hanya dilindungi lapisan baja tipis sekitar 6–9 mm, cukup untuk perlindungan dari senjata ringan dan serpihan. Produksinya mencapai ribuan unit, menjadikannya salah satu kendaraan berantai ringan Prancis paling umum sebelum dan selama awal Perang Dunia II. Setelah jatuh ke tangan Jerman, banyak unit UE dimodifikasi menjadi kendaraan utilitas bersenjata atau pembawa senjata, menegaskan perannya yang fleksibel namun tetap terbatas pada fungsi pendukung, bukan pertempuran langsung.",
+      "spesifikasi": "Renault UE Chenillette diawaki 2 orang (pengemudi dan asisten), dengan bobot tempur sekitar 2,6–2,7 ton, panjang ±2,8 m, lebar sekitar 1,7 m, dan tinggi kurang lebih 1,3 m. Kendaraan ini digerakkan oleh mesin bensin Renault 4-silinder berdaya ±38 hp, dipadukan dengan transmisi manual, menghasilkan kecepatan maksimum sekitar 30 km/jam di jalan dan jarak jelajah kira-kira 100 km.\n\nSebagai kendaraan logistik, Renault UE umumnya tidak dipersenjatai, meskipun beberapa varian atau modifikasi lapangan dipasangi senapan mesin. Lapisan baja memiliki ketebalan sekitar 6–9 mm, cukup untuk menahan tembakan senjata ringan dan serpihan. Kendaraan ini dirancang untuk mengangkut amunisi, perbekalan, atau menarik trailer ringan, sehingga tidak dilengkapi radio sebagai standar dan tidak dimaksudkan untuk pertempuran langsung.",
+      "prototype": false
+    },
+    {
+      "id": 10,
+      "judul": "Panzer 1",
+      "negara": "Nazi Jerman",
+      "gambar": ["Panzer-1.jpg"],
+      "credits": [
+        "https://commons.wikimedia.org/wiki/File:SdKfz101.jpg#/media/Berkas:SdKfz101.jpg"
+      ],
+      "deskripsi": "**Panzerkampfwagen I (Panzer I)** adalah **tank ringan Jerman** yang dikembangkan pada awal **1930-an** terutama sebagai **kendaraan pelatihan dan transisi doktrin lapis baja**, bukan sebagai tank tempur utama. Kendaraan ini diawaki **2 orang**, berbobot sekitar **5,4–5,8 ton**, dan dipersenjatai **dua senapan mesin 7,92 mm MG 13**, tanpa meriam. Panzer I menggunakan **mesin bensin Maybach** dengan kecepatan maksimum sekitar **40 km/jam**, serta lapisan baja tipis **7–13 mm** yang hanya efektif terhadap senjata ringan.\n\nMeskipun keterbatasannya jelas, Panzer I tetap digunakan secara operasional pada tahap awal **Perang Dunia II** (Polandia dan Prancis) karena kebutuhan jumlah dan kesiapan unit. Pengalaman tempur menunjukkan bahwa Panzer I **sangat rentan** terhadap senjata anti-tank dan bahkan tank ringan musuh, sehingga kemudian dialihkan ke peran sekunder atau dimodifikasi menjadi **kendaraan pendukung, pelatihan, dan sasis khusus**. Secara historis, Panzer I berperan penting sebagai fondasi awal pengembangan **doktrin Blitzkrieg**, meskipun kemampuan tempurnya sendiri sangat terbatas.",
+      "spesifikasi": "**Panzerkampfwagen I (Panzer I)** diawaki **2 orang** (pengemudi dan komandan/penembak), dengan bobot tempur sekitar **5,4–5,8 ton**, panjang ±**4,0 m**, lebar ±**2,1 m**, dan tinggi sekitar **1,7 m**. Kendaraan ini digerakkan oleh **mesin bensin Maybach** (Ausf. A ±**60 hp**, Ausf. B ±**100 hp**), dipadukan dengan transmisi manual, menghasilkan kecepatan maksimum sekitar **37–40 km/jam** di jalan dan jarak jelajah kira-kira **140–170 km**.\n\nPersenjataan utama Panzer I terdiri dari **dua senapan mesin 7,92 mm MG 13**, tanpa persenjataan meriam. Lapisan baja memiliki ketebalan sekitar **7–13 mm**, cukup untuk menahan tembakan senjata ringan dan serpihan, tetapi tidak efektif melawan senjata anti-tank. Panzer I dilengkapi **radio sebagai standar**, menjadikannya penting dalam koordinasi unit lapis baja awal Jerman, meskipun secara tempur kendaraan ini cepat dianggap tidak memadai dan kemudian dialihkan ke peran sekunder.",
+      "prototype": false
+    },
+    {
+      "id": 11,
+      "judul": "Wiesel 1 & Wiesel 2",
+      "negara": "Jerman Timur",
+      "gambar": ["Wiesel-1.jpg"],
+      "credits": [
+        "https://commons.wikimedia.org/wiki/File:LLWaTrg_Wiesel_1.JPG#/media/File:LLWaTrg_Wiesel_1.JPG"
+      ],
+      "deskripsi": "**Wiesel 1** adalah **kendaraan lapis baja ringan berantai** Jerman yang dikembangkan pada **1970–1980-an** untuk mendukung **pasukan lintas udara (Fallschirmjäger)**. Kendaraan ini diawaki **2 orang**, berbobot sekitar **2,7–3 ton**, berdimensi sangat kompak, dan digerakkan oleh **mesin diesel Volkswagen 5-silinder ~86 hp**, menghasilkan kecepatan maksimum sekitar **70 km/jam**. Wiesel 1 dipersenjatai sesuai varian, antara lain **meriam otomatis 20 mm Rh202** atau **peluncur rudal anti-tank TOW**, dengan lapisan baja tipis yang hanya memberikan perlindungan terhadap senjata ringan.\n\n**Wiesel 2** merupakan pengembangan lebih besar dan lebih berat, dengan **awak 3 orang**, bobot sekitar **4–5 ton**, serta volume internal yang ditingkatkan untuk membawa **sistem persenjataan atau peralatan tambahan** seperti **Ozelot (rudal Stinger)**, pos komando, atau varian mortir. Wiesel 2 menggunakan **mesin diesel yang lebih bertenaga**, memiliki stabilitas dan daya angkut lebih baik dibanding Wiesel 1, namun tetap mempertahankan konsep utama sebagai **kendaraan lapis baja sangat ringan, mudah diangkut udara (helikopter dan pesawat angkut)**, dan berfokus pada mobilitas serta fleksibilitas peran daripada perlindungan lapis baja.",
+      "spesifikasi": "**Wiesel 1** diawaki **2 orang**, dengan bobot tempur sekitar **2,7–3 ton**, panjang ±**3,3 m**, lebar ±**1,8 m**, dan tinggi sekitar **1,8 m**. Kendaraan ini digerakkan oleh **mesin diesel Volkswagen 5-silinder berdaya ±86 hp**, dipadukan dengan transmisi otomatis, menghasilkan kecepatan maksimum sekitar **70 km/jam** di jalan dan jarak jelajah ±**300 km**. Lapisan bajanya tipis dan hanya memberikan perlindungan terhadap **senjata ringan dan serpihan**. Persenjataan tergantung varian, terutama **meriam otomatis 20 mm Rh202** atau **peluncur rudal anti-tank TOW**.\n\n**Wiesel 2** memiliki ukuran lebih besar dengan **awak 3 orang**, bobot tempur sekitar **4–5 ton**, panjang ±**4,5 m**, lebar ±**1,9 m**, dan tinggi sekitar **2,0 m**. Kendaraan ini menggunakan **mesin diesel yang lebih bertenaga (sekitar 109 hp)**, memberikan mobilitas yang baik meskipun membawa muatan lebih berat. Wiesel 2 dirancang sebagai platform multiguna, digunakan dalam varian **Ozelot (rudal Stinger)**, **pos komando**, **mortir**, dan kendaraan pendukung lainnya, dengan fokus pada **mobilitas tinggi dan kemampuan angkut udara**, bukan perlindungan lapis baja berat.",
+      "prototype": false
+    },
+    {
+      "id": 12,
+      "judul": "L3/L35",
+      "negara": "Italia",
+      "gambar": ["L3-L35.jpg"],
+      "credits": [
+        "https://commons.wikimedia.org/wiki/File:Carro_Leggero_3_35-001.jpg#/media/File:Carro_Leggero_3_35-001.jpg"
+      ],
+      "deskripsi": "**L3/35** adalah **tankette Italia** yang dikembangkan oleh **Ansaldo–FIAT** pada awal **1930-an** dan menjadi salah satu kendaraan lapis baja ringan paling banyak digunakan Italia sebelum dan selama **Perang Dunia II**. Kendaraan ini diawaki **2 orang**, berbobot sekitar **3,2 ton**, dan dipersenjatai **dua senapan mesin 8 mm Breda**, dengan lapisan baja tipis yang hanya efektif terhadap senjata ringan. L3/35 dirancang untuk **pengintaian dan pendukung infanteri**, dengan penekanan pada ukuran kecil dan kemudahan produksi.\n\nSecara operasional, L3/35 digunakan secara luas di **Afrika Utara, Ethiopia, Spanyol, dan Balkan**, namun cepat terbukti **tidak memadai** menghadapi senjata anti-tank dan bahkan tank ringan musuh. Keterbatasan daya tembak, perlindungan, dan ergonomi membuatnya usang sejak awal PD II, meskipun kendaraan ini tetap dipakai karena ketersediaannya dalam jumlah besar dan juga menjadi basis berbagai **varian khusus** seperti penyembur api.",
+      "spesifikasi": "**L3/35** diawaki **2 orang** (pengemudi dan komandan/penembak), dengan bobot tempur sekitar **3,2 ton**, panjang ±**3,2 m**, lebar sekitar **1,4 m**, dan tinggi kurang lebih **1,3 m**. Kendaraan ini digerakkan oleh **mesin bensin FIAT 4-silinder berdaya ±43 hp**, dipadukan dengan transmisi manual, menghasilkan kecepatan maksimum sekitar **40–42 km/jam** di jalan dan jarak jelajah kira-kira **120 km**.\n\nPersenjataan standar L3/35 terdiri dari **dua senapan mesin Breda 8 mm**, tanpa meriam. Lapisan baja memiliki ketebalan sekitar **6–14 mm**, cukup untuk menahan tembakan senjata ringan dan serpihan, tetapi tidak efektif melawan senjata anti-tank. L3/35 umumnya **tidak dilengkapi radio**, dan keterbatasan ruang internal serta perlindungan membuat kendaraan ini cepat dianggap tidak layak untuk pertempuran lapis baja modern.",
+      "prototype": false
+    },
+    {
+      "id": 13,
+      "judul": "Type 92 Jyu-Sokosha",
+      "negara": "Jepang",
+      "gambar": ["Type-92-Jyu-Sokosha.jpg"],
+      "credits": [
+        "https://commons.wikimedia.org/wiki/File:Type_92_Iju_Sokosha_Tankette.jpg"
+      ],
+      "deskripsi": "**Type 92 Jyu-Sokosha** adalah **tankette/kendaraan lapis baja ringan Jepang** yang dikembangkan pada awal **1930-an** oleh Angkatan Darat Kekaisaran Jepang untuk peran **pengintaian, penghubung, dan pendukung infanteri**. Kendaraan ini diawaki **2 orang**, berbobot sekitar **3 ton**, dan dipersenjatai **senapan mesin 6,5 mm Type 91**, dengan lapisan baja tipis yang hanya efektif terhadap senjata ringan. Desainnya menekankan **mobilitas di medan Asia Timur**, termasuk jalan buruk dan wilayah pedesaan.\n\nType 92 menggunakan **mesin bensin berpendingin udara** yang memberikan kecepatan sekitar **40 km/jam**, dan diproduksi dalam jumlah terbatas. Kendaraan ini digunakan di **Manchuria dan Tiongkok** pada awal konflik Sino-Jepang, namun cepat menunjukkan keterbatasan dalam perlindungan dan daya tembak. Secara historis, Type 92 Jyu-Sokosha mewakili fase awal pengembangan kendaraan lapis baja Jepang sebelum beralih ke **tank ringan yang lebih layak tempur**, seperti Type 95 Ha-Go.",
+      "spesifikasi": "**Type 92 Jyu-Sokosha** diawaki **2 orang** (pengemudi dan komandan/penembak), dengan bobot tempur sekitar **3 ton**, panjang ±**3,2 m**, lebar sekitar **1,6 m**, dan tinggi kurang lebih **1,6 m**. Kendaraan ini digerakkan oleh **mesin bensin berpendingin udara 4-silinder** dengan daya sekitar **45 hp**, dipadukan dengan transmisi manual, menghasilkan kecepatan maksimum sekitar **40 km/jam** di jalan dan jarak jelajah kira-kira **150 km**.\n\nPersenjataan utamanya adalah **satu senapan mesin 6,5 mm Type 91** (pada beberapa unit diganti 7,7 mm), tanpa persenjataan meriam. Lapisan baja memiliki ketebalan sekitar **6–10 mm**, cukup untuk perlindungan dari senjata ringan dan serpihan. Type 92 umumnya **tidak dilengkapi radio**, dan dirancang sebagai **kendaraan pengintaian serta pendukung infanteri ringan**, bukan untuk pertempuran lapis baja langsung.",
+      "prototype": false
+    },
+    {
+      "id": 14,
+      "judul": "Type 97 Te-Ke",
+      "negara": "Jepang",
+      "gambar": ["Type-97-Te-Ke.jpg"],
+      "credits": [
+        "https://commons.wikimedia.org/wiki/File:Type_97_Te-Ke_%E2%80%93_Patriot_Museum,_Kubinka_(26474923079).jpg"
+      ],
+      "deskripsi": "**Type 97 Te-Ke** adalah **tankette/pengangkut lapis baja ringan Jepang** yang dikembangkan pada akhir **1930-an** sebagai pengganti Type 92. Kendaraan ini diawaki **2 orang**, berbobot sekitar **4,7 ton**, dan dipersenjatai **senapan mesin 7,7 mm Type 97** atau **meriam ringan 37 mm** pada beberapa varian, dengan lapisan baja tipis yang hanya efektif terhadap senjata ringan. Te-Ke menekankan **mobilitas, siluet rendah, dan efisiensi logistik**, termasuk penggunaan **mesin diesel** yang jarang pada kendaraan Jepang saat itu.\n\nType 97 Te-Ke digunakan secara luas di **Tiongkok, Asia Tenggara, dan Kepulauan Pasifik** untuk peran **pengintaian dan pendukung infanteri ringan**, tetapi keterbatasan perlindungan dan daya tembak membuatnya kurang efektif melawan kendaraan lapis baja Sekutu. Meski demikian, secara historis Te-Ke mencerminkan upaya Jepang menyempurnakan konsep tankette sebelum fokus bergeser ke **tank ringan yang lebih konvensional**.",
+      "spesifikasi": "**Type 97 Te-Ke** diawaki **2 orang** (pengemudi dan komandan/penembak), dengan bobot tempur sekitar **4,7 ton**, panjang ±**4,0 m**, lebar ±**1,9 m**, dan tinggi sekitar **1,8 m**. Kendaraan ini digerakkan oleh **mesin diesel Hitachi 6-silinder berdaya ±65 hp**, dipadukan dengan transmisi manual, menghasilkan kecepatan maksimum sekitar **45 km/jam** di jalan dan jarak jelajah kira-kira **200 km**.\n\nPersenjataan standar terdiri dari **senapan mesin 7,7 mm Type 97**, sementara beberapa varian membawa **meriam ringan 37 mm Type 94**. Lapisan baja memiliki ketebalan sekitar **8–12 mm**, cukup untuk melindungi dari senjata ringan dan serpihan, tetapi tidak efektif melawan senjata anti-tank. Type 97 Te-Ke dirancang untuk **pengintaian dan dukungan infanteri ringan**, dengan siluet rendah dan mobilitas tinggi sebagai fokus utama, bukan perlindungan atau daya tembak berat.",
+      "prototype": false
+    },
+    {
+      "id": 15,
+      "judul": "R-1",
+      "negara": "Rumania",
+      "gambar": ["R-1.jpg"],
+      "credits": [
+        "https://commons.wikimedia.org/wiki/File:R-1_Romanian_tank_reconstruction_1.jpg"
+      ],
+      "deskripsi": "**R-1** adalah tanket ringan yang digunakan Angkatan Darat Rumania, merupakan varian ekspor dari **ČKD AH-IV** buatan Cekoslowakia. Rumania memesan **35 unit AH-IV-R** yang dikirim pada **1937**, tanpa produksi lisensi lanjutan di dalam negeri. Kendaraan ini memiliki bobot sekitar **3,5 ton**, awak **2 orang**, lapisan baja tipis berkisar **5–12 mm**, serta dipersenjatai **dua senapan mesin 7,92 mm ZB vz.26**. Mesin bensin **Praga 4-silinder ~55 hp** memberinya kecepatan maksimum sekitar **45 km/jam** di jalan.\n\nDalam penggunaan operasional, **R-1** dipakai terutama untuk **pengintaian, pengawalan, dan tugas keamanan** pada akhir 1930-an dan tahap awal Perang Dunia II. Kendaraan ini ikut dikerahkan oleh unit kavaleri mekanis Rumania pada awal kampanye di Front Timur, namun keterbatasan perlindungan dan persenjataan membuatnya **cepat dianggap usang**, sehingga secara bertahap ditarik dari peran garis depan dan digantikan oleh kendaraan lapis baja yang lebih modern pada **1941–1942**.",
+      "spesifikasi": "**R-1 (AH-IV-R)** memiliki bobot tempur sekitar **3,5 ton**, panjang ±**3,2 m**, lebar ±**1,7 m**, dan tinggi sekitar **1,7 m**, dengan awak **2 orang** (pengemudi dan penembak/komandan). Perlindungan lapis baja ringan berkisar **5–12 mm**, dirancang hanya untuk menahan tembakan senjata ringan. Persenjataan utama terdiri dari **dua senapan mesin 7,92 mm ZB vz.26** yang dipasang di depan dan kubah kecil, tanpa meriam atau senjata berat tambahan.\n\nKendaraan ini ditenagai mesin bensin **Praga 4-silinder berpendingin air ~55 hp**, dengan transmisi manual dan penggerak roda rantai. Kecepatan maksimum di jalan mencapai sekitar **45 km/jam**, dengan jangkauan operasional ±**150–180 km**. Sistem suspensi menggunakan roda jalan kecil berpegas daun, sesuai desain tanket Cekoslowakia era 1930-an, yang mengutamakan mobilitas ringan dibanding perlindungan atau daya tembak.",
+      "prototype": false
+    },
+    {
+      "id": 16,
+      "judul": "T-17",
+      "negara": "Uni Soviet",
+      "gambar": ["T-17.jpg"],
+      "credits": [
+        "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B0%D0%BD%D0%BA%D0%B5%D1%82%D0%BA%D0%B0_%D0%A2-17.JPG#/media/File:%D0%A2%D0%B0%D0%BD%D0%BA%D0%B5%D1%82%D0%BA%D0%B0_%D0%A2-17.JPG"
+      ],
+      "deskripsi": "**T-17 (UniSoviet)** adalah **prototipe tank ringan** Uni Soviet pada awal **1930-an**, dikembangkan sebagai bagian dari upaya standardisasi desain tank ringan domestik setelah pengalaman dengan tank impor dan lisensi asing. Kendaraan ini **tidak pernah diproduksi massal** dan hanya dibuat dalam **jumlah prototipe terbatas** untuk pengujian. Program T-17 dihentikan pada tahap evaluasi karena tidak menunjukkan keunggulan signifikan dibanding desain lain yang sedang dikembangkan, seperti seri **T-26**.\n\nSecara teknis, **T-17** dirancang dengan bobot sekitar **5–6 ton**, awak **2 orang**, dan perlindungan baja tipis di kisaran **6–13 mm**. Persenjataan direncanakan berupa **senapan mesin 7,62 mm DT**, tanpa meriam. Kendaraan ini menggunakan mesin bensin ringan dengan tenaga sekitar **40–50 hp**, memberikan kecepatan maksimum kira-kira **30–35 km/jam**. Pengujian menunjukkan keterbatasan pada mobilitas dan potensi modernisasi, sehingga proyek ini ditinggalkan dan tidak digunakan dalam peran operasional aktif.",
+      "spesifikasi": "**T-17** merupakan **prototipe tank ringan Uni Soviet** dengan bobot tempur sekitar **5–6 ton**, panjang sekitar **4 m**, lebar ±**2 m**, dan tinggi sekitar **2 m**, dengan awak **2 orang** (pengemudi dan komandan/penembak). Perlindungan lapis baja tergolong ringan, berkisar **6–13 mm**, dirancang untuk perlindungan terhadap tembakan senjata ringan dan serpihan. Persenjataan yang direncanakan terdiri dari **satu senapan mesin 7,62 mm DT**, tanpa pemasangan meriam utama.\n\nKendaraan ini ditenagai mesin bensin ringan dengan output sekitar **40–50 hp**, menggunakan transmisi manual dan sistem penggerak roda rantai. Kecepatan maksimum diperkirakan berada di kisaran **30–35 km/jam** di jalan, dengan jangkauan operasional terbatas sesuai standar awal 1930-an. Suspensi menggunakan konfigurasi sederhana khas tank ringan Soviet awal, dan hasil pengujian menunjukkan keterbatasan performa serta potensi pengembangan, sehingga **T-17 tidak dilanjutkan ke tahap produksi atau penggunaan operasional**.",
+      "prototype": true
+    },
+    {
+      "id": 17,
+      "judul": "T23",
+      "negara": "Uni Soviet",
+      "gambar": ["T-23.jpg"],
+      "credits": [
+        "https://commons.wikimedia.org/wiki/File:T23_Prototype_Electrical_Transmission.jpg"
+      ],
+      "deskripsi": "**T-23** adalah **tank ringan eksperimental Uni Soviet** yang dikembangkan sekitar **1930** sebagai kelanjutan upaya peningkatan desain setelah **T-18 (MS-1)**. Kendaraan ini **hanya dibuat sebagai prototipe** dan **tidak pernah memasuki produksi massal atau dinas operasional**. Program T-23 bertujuan menguji tata letak baru dan peningkatan daya tembak, namun dihentikan pada tahap evaluasi karena keterbatasan teknis serta adanya proyek lain yang lebih diprioritaskan.\n\nSecara teknis, **T-23** memiliki bobot tempur sekitar **8–9 ton**, awak **2 orang**, dan perlindungan lapis baja ringan di kisaran **6–16 mm**. Persenjataan yang direncanakan mencakup **meriam 45 mm** dengan **senapan mesin 7,62 mm** sebagai senjata pendamping. Tank ini menggunakan mesin bensin dengan tenaga sekitar **90–100 hp**, kecepatan maksimum sekitar **30 km/jam**, dan suspensi sederhana khas tank Soviet awal 1930-an. Hasil pengujian tidak menghasilkan adopsi lebih lanjut, sehingga **T-23 tetap berstatus prototipe**.",
+      "spesifikasi": "**T-23** memiliki bobot tempur sekitar **8–9 ton**, panjang kira-kira **4,5 m**, lebar ±**2,3 m**, dan tinggi sekitar **2,2 m**, dengan awak **2 orang** (pengemudi dan komandan/penembak). Perlindungan lapis baja tergolong ringan, berkisar **6–16 mm**, dirancang untuk perlindungan terbatas terhadap tembakan senjata ringan dan serpihan. Persenjataan yang direncanakan terdiri dari **satu meriam 45 mm** yang dipasang di kubah, dilengkapi **senapan mesin 7,62 mm DT** sebagai senjata pendamping.\n\nKendaraan ini menggunakan mesin bensin dengan tenaga sekitar **90–100 hp**, transmisi manual, dan sistem penggerak roda rantai. Kecepatan maksimum diperkirakan sekitar **30 km/jam** di jalan, dengan jangkauan operasional yang terbatas sesuai standar awal 1930-an. Suspensi menggunakan konfigurasi sederhana khas tank ringan Soviet periode tersebut. **T-23 hanya dibuat sebagai prototipe dan tidak pernah diproduksi atau digunakan secara operasional**.",
+      "prototype": true
+    },
+    {
+      "id": 18,
+      "judul": "PPG",
+      "negara": "Uni Soviet",
+      "gambar": ["PPG.jpg"],
+      "credits": ["https://commons.wikimedia.org/wiki/File:PPG_tankette.jpg"],
+      "deskripsi": "**PPG-1 (Pervaya Popytka Gusenichnaya)** adalah **tank ringan eksperimental Uni Soviet** yang dikembangkan pada **1939–1940** sebagai konsep kendaraan tempur **berprofil sangat rendah**. Kendaraan ini **dibuat hanya sebagai prototipe** dan **tidak pernah memasuki produksi massal**. Tujuan perancangannya adalah menguji efektivitas siluet rendah untuk dukungan infanteri jarak dekat, namun program ini dihentikan setelah uji coba awal karena keterbatasan desain.\n\nSecara teknis, **PPG-1** memiliki bobot tempur sekitar **2,1–2,3 ton**, awak **2 orang** dengan posisi **berbaring**, serta perlindungan lapis baja sangat tipis di kisaran **5–10 mm**. Persenjataan terdiri dari **dua senapan mesin 7,62 mm DT** yang dipasang tetap di bagian depan, tanpa kubah putar. Kendaraan ini menggunakan mesin bensin **GAZ-M1 ~50 hp**, kecepatan maksimum sekitar **18 km/jam**, dan mobilitas terbatas. Hasil pengujian menunjukkan masalah ergonomi dan efektivitas tempur, sehingga **PPG-1 tidak diadopsi untuk penggunaan operasional**.",
+      "spesifikasi": "**PPG-1** memiliki bobot tempur sekitar **2,1–2,3 ton**, panjang sekitar **2,7 m**, lebar ±**1,6 m**, dan tinggi sangat rendah sekitar **0,85–0,9 m**, dengan awak **2 orang** yang beroperasi dalam posisi **berbaring (prone)**. Perlindungan lapis baja sangat tipis, berkisar **5–10 mm**, dimaksudkan hanya untuk perlindungan terbatas terhadap tembakan senjata ringan dan serpihan. Persenjataan tetap terdiri dari **dua senapan mesin 7,62 mm DT**, dipasang di bagian depan tanpa kubah putar.\n\nKendaraan ini ditenagai mesin bensin **GAZ-M1** dengan output sekitar **50 hp**, menggunakan transmisi manual dan penggerak roda rantai. Kecepatan maksimum di jalan tercatat sekitar **18 km/jam**, dengan jangkauan operasional terbatas. Sistem suspensi sederhana dan konfigurasi profil rendah menyebabkan keterbatasan mobilitas serta visibilitas awak. **PPG-1 hanya dibuat sebagai prototipe dan tidak pernah diproduksi atau digunakan secara operasional**.",
+      "prototype": true
+    },
+    {
+      "id": 19,
+      "judul": "Marmon-Herrington CTLS",
+      "negara": "United States",
+      "gambar": ["CTLS.jpg"],
+      "credits": [
+        "https://commons.wikimedia.org/wiki/File:Marmon_Herrington_Tanks_LOC_fsa_8e09169u.jpg#/media/File:Marmon_Herrington_Tanks_LOC_fsa_8e09169u.jpg"
+      ],
+      "deskripsi": "**Marmon-Herrington CTLS (Combat Tank Light Series)** adalah **tank ringan buatan Amerika Serikat** yang dikembangkan oleh **Marmon-Herrington Company** pada **1940–1941** untuk kebutuhan **ekspor**, terutama bagi **Hindia Belanda (KNIL)**. Kendaraan ini **diproduksi dalam jumlah terbatas**, dengan varian utama **CTLS-4TAC** dan **CTLS-4TAY**, dan tidak pernah diadopsi sebagai tank standar Angkatan Darat Amerika Serikat. Setelah jatuhnya Hindia Belanda, sebagian unit dialihkan untuk penggunaan darurat oleh pasukan Sekutu lain.\n\nSecara teknis, **CTLS** memiliki bobot tempur sekitar **7,2–7,5 ton**, panjang ±**3,7 m**, lebar sekitar **2,0 m**, dan tinggi ±**2,1 m**, dengan awak **2 orang**. Perlindungan lapis baja ringan berada di kisaran **6–12 mm**. Persenjataan terdiri dari **tiga hingga lima senapan mesin Browning 7,62 mm (.30 cal)** tanpa meriam utama. Tank ini ditenagai mesin bensin **Hercules RXC 6-silinder ~124 hp**, kecepatan maksimum sekitar **45–50 km/jam** di jalan. Keterbatasan perlindungan dan keandalan mekanis membatasi efektivitas operasionalnya.",
+      "spesifikasi": "**Marmon-Herrington CTLS** memiliki bobot tempur sekitar **7,2–7,5 ton**, panjang sekitar **3,7 m**, lebar ±**2,0 m**, dan tinggi sekitar **2,1 m**, dengan awak **2 orang**. Perlindungan lapis baja ringan berkisar **6–12 mm**, dirancang untuk perlindungan terbatas terhadap tembakan senjata ringan dan serpihan. Persenjataan utama terdiri dari **3–5 senapan mesin Browning 7,62 mm (.30 cal)** yang dipasang di lambung dan kubah kecil, tanpa meriam utama.\n\nKendaraan ini menggunakan mesin bensin **Hercules RXC 6-silinder** dengan tenaga sekitar **124 hp**, transmisi manual, dan penggerak roda rantai. Kecepatan maksimum di jalan mencapai sekitar **45–50 km/jam**, dengan jangkauan operasional kira-kira **190–200 km**. Suspensi sederhana dan konstruksi ringan mencerminkan perannya sebagai tank ringan ekspor awal Perang Dunia II, dan **CTLS diproduksi massal terbatas serta digunakan secara operasional dalam skala terbatas**.",
+      "prototype": false
+    },
+    {
+      "id": 20,
+      "judul": "Ford 3-Ton M1918",
+      "negara": "United States",
+      "gambar": ["Ford-3-Ton-M1918.jpg"],
+      "credits": ["https://commons.wikimedia.org/wiki/File:Ford_Three-ton.jpg"],
+      "deskripsi": "**Ford 3-Ton M1918** adalah **tank ringan Amerika Serikat** yang dikembangkan pada **1918** oleh **Ford Motor Company** sebagai upaya produksi massal kendaraan tempur sederhana pada akhir Perang Dunia I. Kendaraan ini **diproduksi terbatas sebagai prototipe dan unit pra-produksi**, dengan sekitar **15 unit selesai**, dan **tidak pernah digunakan secara operasional** karena perang berakhir sebelum dapat dikerahkan.\n\nSecara teknis, **Ford 3-Ton M1918** memiliki bobot sekitar **3 ton**, panjang ±**3,6 m**, lebar sekitar **1,5 m**, dan tinggi ±**1,8 m**, dengan awak **2 orang**. Perlindungan lapis baja sangat tipis, berkisar **6–12 mm**. Persenjataan terdiri dari **satu senapan mesin 7,62 mm (.30 cal)** yang dipasang di depan. Kendaraan ini ditenagai **dua mesin bensin Ford Model T** dengan total output sekitar **40 hp**, kecepatan maksimum sekitar **13–15 km/jam**, dan dirancang sebagai tank pendukung infanteri ringan. Keterbatasan perlindungan, stabilitas, dan daya tempur menyebabkan proyek ini dihentikan setelah uji coba.",
+      "spesifikasi": "**Ford 3-Ton M1918** memiliki bobot tempur sekitar **3 ton**, panjang kira-kira **3,6 m**, lebar sekitar **1,5 m**, dan tinggi ±**1,8 m**, dengan awak **2 orang**. Perlindungan lapis baja sangat ringan, berada di kisaran **6–12 mm**, dimaksudkan hanya untuk menahan tembakan senjata ringan dan serpihan. Persenjataan terdiri dari **satu senapan mesin 7,62 mm (.30 cal)** yang dipasang di bagian depan lambung.\n\nKendaraan ini menggunakan **dua mesin bensin Ford Model T** 4-silinder dengan total daya sekitar **40 hp**, transmisi manual, dan sistem penggerak roda rantai. Kecepatan maksimum di jalan sekitar **13–15 km/jam**, dengan jangkauan operasional terbatas. Suspensi sederhana dan konstruksi ringan mencerminkan perannya sebagai tank ringan eksperimental akhir Perang Dunia I. **Ford 3-Ton M1918 hanya diproduksi dalam jumlah prototipe terbatas dan tidak pernah digunakan secara operasional**.",
+      "prototype": true
+    }
+  ],
+
+  "referensi": [
+    "Chamberlain, P., & Ellis, C. (1969). British and American tanks of World War Two. London, UK: Cassell.",
+    "Forty, G. (2002). Tank action: From the Great War to the Gulf. Stroud, UK: Sutton Publishing.",
+    "Hogg, I. V. (1980). The encyclopedia of armoured vehicles. London, UK: Macdonald and Jane's.",
+    "Tank-AFV. (n.d.). Carden-Loyd Mk VI tankette. Diakses dari https://tank-afv.com",
+    "The Tank Museum. (n.d.). Armoured vehicle history and archives. Bovington, UK. Diakses dari https://tankmuseum.org",
+    "Zaloga, S. J. (2008). Armored fighting vehicles of World War II. Oxford, UK: Osprey Publishing.",
+    "Encyclopaedia Britannica. (n.d.). Tank. Diakses dari https://www.britannica.com",
+    "Wikipedia contributors. (n.d.). Tankette. Wikipedia, The Free Encyclopedia. Diakses dari https://en.wikipedia.org/wiki/Tankette"
+  ],
+
+  "card_tank": {
+    "judul": "Tankette",
+    "gambar": "TKS-Card.jpg",
+    "keterangan_gambar": "Tanket TKS di museum tentara polandia",
+    "kelas": "Ringan",
+    "peran": "Mendukung serangan infantri ringan dan pengintaian",
+    "senjata_utama": "Senapan mesin ringan atau meriam 20 mm",
+    "perlindungan": "Tipis"
+  }
+}
