@@ -1,48 +1,39 @@
 ﻿{
-  "title": "",
-  "pengenalan": "",
-  "karakteristik": "",
-  "sejarah": "",
+  "title": "Cruiser Tank",
+  "pengenalan": "Cruiser tank merupakan klasifikasi tank yang dikembangkan terutama oleh Britania Raya pada periode antar-perang dan Perang Dunia II. Jenis tank ini dirancang dengan penekanan utama pada kecepatan dan mobilitas, sehingga mampu melakukan operasi manuver cepat, eksploitasi terobosan, serta penyerangan terhadap sasaran di belakang garis musuh. Dalam doktrin Inggris, cruiser tank berperan sebagai unsur ofensif yang bergerak cepat, berbeda dari infantry tank yang difokuskan pada dukungan langsung bagi pasukan infanteri.\n\nSecara teknis, cruiser tank memiliki lapisan baja yang relatif lebih tipis dibandingkan infantry tank, namun dipersenjatai dengan meriam yang memadai untuk menghadapi tank musuh pada masanya. Konsep cruiser tank mencerminkan pemisahan peran dalam doktrin lapis baja Inggris sebelum dan selama Perang Dunia II. Setelah perang berakhir, klasifikasi cruiser tank secara bertahap ditinggalkan seiring berkembangnya konsep main battle tank, yang menggabungkan peran mobilitas dan perlindungan ke dalam satu platform utama.     ",
+  "karakteristik": "Cruiser tank merupakan jenis tank yang dirancang dengan penekanan utama pada kecepatan dan mobilitas operasional. Kendaraan ini umumnya memiliki bobot yang lebih ringan dibandingkan infantry tank, dengan tujuan memungkinkan pergerakan cepat dan manuver jarak jauh di medan pertempuran. Cruiser tank biasanya diawaki oleh empat hingga lima personel dengan pembagian tugas yang jelas, sehingga mendukung efektivitas tempur dalam operasi bergerak.\n\nDari sisi persenjataan, cruiser tank dilengkapi meriam berkaliber menengah yang dirancang untuk menghadapi kendaraan lapis baja musuh dan sasaran infanteri. Persenjataan tersebut didukung oleh senapan mesin sebagai senjata sekunder. Perlindungan lapis baja pada cruiser tank relatif lebih tipis dibandingkan infantry tank, karena desainnya lebih mengutamakan mobilitas daripada ketahanan terhadap tembakan langsung.\n\nDalam aspek mobilitas, cruiser tank memiliki kecepatan maksimum yang tinggi untuk standar masanya, serta kemampuan manuver yang baik di medan terbuka. Karakteristik ini menjadikannya sesuai untuk peran eksploitasi terobosan, pengejaran, dan serangan cepat terhadap sasaran strategis. Secara doktrinal, cruiser tank berfungsi sebagai unsur penyerang utama dalam konsep perang bergerak Britania Raya sebelum berkembangnya konsep tank tempur utama.",
+  "sejarah": "Konsep cruiser tank muncul di Britania Raya pada periode antar-perang sebagai bagian dari doktrin lapis baja yang membedakan peran tank berdasarkan fungsi tempurnya. Doktrin ini membagi tank menjadi dua kategori utama, yaitu infantry tank yang bertugas mendukung infanteri secara langsung, dan cruiser tank yang dirancang untuk operasi cepat dan manuver jauh. Inspirasi konsep cruiser tank berasal dari peran kavaleri dalam peperangan konvensional, yang menekankan kecepatan, penetrasi, dan eksploitasi terobosan.\n\nPada akhir 1930-an hingga awal Perang Dunia II, Britania Raya mulai memproduksi berbagai model cruiser tank, seperti seri A9, A10, dan A13. Tank-tank ini digunakan dalam tahap awal perang, termasuk kampanye di Prancis dan Afrika Utara. Pengalaman tempur menunjukkan bahwa cruiser tank memiliki keunggulan dalam mobilitas, tetapi sering mengalami keterbatasan dalam hal perlindungan lapis baja dan keandalan mekanis.\n\nSeiring berjalannya Perang Dunia II, desain cruiser tank mengalami peningkatan pada persenjataan dan perlindungan, sebagaimana terlihat pada model-model lanjutan seperti Crusader, Cromwell, dan Comet. Meskipun demikian, perbedaan peran antara cruiser tank dan infantry tank semakin dianggap tidak efisien. Setelah perang berakhir, konsep ini secara bertahap ditinggalkan dan digantikan oleh konsep main battle tank, yang menggabungkan kecepatan, daya tembak, dan perlindungan dalam satu jenis kendaraan tempur utama.",
   "jenis_tanks": [
     {
       "id": 1,
-      "judul": "",
-      "negara": "",
-      "gambar": [""],
-      "credits": [""],
-      "deskripsi": "",
-      "spesifikasi": "",
-      "prototype": false
-    },
-    {
-      "id": 2,
-      "judul": "",
-      "negara": "",
-      "gambar": [""],
-      "credits": [""],
-      "deskripsi": "",
-      "spesifikasi": "",
-      "prototype": false
-    },
-    {
-      "id": 3,
-      "judul": "",
-      "negara": "",
-      "gambar": [""],
-      "credits": [""],
-      "deskripsi": "",
-      "spesifikasi": "",
+      "judul": "Nama Tank",
+      "negara": "Negara",
+      "gambar": ["gambar.jpg"],
+      "credits": ["https://sumber-gambar"],
+      "deskripsi": "Deskripsi singkat",
+      "spesifikasi": "Spesifikasi lengkap",
       "prototype": false
     }
   ],
-  "referensi": ["", "", ""],
+  "referensi": [
+    "Chamberlain, P., & Ellis, C. (1969). British and American tanks of World War Two. London, UK: Cassell.",
+    "Fletcher, D. (2011). British cruiser tanks of World War Two. Oxford, UK: Osprey Publishing.",
+    "Forty, G. (2005). The world encyclopedia of tanks: An illustrated history of tanks from World War I to the present day. London, UK: Lorenz Books.",
+    "Hogg, I. V., & Weeks, J. (1980). Armoured fighting vehicles. London, UK: Macdonald and Jane’s.",
+    "Ogorkiewicz, R. M. (1970). Armoured forces: A history of armoured forces and their vehicles. London, UK: Arms and Armour Press.",
+    "Zaloga, S. J. (2015). Tanks of World War II. London, UK: Osprey Publishing.",
+    "The Tank Museum. (n.d.). British cruiser tanks. Bovington, UK. Diakses dari https://tankmuseum.org",
+    "Tank-AFV. (n.d.). British cruiser tanks (A9–A34). Diakses dari https://tank-afv.com",
+    "Encyclopaedia Britannica. (n.d.). Tank. Diakses dari https://www.britannica.com",
+    "Wikipedia contributors. (n.d.). Cruiser tank. Wikipedia, The Free Encyclopedia. Diakses dari https://en.wikipedia.org/wiki/Cruiser_tank"
+  ],
   "card_tank": {
-    "judul": "",
+    "judul": "Medium Tank",
     "gambar": "",
     "keterangan_gambar": "",
-    "kelas": "",
-    "peran": "",
-    "senjata_utama": "",
-    "perlindungan": ""
+    "kelas": "Sedang",
+    "peran": "Tulang punggung pasukan",
+    "senjata_utama": "Meriam kaliber sedang",
+    "perlindungan": "Menengah"
   }
 }

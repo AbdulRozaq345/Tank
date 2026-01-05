@@ -589,9 +589,10 @@
     "Wikipedia contributors. (n.d.). Medium tank. Wikipedia, The Free Encyclopedia. Diakses dari https://en.wikipedia.org/wiki/Medium_tank"
   ],
   "card_tank": {
-    "judul": "",
-    "gambar": "",
-    "keterangan_gambar": "",
+    "judul": "Medium Tank",
+    "gambar": "gambar.jpg",
+    "keterangan_gambar": "keterangan gambar tersebut",
+    "credits": ["https://sumber-gambar"],
     "kelas": "",
     "peran": "",
     "senjata_utama": "",
