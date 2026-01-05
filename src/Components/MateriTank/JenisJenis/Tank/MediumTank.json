@@ -423,7 +423,9 @@
       "judul": "Merkava Mk II",
       "negara": "Israel",
       "gambar": ["Merkava-MK-II.jpg"],
-      "credits": ["https://upload.wikimedia.org/wikipedia/commons/7/79/Merkava-2-latrun-2.jpg"],
+      "credits": [
+        "https://upload.wikimedia.org/wikipedia/commons/7/79/Merkava-2-latrun-2.jpg"
+      ],
       "deskripsi": "Merkava Mk II adalah penyempurnaan awal dari konsep Merkava yang memperkuat proteksi awak, sistem komunikasi, dan kemampuan operasional dibanding varian pertama. Varian ini menggabungkan pengalaman tempur sebelumnya untuk memperbaiki aspek kelangsungan hidup kru, mobilitas, dan kemampuan dukungan infanteri. Mk II tetap mempertahankan ciri khas desain yang berfokus pada keselamatan kru dan kemampuan adaptasi terhadap kebutuhan khusus medan.\n\nDalam konteks tugasnya, Merkava Mk II berfungsi sebagai platform yang lebih matang untuk operasi regional Israel, mendemonstrasikan bagaimana integrasi pengalaman lapangan ke dalam update desain dapat meningkatkan efektivitas taktis dan daya tahan jangka panjang sebuah sistem persenjataan.",
       "spesifikasi": "Berat tempur ~60 ton; awak 4; persenjataan utama meriam 105 mm; persenjataan sekunder MG; peningkatan proteksi, sistem komunikasi dan ergonomi dibanding Mk I; mesin diesel bertenaga sekitar 900 hp; kecepatan maksimum ~46 km/jam; jangkauan operasi ratusan kilometer; fokus pada keselamatan kru dan adaptasi misi.",
       "prototype": false
@@ -433,7 +435,9 @@
       "judul": "Merkava Mk III",
       "negara": "Israel",
       "gambar": ["Merkava-MK-III.jpg"],
-      "credits": ["https://commons.wikimedia.org/wiki/File:Merkava-Mk4m-whiteback01.jpg#/media/Berkas:Merkava-Mk4m-whiteback01.jpg"],
+      "credits": [
+        "https://commons.wikimedia.org/wiki/File:Merkava-Mk4m-whiteback01.jpg#/media/Berkas:Merkava-Mk4m-whiteback01.jpg"
+      ],
       "deskripsi": "Merkava Mk III membawa peningkatan signifikan pada proteksi, daya tembak, dan sistem elektronik dibanding pendahulunya, menjadikannya platform andalan untuk operasi intensif yang menuntut ketahanan dan fleksibilitas. Mk III memperkenalkan fitur-fitur yang mendukung operasi perkotaan dan skenario pertempuran modern, termasuk perbaikan pada sistem kendali tembak dan kemampuan autocannon/meriam. Fokus pada keselamatan kru dan modularitas tetap menjadi pilar desain, dengan tambahan kemampuan untuk menerima paket proteksi dan sistem sensor yang lebih canggih.\n\nVarian ini memperlihatkan komitmen berkelanjutan untuk menyesuaikan desain platform terhadap ancaman baru, serta menegaskan pentingnya integrasi pengalaman tempur nyata dalam pengembangan kendaraan lapis baja nasional yang efektif.",
       "spesifikasi": "Berat tempur ~65–70 ton; awak 4; persenjataan utama meriam 120 mm pada varian modern; persenjataan sekunder MG; lapis baja komposit dan kapasitas internal untuk evakuasi/angkut personel tambahan; mesin diesel bertenaga 900–1.200 hp; kecepatan maksimum ~60 km/jam; jangkauan ratusan kilometer; dirancang untuk proteksi kru dan modularitas proteksi.",
       "prototype": false
@@ -442,8 +446,8 @@
       "id": 38,
       "judul": "Leclerc",
       "negara": "Prancis",
-      "gambar": ["gambar.png"],
-      "credits": ["https://sumber-gambar"],
+      "gambar": ["Leclerc.jpg"],
+      "credits": ["https://id.wikipedia.org/wiki/Berkas:Leclerc-IMG_1744.jpg"],
       "deskripsi": "Leclerc adalah tank utama Prancis generasi modern yang menggabungkan otomasi, modularitas, dan sistem komputerisasi untuk meningkatkan efektivitas kru dan kemampuan tembak. Dirancang untuk operasi gabungan modern, Leclerc menonjol dalam hal kecepatan reaksi, sistem kontrol tembak otomatis, dan arsitektur modular yang memudahkan upgrade. Pendekatan ini membuat Leclerc cocok untuk misi yang memerlukan kecepatan dan akurasi tinggi serta kemampuan integrasi data.\n\nDalam pengoperasian, Leclerc memberi contoh bagaimana otomatisasi dan modularitas dapat meningkatkan produktivitas kru dan mempermudah pemeliharaan serta perbaikan. Keunggulan teknis ini juga menuntut strategi dukungan logistik dan pelatihan yang baik agar manfaat penuh platform dapat diwujudkan di lapangan.",
       "spesifikasi": "Berat tempur ~54–58 ton; awak 3–4; persenjataan utama meriam 120 mm smoothbore; persenjataan sekunder MG; lapis baja komposit modular dan opsi proteksi aktif/pasif pada varian modern; mesin diesel/ MTU sekitar 1.500 hp; kecepatan maksimum ~72 km/jam; jangkauan ~450–600 km; otomatisasi tinggi dan modularitas untuk upgrade cepat.",
       "prototype": false
@@ -452,8 +456,10 @@
       "id": 39,
       "judul": "K1",
       "negara": "Korea Selatan",
-      "gambar": ["gambar.png"],
-      "credits": ["https://sumber-gambar"],
+      "gambar": ["K1.jpg"],
+      "credits": [
+        "https://commons.wikimedia.org/wiki/File:2013.4.1_%EC%9C%A1%EA%B5%B011%EC%82%AC%EB%8B%A8_%EC%95%BC%EC%99%B8%EA%B8%B0%EB%8F%99%EC%A0%84%EC%88%A0%ED%9B%88%EB%A0%A8_Field_Training_Exercise,_Republic_of_Korea_Army_11th_Division_(8617306085).jpg#/media/Berkas:2013.4.1_%EC%9C%A1%EA%B5%B011%EC%82%AC%EB%8B%A8_%EC%95%BC%EC%99%B8%EA%B8%B0%EB%8F%99%EC%A0%84%EC%88%A0%ED%9B%88%EB%A0%A8_Field_Training_Exercise,_Republic_of_Korea_Army_11th_Division_(8617306085).jpg"
+      ],
       "deskripsi": "K1 adalah tank utama yang dikembangkan Korea Selatan untuk menjawab kebutuhan pertahanan nasional di lingkungan regional yang menantang. Platform ini menggabungkan teknologi transfer dan adaptasi lokal untuk mencapai keseimbangan antara mobilitas, proteksi, dan daya tembak sesuai karakteristik medan Korea. Pengembangan K1 menandai langkah penting dalam kemandirian industri pertahanan Korea Selatan serta kemampuan untuk merancang sistem yang disesuaikan dengan kebutuhan geografis dan taktis negara.\n\nSecara operasional, K1 menjadi dasar bagi evolusi platform tempur Korea yang terus diupgrade untuk menanggapi ancaman baru, serta menunjukkan bagaimana program domestikasi teknologi dapat meningkatkan kapabilitas strategis dan fleksibilitas taktis bagi angkatan bersenjata nasional.",
       "spesifikasi": "Berat tempur ~50–53 ton; awak 4; persenjataan utama meriam 105 mm pada versi awal dan upgrade ke 120 mm pada varian lanjutan; persenjataan sekunder MG; lapis baja komposit dan paket proteksi lokal; mesin diesel sekitar 1.200 hp; kecepatan maksimum ~65 km/jam; jangkauan operasi beberapa ratus kilometer; dikembangkan untuk kondisi medan Korea dengan fokus mobilitas dan proteksi seimbang.",
       "prototype": false
@@ -462,8 +468,10 @@
       "id": 40,
       "judul": "Type 59",
       "negara": "Tiongkok",
-      "gambar": ["gambar.png"],
-      "credits": ["https://sumber-gambar"],
+      "gambar": ["Type-59.jpg"],
+      "credits": [
+        "https://commons.wikimedia.org/wiki/File:Type_59_tank_in_Military_Museum_of_the_Chinese_People%27s_Revolution_20180219.jpg#/media/Berkas:Type_59_tank_in_Military_Museum_of_the_Chinese_People's_Revolution_20180219.jpg"
+      ],
       "deskripsi": "Type 59 adalah tank utama Tiongkok yang awalnya berbasis desain Soviet dan kemudian dikembangkan lebih lanjut secara domestik untuk memenuhi kebutuhan militer nasional. Sebagai salah satu platform awal produksi massal, Type 59 menjadi basis bagi banyak varian dan upgrade lokal yang meningkatkan proteksi, persenjataan, dan sistem elektrikal seiring waktu. Pengembangan Type 59 menggambarkan proses adaptasi teknologi asing ke dalam kapabilitas industri dalam negeri serta strategi peningkatan kapasitas militer secara bertahap.\n\nDalam praktiknya, Type 59 banyak dioperasikan dalam konflik regional dan oleh negara-negara yang menerima paket bantuan atau impor dari Tiongkok; platform ini menjadi contoh bagaimana desain awal dapat diperpanjang relevansinya melalui program modernisasi yang berkelanjutan dan penyesuaian terhadap kebutuhan pengguna.",
       "spesifikasi": "Berat tempur ~36–40 ton; awak 4; persenjataan utama meriam 100 mm pada model asli (varian kemudian dapat mengadopsi meriam 105/125 mm), persenjataan sekunder MG; lapis baja hingga ~100 mm efektif pada beberapa titik setelah upgrade; mesin diesel ~520–580 hp; kecepatan maksimum ~50–60 km/jam; jangkauan operasi beberapa ratus kilometer; platform berbasis desain Soviet dengan banyak varian lokal.",
       "prototype": false
@@ -472,8 +480,10 @@
       "id": 41,
       "judul": "Type 69",
       "negara": "Tiongkok",
-      "gambar": ["gambar.png"],
-      "credits": ["https://sumber-gambar"],
+      "gambar": ["Type-69.jpg"],
+      "credits": [
+        "https://commons.wikimedia.org/wiki/File:Type_69-II_Iraq.jpg#/media/File:Type_69-II_Iraq.jpg"
+      ],
       "deskripsi": "Type 69 lahir sebagai langkah evolusi dari keluarga Type 59, bertujuan meningkatkan kemampuan tempur dan daya tahan kendaraan dalam menghadapi konteks konflik regional pasca-Perang Dingin. Pengembangannya menggabungkan pelajaran dari penggunaan massal Type 59—yakni perlunya kombinasi antara biaya produksi yang efisien dan kemampuan bertahan yang memadai—sehingga Type 69 mencoba menyeimbangkan peningkatan proteksi, penyesuaian persenjataan, serta penyempurnaan sistem kendali dan komunikasi. Dalam praktiknya, kendaraan ini sering menjadi platform untuk uji coba upgrade domestik termasuk sistem kendali tembak yang lebih baik, varian mesin yang disesuaikan, dan opsi perlindungan tambahan untuk meningkatkan kemampuan operasional di berbagai iklim.\n\nSecara operasional, Type 69 banyak digunakan oleh angkatan bersenjata domestik dan beberapa negara mitra melalui program ekspor, sehingga peran utamanya bukan semata-mata sebagai tank unggul teknologi, melainkan sebagai platform fleksibel yang dapat diadaptasi sesuai kebutuhan pengguna. Warisan Type 69 terlihat pada jalur modernisasi industri pertahanan yang memprioritaskan kemampuan adaptasi desain dan kesempatan untuk memodifikasi kendaraan sesuai kondisi lokal, menjaga relevansi platform ini dalam spektrum konflik rendah hingga menengah.",
       "spesifikasi": "Berat tempur ~36–40 ton; awak 4; persenjataan utama meriam 100–105 mm pada varian upgrade; persenjataan sekunder MG; lapis baja sedang dan opsi reaktiv pada varian modern; mesin diesel sekitar 580–700 hp; kecepatan maksimum ~50–60 km/jam; jangkauan ratusan kilometer; dirancang sebagai perbaikan kemampuan dari Type 59 dengan opsi modernisasi.",
       "prototype": false
@@ -482,8 +492,10 @@
       "id": 42,
       "judul": "Type 85",
       "negara": "Tiongkok",
-      "gambar": ["gambar.png"],
-      "credits": ["https://sumber-gambar"],
+      "gambar": ["Type-85.jpg"],
+      "credits": [
+        "https://commons.wikimedia.org/wiki/File:Chinese_Type_85-IIM_Tank.jpg"
+      ],
       "deskripsi": "Type 85 muncul sebagai upaya industri pertahanan Tiongkok untuk mengejar kemampuan tempur modern, dengan fokus pada peningkatan proteksi, daya tembak, dan sistem elektronik dibanding generasi sebelumnya. Pengembangan Type 85 melibatkan integrasi teknologi baru yang mampu meningkatkan akurasi tembakan dan efektivitas taktis, serta kemampuan untuk mengakomodasi paket-paket perlindungan tambahan. Dari segi doktrin, Type 85 diposisikan untuk mendukung operasi mobile dan menghadapi ancaman regional yang semakin kompleks, sehingga platform ini menunjang upaya modernisasi angkatan darat yang mencari keseimbangan antara performa dan biaya produksi.\n\nPenggunaan Type 85 menunjukkan bagaimana negara yang sedang mengembangkan kapasitas industri dapat mengejar peningkatan bertahap pada kendaraan lapis baja: platform ini berfungsi sebagai batu loncatan bagi varian-varian lanjutan dan menjadi dasar bagi penyesuaian taktis yang diperlukan dalam pelatihan, operasi penjagaan perbatasan, dan tugas-tugas regional. Fleksibilitas dalam modifikasi dan upgrade membantu memperpanjang masa relevansi kendaraan ini bagi pengguna domestik dan negara-negara mitra yang mengadopsinya.",
       "spesifikasi": "Berat tempur ~40–45 ton; awak 3–4; persenjataan utama meriam 105 mm atau 125 mm tergantung varian; persenjataan sekunder MG; lapis baja komposit dan opsi reaktiv pada varian modern; mesin diesel berkisar 800–1.000 hp; kecepatan maksimum ~55–65 km/jam; jangkauan operasi ratusan kilometer; dikembangkan untuk peningkatan kapabilitas tempur domestik Tiongkok.",
       "prototype": false
@@ -492,8 +504,10 @@
       "id": 43,
       "judul": "T-84",
       "negara": "Ukraina",
-      "gambar": ["gambar.png"],
-      "credits": ["https://sumber-gambar"],
+      "gambar": ["T-84.jpg"],
+      "credits": [
+        "https://commons.wikimedia.org/wiki/File:Strong_Europe_Tank_Challenge_2018_(42054365704)_(cropped).jpg#/media/File:Strong_Europe_Tank_Challenge_2018_(42054365704)_(cropped).jpg"
+      ],
       "deskripsi": "T-84 adalah manifestasi upaya Ukraina untuk mengembangkan platform lapis baja modern berbasis pengalaman warisan Soviet namun diarahkan pada kebutuhan nasional pasca-Soviet. Dirancang sebagai pengembangan dari garis T-80, T-84 menonjolkan elemen-elemen proteksi modular, sistem persenjataan yang disesuaikan, dan perhatian lebih pada keselamatan awak serta interoperabilitas elektronik. Pengembangan lokal juga mencoba memasukkan aspek-aspek perawatan dan kemampuan servis di lingkungan operasi regional, sehingga platform ini mencerminkan kebutuhan negara kecil-menengah untuk mandiri secara industri dalam memodernisasi peralatan pertahanan.\n\nSecara operasional, T-84 digunakan sebagai simbol ambisi industri pertahanan Ukraina untuk menyediakan kendaraan tempur yang relevan bagi kondisi geografis dan taktis setempat. Meskipun menghadapi tantangan produksi dan dukungan logistik skala besar, T-84 menjadi platform penting bagi pengembangan keahlian teknis lokal dan pengujian konsep proteksi modular serta sistem kendali tembak yang ditujukan pada lingkungan konflik kontemporer.",
       "spesifikasi": "Berat tempur ~48–52 ton; awak 3; persenjataan utama 125 mm smoothbore dengan autoloader pada varian modern; persenjataan sekunder MG; lapis baja komposit dan sistem proteksi aktif pada varian canggih; mesin diesel berkekuatan ~1.200 hp pada varian upgrade; kecepatan maksimum ~65 km/jam; jangkauan operasi beberapa ratus kilometer; platform hasil pengembangan Ukraina dari garis T-80 dengan fokus pada modularitas dan proteksi kru.",
       "prototype": false
@@ -502,8 +516,10 @@
       "id": 44,
       "judul": "T-90M",
       "negara": "Rusia",
-      "gambar": ["gambar.png"],
-      "credits": ["https://sumber-gambar"],
+      "gambar": ["T-90M.jpg"],
+      "credits": [
+        "https://commons.wikimedia.org/wiki/File:T-90M.jpg#/media/File:T-90M.jpg"
+      ],
       "deskripsi": "T-90M merupakan salah satu evolusi modern dari keluarga T-90, yang menitikberatkan pada peningkatan perlindungan, kemampuan deteksi dan kendali tembak, serta sistem kelangsungan hidup kru. Pengembangan varian ini menggabungkan pengalaman operasional dari konflik-konflik regional dan mencoba mengintegrasikan solusi proteksi aktif, lapis baja komposit yang diperkuat, serta sensor yang meningkatkan kesadaran situasional. Pendekatan pragmatis terlihat dari upaya mempertahankan biaya produksi yang relatif efisien sambil menambahkan elemen-elemen kritis untuk menghadapi ancaman kinetik dan hululed yang semakin canggih.\n\nDi sini, T-90M berfungsi sebagai platform yang disesuaikan untuk kebutuhan tempur modern—memperkuat kemampuan bertahan di medan yang padat ancaman dan memungkinkan keterlibatan yang lebih presisi. Varian ini juga banyak diorientasikan untuk pasar ekspor sehingga kompromi antara performa dan biaya menjadi salah satu faktor penentu dalam desain dan penyebarannya ke angkatan bersenjata mitra.",
       "spesifikasi": "Berat tempur ~46–48 ton; awak 3; persenjataan utama 125 mm smoothbore dengan autoloader; persenjataan sekunder MG; lapis baja komposit dan paket reaktiv serta sistem proteksi aktif; mesin diesel ~1.000–1.100 hp; kecepatan maksimum ~60 km/jam; jangkauan ~500 km; varian modern T-90 yang menekankan proteksi dan sensor ditingkatkan.",
       "prototype": false
@@ -512,8 +528,10 @@
       "id": 45,
       "judul": "K2 Black Panther",
       "negara": "Korea Selatan",
-      "gambar": ["gambar.png"],
-      "credits": ["https://sumber-gambar"],
+      "gambar": ["K2-Black-Panther.jpg"],
+      "credits": [
+        "https://commons.wikimedia.org/wiki/File:U.S.,_ROK_forces_forge_interoperability_with_combined_arms_exercise_-_8_of_8.jpg#/media/File:U.S.,_ROK_forces_forge_interoperability_with_combined_arms_exercise_-_8_of_8.jpg"
+      ],
       "deskripsi": "K2 Black Panther adalah perwujudan upaya Korea Selatan untuk membangun tank utama generasi lanjut yang menggabungkan teknologi mobilitas tinggi, sistem tembak canggih, dan solusi proteksi modern. Program K2 menekankan kemandirian industri pertahanan, integrasi subsistem lokal, dan adaptasi terhadap medan Korea yang menuntut kelincahan tinggi serta kemampuan bergerak di berbagai kondisi iklim. Selain itu, K2 fokus pada otomatisasi dan penggunaan sensor untuk meningkatkan efektivitas awak, sehingga platform ini mencerminkan perpaduan antara teknologi manufaktur modern dan desain taktis kontemporer.\n\nDalam operasi, K2 diposisikan untuk memaksimalkan manuver dan presisi tembakan dalam skenario lapangan terbuka maupun pertempuran kombinasi. Keberhasilannya memperkuat reputasi industri pertahanan domestik Korea Selatan dan membuka peluang ekspor, sambil menunjukkan bahwa desain lokal dapat diselaraskan dengan kebutuhan operasi regional yang spesifik serta standar interoperabilitas militer modern.",
       "spesifikasi": "Berat tempur ~55–60 ton; awak 3–4; persenjataan utama meriam 120 mm smoothbore; persenjataan sekunder MG; lapis baja komposit dan paket reaktiv, proteksi aktif pada varian terbaru; mesin diesel ~1.500 hp; kecepatan maksimum ~70 km/jam; jangkauan operasi ~450–500 km; sistem kontrol tembak canggih dan fokus pada mobilitas tinggi serta kemampuan integrasi elektronik.",
       "prototype": false
@@ -522,8 +540,10 @@
       "id": 46,
       "judul": "M1 Abrams (M1A3)",
       "negara": "Amerika Serikat",
-      "gambar": ["gambar.png"],
-      "credits": ["https://sumber-gambar"],
+      "gambar": ["M1-Abrams.jpg"],
+      "credits": [
+        "https://commons.wikimedia.org/wiki/File:M1A2_SEP_v3.jpg#/media/File:M1A2_SEP_v3.jpg"
+      ],
       "deskripsi": "M1A3 adalah iterasi lanjutan dari keluarga Abrams yang berada pada fase prototipe dan perencanaan, menandai upaya integrasi teknologi digital, proteksi yang disempurnakan, dan efisiensi operasional dalam satu paket. Fokus pengembangan meliputi kemampuan jaringan tempur yang lebih baik, sistem kendali tembak yang diperbarui, serta opsi paket proteksi modular untuk menyesuaikan ancaman yang berbeda. Sebagai prototipe, M1A3 menjadi laboratorium untuk eksperimen teknologi yang dirancang untuk menjaga relevansi platform di medan tempur modern di mana informasi dan kemampuan interoperabilitas menjadi kunci efektivitas.\n\nSebagai kendaraan percobaan, M1A3 bertujuan menggabungkan pelajaran dari operasi kontemporer—termasuk kebutuhan logistik dan dukungan teknis—dengan solusi teknis yang meningkatkan kelangsungan hidup kru dan kemampuan deteksi. Peran prototipe ini bukan sekadar mengganti generasi sebelumnya, tetapi menyediakan jalur evolusi yang memungkinkan peningkatan bertahap dan pengujian sistem sebelum adopsi skala luas, sehingga menjaga keseimbangan antara inovasi dan kesiapan tempur operasional.",
       "spesifikasi": "Berat tempur perkiraan 60–70 ton (prototipe/estimasi), awak 4; persenjataan utama 120 mm smoothbore; persenjataan sekunder MG; lapis baja komposit dan paket proteksi modular; mesin turbin ~1.500 hp; kecepatan maksimum ~60–70 km/jam; integrasi sistem digital, sensor dan opsi proteksi aktif sebagai fokus pengembangan M1A3.",
       "prototype": true
@@ -532,8 +552,10 @@
       "id": 47,
       "judul": "Leopard 2A7",
       "negara": "Jerman",
-      "gambar": ["gambar.png"],
-      "credits": ["https://sumber-gambar"],
+      "gambar": ["Leopard-2A7.jpg"],
+      "credits": [
+        "https://commons.wikimedia.org/wiki/File:Tank_Leopard_2A7_NATO_Days_2022.jpg"
+      ],
       "deskripsi": "Leopard 2A7 adalah salah satu varian terbaru dari keluarga Leopard 2 yang difokuskan untuk operasi di lingkungan perkotaan dan konflik modern, dengan peningkatan pada sistem proteksi, kemampuan deteksi, dan integrasi data. Pengembangan A7 menekankan fleksibilitas misi: kemampuan untuk menghadapi ancaman hululed, munisi berpemandu, serta operasi gabungan bersama platform lain melalui sistem komunikasi yang canggih. Platform ini juga menonjolkan pemeliharaan dan upgrade berkelanjutan sebagai bagian dari strategi mempertahankan relevansi jangka panjang kendaraan lapis baja generasi modern.\n\nDalam praktiknya, Leopard 2A7 memberikan kombinasi proteksi dan mobilitas yang sesuai untuk peran tempur masa kini, sambil menawarkan opsi modular untuk menyesuaikan perlindungan dan sensor sesuai kebutuhan misi. Varian ini menjadi contoh kemampuan industri Eropa dalam menyajikan platform standar tinggi yang dapat diupgrade terus menerus untuk menghadapi dinamika medan dan ancaman baru.",
       "spesifikasi": "Berat tempur ~62–68 ton; awak 4; persenjataan utama meriam 120 mm Rheinmetall; persenjataan sekunder MG; lapis baja komposit dan paket reaktiv serta solusi proteksi untuk operasi perkotaan; mesin MTU ~1.500 hp; kecepatan maksimum ~68 km/jam; jangkauan operasi ~500+ km; varian A7 fokus pada proteksi, sensor dan interoperabilitas untuk misi modern.",
       "prototype": false
@@ -542,8 +564,10 @@
       "id": 48,
       "judul": "Type 10",
       "negara": "Jepang",
-      "gambar": ["gambar.png"],
-      "credits": ["https://sumber-gambar"],
+      "gambar": ["Type-10.jpg"],
+      "credits": [
+        "https://commons.wikimedia.org/wiki/File:Type10MBT.jpg#/media/Berkas:Type10MBT.jpg"
+      ],
       "deskripsi": "Type 10 adalah jawaban Jepang terhadap kebutuhan kendaraan lapis baja yang ringan, lincah, dan terintegrasi dengan sistem komando modern, dirancang khusus untuk medan dan kebutuhan pertahanan nasional Jepang. Pendekatan desain Type 10 menekankan modularitas armor, kemampuan jaringan taktis, dan sistem kendali tembak presisi yang memudahkan pengerahan di wilayah dengan infrastruktur terbatas. Fokus juga diberikan pada keseimbangan antara mobilitas strategis dan kelangsungan hidup awak, sehingga platform ini cocok untuk respons cepat dan operasi pertahanan terkoordinasi di lingkungan geografis yang menantang.\n\nSecara operasional, Type 10 memungkinkan pergeseran taktis yang cepat dan ketepatan penargetan berkat integrasi sensor dan komunikasi digital. Sebagai platform modern yang dikembangkan untuk kebutuhan domestik, Type 10 juga menunjukkan bagaimana desain nasional dapat mempertimbangkan kendala logistik dan kebutuhan interoperabilitas dengan mitra sambil menjaga fokus pada efisiensi operasional dan perlindungan kru.",
       "spesifikasi": "Berat tempur ~40 ton; awak 3–4; persenjataan utama meriam 120 mm; persenjataan sekunder MG; lapis baja modular komposit dan opsi reaktiv; mesin diesel sekitar 1.200 hp; kecepatan maksimum ~70 km/jam; jangkauan ~400–500 km; dirancang ringan dan lincah untuk kebutuhan geografis Jepang dengan fokus modularitas dan integrasi jaringan taktis.",
       "prototype": false
@@ -552,8 +576,10 @@
       "id": 49,
       "judul": "Challenger 2",
       "negara": "Inggris",
-      "gambar": ["gambar.png"],
-      "credits": ["https://sumber-gambar"],
+      "gambar": ["Challenger-2.jpg"],
+      "credits": [
+        "https://commons.wikimedia.org/wiki/File:Challenger_II.jpg#/media/Berkas:Challenger_II.jpg"
+      ],
       "deskripsi": "Challenger 2 adalah tank utama Inggris yang dikenal karena fokusnya pada proteksi kru dan akurasi tembakan, menggunakan konsep lapis baja reaktif dan komposit untuk meningkatkan peluang kelangsungan hidup dalam serangan berat. Dirancang untuk memberikan dukungan tembakan presisi dalam konflik intens, Challenger 2 menekankan daya tahan dan kemampuan bertahan dalam operasi jangka panjang, di samping kemampuan untuk diupgrade melalui paket-paket perbaikan dan modernisasi yang memperpanjang umur platform.\n\nDalam praktiknya, Challenger 2 memberikan bukti pendekatan desain yang mengutamakan keselamatan awak dan ketangguhan operasional, dengan catatan bahwa strategi dukungan logistik dan pemeliharaan berkala menjadi faktor penentu dalam mempertahankan ketersediaan unit di medan. Varian-varian upgrade mempertahankan relevansi kendaraan ini di lingkungan ancaman modern dengan menambahkan sensor dan sistem kontrol tembak yang lebih baik.",
       "spesifikasi": "Berat tempur ~62 ton; awak 4; persenjataan utama meriam 120 mm rifled L30; persenjataan sekunder MG; lapis baja Chobham/komposit dan reaktiv pada varian upgrade; mesin Perkins/Royal Ordnance sekitar 1.200 hp; kecepatan maksimum ~59 km/jam; jangkauan operasi ratusan kilometer; dirancang untuk proteksi kru tinggi dan ketepatan tembakan.",
       "prototype": false
