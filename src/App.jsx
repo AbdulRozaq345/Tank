@@ -11,7 +11,7 @@ import "./App.css";
 import LoadingScreen from "./Components/LoadingScreen/LoadingScreen";
 
 // Lazy load untuk performa lebih baik
-const Home = lazy(() => import("./pages/Home/Home"));
+const Home = lazy(() => import("./Pages/Home/Home"));
 const Introduction = lazy(() => import("./Pages/Introduction/Introduction"));
 // const Materi = lazy(() => import("./Pages/MateriPages/MateriPages"));
 const Pendahuluan = lazy(() =>
