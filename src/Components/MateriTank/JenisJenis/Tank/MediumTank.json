@@ -1,8 +1,8 @@
 ﻿{
-  "title": "",
-  "pengenalan": "",
-  "karakteristik": "",
-  "sejarah": "",
+  "title": "Medium Tank",
+  "pengenalan": "Medium tank atau tank menengah merupakan kendaraan tempur lapis baja yang dikembangkan untuk mengisi peran utama dalam pertempuran darat, dengan menggabungkan keseimbangan antara daya tembak, perlindungan, dan mobilitas. Dibandingkan light tank, medium tank memiliki lapisan baja yang lebih tebal serta persenjataan yang lebih kuat, sementara tetap mempertahankan tingkat mobilitas yang memadai untuk operasi manuver. Karakteristik tersebut menjadikan medium tank sebagai unsur inti dalam formasi pasukan lapis baja di banyak angkatan darat.\n\nSejak kemunculannya pada periode antar-perang dan penggunaannya secara luas selama Perang Dunia II, medium tank berkembang menjadi tulang punggung kekuatan lapis baja berbagai negara. Kelas ini dirancang untuk menghadapi berbagai jenis sasaran, termasuk infanteri, kendaraan lapis baja ringan, dan tank musuh dengan tingkat perlindungan menengah. Dalam perkembangan selanjutnya, konsep medium tank menjadi dasar bagi lahirnya main battle tank (MBT), yang mengintegrasikan peran medium dan heavy tank ke dalam satu platform utama.",
+  "karakteristik": "Medium tank merupakan kendaraan tempur lapis baja yang dirancang dengan keseimbangan antara daya tembak, perlindungan, dan mobilitas, sehingga mampu menjalankan berbagai peran tempur di medan perang. Kendaraan ini umumnya memiliki bobot dan dimensi yang lebih besar dibandingkan light tank, serta diawaki oleh tiga hingga lima personel dengan pembagian tugas yang lebih terstruktur, termasuk pengemudi, penembak, pengisi amunisi, dan komandan.\n\nPersenjataan utama medium tank biasanya berupa meriam berkaliber menengah, yang efektif untuk menghadapi infanteri, kendaraan lapis baja ringan, serta tank musuh dengan perlindungan setara. Persenjataan tersebut didukung oleh senapan mesin sebagai senjata sekunder. Dari sisi perlindungan, medium tank dilengkapi lapisan baja yang lebih tebal dan lebih menyeluruh dibandingkan light tank, memberikan tingkat ketahanan yang lebih baik terhadap tembakan senjata anti-tank ringan hingga menengah.\n\nDalam aspek mobilitas, medium tank tetap dirancang untuk memiliki kecepatan dan daya jelajah yang cukup tinggi, memungkinkan operasi manuver dalam skala besar. Kombinasi karakteristik tersebut menjadikan medium tank sebagai elemen utama dalam pertempuran lapis baja, baik dalam operasi ofensif maupun defensif, serta sebagai penghubung antara fleksibilitas tank ringan dan kekuatan proteksi tank berat.",
+  "sejarah": "Konsep medium tank mulai berkembang pada periode antar-Perang Dunia sebagai respons atas keterbatasan tank ringan dan tank berat yang digunakan secara terpisah. Tank ringan dinilai memiliki perlindungan dan daya tembak yang terbatas, sementara tank berat cenderung lambat dan sulit diproduksi dalam jumlah besar. Dalam konteks tersebut, medium tank dirancang sebagai kompromi yang mampu menjalankan peran tempur utama dengan keseimbangan antara mobilitas, perlindungan, dan daya tembak.\n\nPada Perang Dunia II, medium tank menjadi tulang punggung kekuatan lapis baja banyak negara. Kendaraan seperti T-34, Panzer IV, dan M4 Sherman menunjukkan bahwa medium tank dapat digunakan secara efektif dalam berbagai kondisi pertempuran, baik dalam operasi manuver cepat maupun pertempuran konvensional. Pengalaman perang ini menegaskan bahwa medium tank merupakan kelas yang paling fleksibel dan ekonomis untuk produksi massal dan penggunaan luas di medan perang.\n\nSetelah Perang Dunia II, perkembangan teknologi persenjataan dan lapisan baja mendorong perubahan dalam klasifikasi tank. Batas antara medium dan heavy tank menjadi semakin kabur, hingga akhirnya melahirkan konsep main battle tank (MBT) yang menggabungkan peran kedua kelas tersebut. Meskipun istilah medium tank secara bertahap ditinggalkan dalam klasifikasi modern, perannya dalam sejarah tetap signifikan sebagai fondasi utama bagi evolusi tank tempur modern.",
   "jenis_tanks": [
     {
       "id": 1,
@@ -575,7 +575,19 @@
       "prototype": false
     }
   ],
-  "referensi": ["", "", ""],
+  "referensi": [
+    "Chamberlain, P., & Ellis, C. (1969). British and American tanks of World War Two. London, UK: Cassell.",
+    "Forty, G. (2005). The world encyclopedia of tanks: An illustrated history of tanks from World War I to the present day. London, UK: Lorenz Books.",
+    "Jentz, T. L. (1996). Panzertruppen: The complete guide to the creation and combat employment of Germany’s tank force, 1933–1942. Atglen, PA: Schiffer Publishing.",
+    "Ogorkiewicz, R. M. (1970). Armoured forces: A history of armoured forces and their vehicles. London, UK: Arms and Armour Press.",
+    "Zaloga, S. J. (1999). Armored champion: The top tanks of World War II. Mechanicsburg, PA: Stackpole Books.",
+    "Zaloga, S. J. (2015). Tanks of World War II. London, UK: Osprey Publishing.",
+    "Hogg, I. V., & Weeks, J. (1980). Armoured fighting vehicles. London, UK: Macdonald and Jane’s.",
+    "The Tank Museum. (n.d.). Tank history and vehicle archives. Bovington, UK. Diakses dari https://tankmuseum.org",
+    "Tank-AFV. (n.d.). World War II armored fighting vehicles. Diakses dari https://tank-afv.com",
+    "Encyclopaedia Britannica. (n.d.). Tank. Diakses dari https://www.britannica.com",
+    "Wikipedia contributors. (n.d.). Medium tank. Wikipedia, The Free Encyclopedia. Diakses dari https://en.wikipedia.org/wiki/Medium_tank"
+  ],
   "card_tank": {
     "judul": "",
     "gambar": "",
