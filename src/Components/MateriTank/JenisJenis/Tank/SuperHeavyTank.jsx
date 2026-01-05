@@ -1,4 +1,4 @@
-﻿import MateriMetadata from "../../materiMetadata";
+﻿import MateriMetadata from "../../MateriMetadata";
 import data from "./SuperHeavyTank.json";
 const SuperHeavyTank = () => <><MateriMetadata TankData={data} /></>;
 export default SuperHeavyTank;
