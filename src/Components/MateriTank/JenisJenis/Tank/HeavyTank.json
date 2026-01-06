@@ -1,23 +1,133 @@
 ﻿{
-  "title": "",
-  "pengenalan": "",
-  "karakteristik": "",
-  "sejarah": "",
+  "title": "Heavy Tank",
+  "pengenalan": "Heavy tank merupakan klasifikasi tank yang dirancang dengan penekanan utama pada perlindungan lapis baja yang sangat tebal dan daya tembak tinggi. Jenis tank ini dikembangkan untuk menghadapi pertempuran frontal melawan pertahanan musuh yang kuat, termasuk tank lawan dan posisi pertahanan permanen. Dalam doktrin militer, heavy tank berfungsi sebagai unsur pemukul utama yang mampu menembus garis pertahanan dan memberikan keunggulan tembak di medan pertempuran.\n\nKonsep heavy tank mulai berkembang secara signifikan pada periode antar-Perang Dunia, namun mencapai puncak penggunaannya selama Perang Dunia II. Negara-negara seperti Jerman, Uni Soviet, dan Prancis mengembangkan heavy tank untuk mengimbangi meningkatnya kekuatan senjata anti-tank dan kebutuhan akan dominasi lapis baja. Meskipun menawarkan perlindungan dan daya tembak yang unggul, heavy tank umumnya memiliki keterbatasan pada mobilitas, kecepatan, serta kebutuhan logistik yang besar. Seiring berkembangnya teknologi pascaperang, peran heavy tank secara bertahap digantikan oleh konsep main battle tank yang menggabungkan keunggulan perlindungan, daya tembak, dan mobilitas dalam satu platform.",
+  "karakteristik": "Heavy tank dicirikan oleh penggunaan lapis baja yang sangat tebal dibandingkan dengan jenis tank lainnya, yang dirancang untuk memberikan tingkat perlindungan maksimal terhadap tembakan senjata anti-tank dan meriam tank musuh. Ketebalan baja ini menyebabkan bobot kendaraan menjadi sangat besar, sehingga heavy tank umumnya memiliki kecepatan rendah dan akselerasi yang terbatas. Mobilitasnya juga lebih rendah, terutama di medan lunak atau infrastruktur yang tidak mendukung beban berat.\n\nDari sisi persenjataan, heavy tank dilengkapi dengan meriam berkaliber besar dan memiliki daya tembak tinggi, yang ditujukan untuk menghancurkan tank lawan, bunker, dan posisi pertahanan kuat. Persenjataan utama ini biasanya didukung oleh beberapa senapan mesin sebagai senjata sekunder untuk menghadapi infanteri musuh. Awak heavy tank umumnya berjumlah lima hingga enam personel, guna mengoperasikan sistem senjata dan kendaraan secara efektif dalam pertempuran intensif.\n\nDalam doktrin operasional, heavy tank digunakan sebagai unsur terobosan atau pemukul utama dalam serangan frontal. Kendaraan ini sering ditempatkan pada sektor pertempuran yang paling berat untuk memberikan keunggulan perlindungan dan daya tembak. Namun, kompleksitas produksi, konsumsi bahan bakar yang tinggi, serta kebutuhan perawatan yang besar menjadikan heavy tank kurang efisien untuk operasi jangka panjang, terutama setelah perang berakhir dan konsep tank tempur utama mulai berkembang.",
+  "sejarah": "Konsep heavy tank berakar dari pengalaman Perang Dunia I, ketika kebutuhan akan kendaraan lapis baja yang mampu menembus pertahanan kuat dan bertahan dari tembakan musuh menjadi semakin jelas. Tank-tank awal yang dikategorikan berat pada masa tersebut memiliki ukuran besar, perlindungan tebal, dan peran utama sebagai kendaraan terobosan dalam peperangan statis. Meskipun masih terbatas secara teknis, konsep dasar heavy tank mulai terbentuk pada periode ini.\n\nPada periode antar-perang, beberapa negara mulai mengembangkan heavy tank sebagai respons terhadap kemajuan persenjataan anti-tank dan perubahan doktrin perang. Namun, heavy tank baru mencapai puncak pengembangannya selama Perang Dunia II. Jerman mengembangkan tank berat seperti Tiger I dan Tiger II dengan fokus pada dominasi daya tembak dan perlindungan. Uni Soviet mengembangkan seri KV dan kemudian IS (Iosif Stalin) yang dirancang untuk menghadapi tank Jerman dan mendukung serangan frontal. Prancis, sebelum pendudukannya oleh Jerman, mengembangkan Char B1 sebagai tank berat pendukung infanteri.\n\nPengalaman operasional selama Perang Dunia II menunjukkan bahwa heavy tank memiliki keunggulan signifikan dalam pertempuran frontal, tetapi juga menghadapi berbagai keterbatasan, termasuk keandalan mekanis yang rendah, konsumsi bahan bakar tinggi, dan kesulitan logistik. Setelah perang berakhir, perkembangan teknologi mesin, suspensi, dan persenjataan memungkinkan lahirnya konsep main battle tank, yang menggabungkan peran heavy tank dan medium tank. Akibatnya, heavy tank secara bertahap ditinggalkan sebagai klasifikasi tersendiri dan tidak lagi dikembangkan secara luas pada era pascaperang.",
   "jenis_tanks": [
     {
       "id": 1,
-      "judul": "",
-      "negara": "",
+      "judul": "A7V",
+      "negara": "Jerman",
       "gambar": [""],
       "credits": [""],
-      "deskripsi": "",
-      "spesifikasi": "",
+      "deskripsi": "A7V adalah tank berat yang dikembangkan oleh Kekaisaran Jerman pada akhir Perang Dunia I sebagai respons terhadap penggunaan tank Inggris di medan perang. Proyek ini mencerminkan upaya Jerman untuk menciptakan kendaraan lapis baja yang mampu menembus lini pertahanan musuh dan mendukung infanteri dalam serangan terobosan. A7V memiliki rancangan yang bulky dan sanggup menampung kru yang relatif besar untuk mengoperasikan beberapa senapan mesin dan meriam ringan; namun produksi yang terbatas serta keterbatasan mesin membuatnya kurang efektif dibandingkan kendaraan kontemporer. Meskipun jumlah unit A7V sedikit, peran simbolisnya signifikan sebagai representasi awal perkembangan tank di Jerman dan pengaruhnya terhadap studi-tank pascaperang.",
+      "spesifikasi": "A7V umumnya dilengkapi dengan meriam tunggal kaliber sedang sebagai persenjataan utama dan sejumlah senapan mesin untuk pertahanan terhadap infanteri. Lapis bajanya cukup tebal untuk standar ketika itu, tetapi desainnya yang panjang dan berat mempengaruhi mobilitas dan kemampuan lintas medan. Tenaga penggerak berasal dari mesin berbasis bahan bakar era awal yang menghasilkan daya terbatas, sehingga kecepatan maksimalnya rendah dan konsumsi bahan bakar tinggi. Awak kendaraan terdiri dari beberapa personel yang bertugas pada meriam, senapan mesin, serta pengemudian; perawatan dan operasi A7V membutuhkan logistik yang rumit. Secara umum, A7V menunjukkan kompromi antara perlindungan dan mobilitas yang khas pada desain heavy tank awal.",
       "prototype": false
     },
     {
       "id": 2,
-      "judul": "",
-      "negara": "",
+      "judul": "K-Wagen",
+      "negara": "Jerman",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "K-Wagen adalah konsep super-heavy tank Jerman yang dirancang pada akhir Perang Dunia I sebagai kendaraan terobosan besar dengan lapis baja tebal dan persenjataan berat. Proyek ini lahir dari kebutuhan untuk menembus pertahanan musuh yang membuat tank ringan tidak memadai; K-Wagen bercita-cita menjadi platform yang mampu menanggung meriam besar dan menghadapi tembakan artileri. Karena kompleksitas desain, bobot yang sangat besar, serta masalah manufaktur dan bahan baku saat perang, proyek tersebut tidak mencapai produksi massal. K-Wagen tetap menjadi contoh ambisi ingineris militer era itu untuk menciptakan kendaraan lapis baja yang mampu mendominasi medan perang lewat perlindungan dan daya tembak yang luar biasa.",
+      "spesifikasi": "Rancangan K-Wagen memperlihatkan ukuran dan bobot jauh melebihi tank kontemporer, dengan pembagian internal yang memungkinkan beberapa menara dan persenjataan berat. Dengan lapis baja tebal yang direncanakan, kendaraan ini akan memerlukan mesin yang sangat kuat serta sistem suspensi yang canggih untuk mendukung bobotnya—faktor yang menjadi kendala teknis utama. Sistem propulsi pada konsep awal dinilai belum memadai untuk mobilitas taktis, dan kebutuhan logistik untuk bahan bakar dan perawatan membuatnya tidak praktis dalam kondisi perang. Oleh karena itu K-Wagen tetap pada tahap konsep/prototype dan berfungsi lebih sebagai studi desain super-heavy ketimbang platform operasi nyata.",
+      "prototype": true
+    },
+    {
+      "id": 3,
+      "judul": "A1E1 Independent",
+      "negara": "Inggris",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "A1E1 Independent adalah desain tank Britania pada akhir Perang Dunia I yang menonjolkan konsep multi-turret dan kapasitas tembakan yang besar. Rancangan ini bertujuan memberikan kemampuan tembak 360 derajat melalui beberapa menara kecil, sehingga kendaraan bisa menghadapi berbagai ancaman tanpa harus memutar tubuh utama. Meskipun menjanjikan dari sisi daya tembak, konsep multi-turret menghadapi masalah kompleksitas perancangan, koordinasi awak, dan distribusi bobot yang mempengaruhi mobilitas. A1E1 dianggap penting dalam evolusi pemikiran desain tank karena menguji gagasan menara ganda/lebih dari satu dan menginspirasi diskusi tentang keseimbangan antara daya tembak, proteksi, dan mobilitas pada kendaraan berat masa depan.",
+      "spesifikasi": "A1E1 direncanakan membawa beberapa menara kecil yang dilengkapi senapan mesin dan/atau meriam ringan, dengan badan tank yang tebal untuk memberikan perlindungan. Skema propulsion dan suspensi pada waktu itu relatif sederhana, sehingga mobilitasnya terbatas dibandingkan besarnya kendaraan. Komponen internal dirancang untuk menampung awak besar sehingga koordinasi tempur menjadi tantangan tersendiri. Dari sisi teknis, A1E1 memperlihatkan tantangan integrasi banyak sistem senjata dalam satu platform, pemeliharaan yang rumit, serta kebutuhan logistik yang tinggi—faktor yang akhirnya membatasi adopsi konsep multi-turret untuk desain tank modern.",
+      "prototype": true
+    },
+    {
+      "id": 4,
+      "judul": "Char 2C",
+      "negara": "Prancis",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "Char 2C adalah tank berat Prancis yang dikembangkan setelah Perang Dunia I sebagai kendaraan lapis baja besar untuk mendukung serangan infanteri dan melintasi medan berat. Dikenal karena ukurannya yang besar dan profil yang tinggi, Char 2C merefleksikan filosofi Prancis pascaperang tentang perlunya kendaraan berat untuk penembusan. Meskipun menawarkan perlindungan dan daya tembak yang impresif pada zamannya, Char 2C menghadapi keterbatasan mobilitas dan keandalan mekanis, serta kebutuhan operasional yang rumit. Hanya sejumlah kecil yang dibangun, dan peran Char 2C lebih banyak menjadi demonstrasi teknis daripada solusi skala luas pada konflik berskala besar.",
+      "spesifikasi": "Char 2C dilengkapi dengan menara utama berisi meriam kaliber sedang dan sejumlah senapan mesin pendukung. Lapis bajanya cukup tebal untuk menahan senjata kecil hingga meriam ringan pada periode itu, tetapi bobot besar memengaruhi kecepatan dan kemampuan melintasi medan lunak. Sistem mesin dan transmisi dari era tersebut menghadapi tekanan besar akibat bobot, sehingga perawatan intensif diperlukan. Kru yang besar dan infrastruktur yang diperlukan untuk memindahkan serta mendukung kendaraan ini menjadikan Char 2C kurang praktis untuk operasi mobil yang cepat, namun ia tetap menjadi ikon ambisi desain tank berat pada antara-perang.",
+      "prototype": false
+    },
+    {
+      "id": 5,
+      "judul": "Char B1 / B1 bis",
+      "negara": "Prancis",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "Char B1 adalah salah satu heavy tank Prancis yang dikembangkan pada 1930-an untuk mendukung operasi infanteri dengan perlindungan lapis baja yang baik dan daya tembak yang memadai. Varian B1 bis membawa peningkatan mesin dan performa, serta pengaturan senjata yang unik: meriam utama di badan dan meriam tambahan di menara kecil. Desain ini menekankan kemampuan bertahan dan dukungan langsung bagi infanteri, tetapi memperlihatkan kelemahan pada mobilitas dan kompleksitas taktis karena pengaturan meriam di badan yang memerlukan kendaraan menghadapi target dengan manuver tertentu. Selama invasi 1940, Char B1 menunjukkan daya tahan dan kemampuan tembak, namun juga menjadi korban koordinasi taktik dan superioritas udara lawan.",
+      "spesifikasi": "Char B1/B1 bis dilengkapi dengan meriam besar di badan untuk menghancurkan posisi keras, serta meriam kecil di menara untuk menghadapi target lain; dilengkapi juga beberapa senapan mesin. Lapis baja memberikan perlindungan yang cukup untuk melawan senjata anti-tank periode awal Perang Dunia II, namun bobot dan konfigurasi menara membatasi visibilitas dan mobilitas. Varian B1 bis meningkatkan mesin sehingga kecepatan sedikit lebih baik, tetapi konsumsi bahan bakar dan kebutuhan logistik tetap menjadi tantangan. Pengoperasian efektif Char B1 membutuhkan dukungan taktis dan komunikasi yang baik dengan unit lain untuk mengatasi keterbatasan desainnya.",
+      "prototype": false
+    },
+    {
+      "id": 6,
+      "judul": "Renault FCM F1",
+      "negara": "Prancis",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "Renault FCM F1 adalah proyek heavy tank Prancis yang muncul sebagai bagian dari upaya modernisasi angkatan darat antara-perang dan awal Perang Dunia II. Dirancang untuk memberikan perlindungan tebal dan meriam yang efektif terhadap benteng dan kendaraan lapis baja, FCM F1 menunjukkan pendekatan Prancis dalam mengembangkan platform berat yang mampu mendukung penembakan frontal. Namun, perkembangan industri, tekanan waktu, dan perubahan taktik militer membuat proyek ini tidak mencapai produksi massal. FCM F1 tetap penting sebagai studi desain yang menggabungkan perlindungan dan daya tembak yang kuat pada platform berat Prancis.",
+      "spesifikasi": "Sebagai heavy tank, rancangan FCM F1 memasukkan lapis baja tebal dan ruang internal yang memadai untuk kru serta persenjataan utama yang relatif besar. Mesin yang diusulkan harus mampu memindahkan bobot signifikan sehingga masalah mobilitas menjadi pertimbangan utama. Selain itu, sistem suspensi dan transmisi perlu ditingkatkan agar dapat menanggung beban tanpa mengorbankan reliabilitas. Karena hanya tahap proyek yang tercapai, spesifikasi teknis lengkap sering kali berupa estimasi atau rancangan konsep, sehingga FCM F1 lebih dikenal sebagai contoh aspirasi desain tank berat Prancis daripada kendaraan operasional.",
+      "prototype": true
+    },
+    {
+      "id": 7,
+      "judul": "Neubaufahrzeug",
+      "negara": "Jerman",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "Neubaufahrzeug adalah rangkaian prototipe tank Jerman awal yang bertujuan mengeksplorasi desain kendaraan berat dan menara ganda pada akhir 1920-an dan awal 1930-an. Proyek ini memberi pengalaman berharga bagi insinyur Jerman dalam pembuatan menara, pengaturan persenjataan, dan produksi kendaraan lapis baja kompleks. Meskipun hanya beberapa prototipe dibangun, Neubaufahrzeug digunakan untuk evaluasi taktis dan demonstrasi kemampuan teknis Jerman sebelum Perang Dunia II. Dari sudut pandang sejarah, prototipe ini memperlihatkan transisi Jerman dari eksperimen antar-perang menuju desain tank yang lebih fokus dan standar pada dekade berikutnya.",
+      "spesifikasi": "Konfigurasi Neubaufahrzeug biasanya melibatkan beberapa menara dan kombinasi persenjataan untuk menghadapi berbagai target. Lapis baja pada prototipe dirancang untuk memberikan perlindungan yang memadai namun tidak sebanding dengan tank berat produksi wartime berikutnya. Propulsi dan sistem transmisi yang digunakan pada prototipe bertujuan menguji kemampuan bergerak dan stabilitas, namun keterbatasan teknologi masa itu membatasi performa. Secara keseluruhan, Neubaufahrzeug berfungsi sebagai platform pengujian desain yang memengaruhi generasi tank Jerman selanjutnya.",
+      "prototype": true
+    },
+    {
+      "id": 8,
+      "judul": "Panzerkampfwagen VI Tiger I",
+      "negara": "Jerman",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "Panzerkampfwagen VI Tiger I adalah salah satu heavy tank paling terkenal dari Jerman pada Perang Dunia II, dikenal karena meriam 88 mm yang sangat efektif dan lapis baja tebal yang memberikan dominasi taktis dalam duel tank. Tiger I dirancang untuk menghadapi tank musuh dan posisi pertahanan dengan kombinasi perlindungan dan daya tembak superior, membuatnya ditakuti lawan di berbagai medan. Namun, kompleksitas produksi, bobot yang besar, serta kebutuhan perawatan tinggi membatasi jumlah unit yang bisa dikerahkan. Dalam praktiknya, Tiger I sering memberikan hasil impresif dalam pertempuran terbuka, tetapi juga rentan terhadap masalah mekanis dan kekurangan bahan bakar yang membatasi efektivitas strategisnya.",
+      "spesifikasi": "Tiger I dilengkapi meriam 88 mm KwK 36 yang memiliki akurasi dan daya tembus tinggi, serta lapis baja frontal yang tebal untuk menahan tembakan musuh. Tenaga gerak berasal dari mesin V-12 yang kuat namun boros bahan bakar, dan sistem suspensi torsion bar untuk menahan bobot berat. Kru biasanya terdiri dari lima orang untuk mengoperasikan meriam, navigasi, dan dukungan sensor. Meskipun superior dalam duel, Tiger I memiliki kelemahan seperti mobilitas terbatas di medan lunak, konsumsi suku cadang yang tinggi, serta proses produksi yang rumit yang membuatnya sulit untuk dikerahkan dalam jumlah besar.",
+      "prototype": false
+    },
+    {
+      "id": 9,
+      "judul": "Panzerkampfwagen Tiger II (King Tiger)",
+      "negara": "Jerman",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "Panzerkampfwagen Tiger II, dikenal juga sebagai King Tiger, merupakan evolusi dari Tiger I dengan fokus pada perlindungan yang lebih baik dan meriam yang lebih kuat. Dengan lapis baja miring yang tebal, King Tiger dirancang untuk mengatasi hampir semua tank sekutu dalam duel frontal. Desainnya mencerminkan puncak teknologi tank Jerman pada masa itu, namun juga memperparah masalah mobilitas, berat, dan kerumitan produksi. Kendala logistik, seperti konsumsi bahan bakar tinggi dan kesulitan perawatan, membuat operasi King Tiger menantang—meskipun secara taktis beberapa unit memberikan dampak besar saat ditempatkan secara efektif.",
+      "spesifikasi": "King Tiger dipersenjatai meriam 88 mm KwK 43/2 L/71 dengan kemampuan penembusan yang sangat tinggi terhadap lapis baja lawan. Rancangan lapis bajanya sangat tebal dan dimiringkan untuk meningkatkan efektivitas perlindungan. Tenaga penggerak merupakan mesin bertenaga besar yang harus menanggung bobot kendaraan yang sangat berat, sehingga mobilitas relatif rendah dan konsumsi bahan bakar tinggi. Kru dan sistem dukungan membutuhkan perawatan intensif; produksi terbatas juga berarti unit tersebar dan tidak selalu tersedia secara massal untuk operasi ofensif skala besar.",
+      "prototype": false
+    },
+    {
+      "id": 10,
+      "judul": "Panzerkampfwagen VIII Maus",
+      "negara": "Jerman",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "Panzerkampfwagen VIII Maus adalah proyek super-heavy tank Jerman yang bertujuan menciptakan kendaraan lapis baja terberat sepanjang sejarah militer modern. Dengan bobot yang direncanakan mencapai puluhan ton di atas tank biasa, Maus dimaksudkan sebagai benteng bergerak yang tak mudah ditembus. Namun, ukuran dan bobot ekstremnya menimbulkan masalah praktis luar biasa: ketidakmampuan melintasi banyak jembatan, kebutuhan mesin sangat besar, dan logistik yang nyaris mustahil pada kondisi medan tempur. Hanya beberapa prototipe yang dibangun, dan Maus menjadi simbol ambisi teknis yang melampaui kelayakan operasional dalam konteks industri perang pada masa itu.",
+      "spesifikasi": "Spesifikasi Maus meliputi lapis baja ultra-tebal, meriam besar sebagai persenjataan utama, serta desain ruang internal yang luas untuk kru; namun kebutuhan tenaga mesin dan transmisi yang dapat menggerakkan bobot tersebut menjadi tantangan teknis utama. Sistem suspensi harus dirancang untuk menanggung tekanan ekstrem, dan konsumsi bahan bakar serta kebutuhan logistik lainnya menjadikan platform ini tidak praktis untuk digunakan di medan tempur luas. Karena hanya mencapai tahap prototipe terbatas, spesifikasi Maus lebih sering dirujuk sebagai sketsa teknis daripada kendaraan operasional yang matang.",
+      "prototype": true
+    },
+    {
+      "id": 11,
+      "judul": "Panzerkampfwagen VII Löwe",
+      "negara": "Jerman",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "Panzerkampfwagen VII Löwe adalah konsep tank berat Jerman yang dikembangkan sebagai alternatif desain heavy tank besar sebelum dan selama Perang Dunia II. Löwe—yang berarti 'singa'—bertujuan menggabungkan perlindungan yang kuat dengan daya tembak yang memadai untuk menghadapi tank sekutu. Meskipun desain awal menjanjikan, prioritas industri dan perubahan kebutuhan taktis menyebabkan proyek ini tidak menjadi fokus produksi besar-besaran. Löwe tetap menjadi bagian dari spektrum ide desain Jerman yang dievaluasi untuk mencapai keseimbangan antara perlindungan, daya tembak, dan kemampuan bergerak pada kendaraan berat.",
+      "spesifikasi": "Rancangan Löwe mencakup lapis baja tebal dan meriam kuat yang dirancang untuk menghadapi tank lawan jarak jauh. Sistem propulsi harus ditingkatkan untuk mengatasi bobot yang signifikan, sehingga menjadi salah satu hambatan teknis utama. Selain itu, kompleksitas produksi dan kebutuhan bahan membuat implementasi luas menjadi tidak realistis di tengah tekanan perang. Seperti banyak proyek prototipe Jerman lain pada masa itu, spesifikasi Löwe tersisa pada dokumen desain dan kajian teknis, bukan kendaraan siap tempur.",
+      "prototype": true
+    },
+    {
+      "id": 12,
+      "judul": "E-100 (Entwicklung-series prototype)",
+      "negara": "Jerman",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "E-100 merupakan bagian dari proyek Entwicklung (E-series) Jerman yang bertujuan menyederhanakan produksi tank dengan modul standar pada akhir Perang Dunia II. E-100 digagas sebagai pengganti desain heavy tank yang rumit dengan pendekatan yang lebih modular dan mudah diproduksi. Ide E-100 menggabungkan kemampuan perlindungan dan daya tembak heavy tank dengan upaya rasionalisasi produksi agar lebih efisien dalam lingkungan industri yang tertekan oleh perang. Proyek ini mencapai tahap prototipe desain dan bagian-bagian terbatas, tetapi jatuh ketika perang berakhir.",
+      "spesifikasi": "E-100 direncanakan memiliki lapis baja tebal, meriam utama kaliber besar, dan platform yang dirancang untuk modularitas komponen sehingga mempermudah produksi dan perawatan. Mesin yang diperlukan harus memberikan tenaga besar untuk memindahkan bobot, namun prioritas pada kesederhanaan produksi diharapkan mengurangi kompleksitas. Karena hanya sebagian kecil bagian yang dibuat dan prototipe tidak mencapai fase operasional penuh, banyak spesifikasi E-100 tetap bersifat rencana teknis daripada data lapangan.",
+      "prototype": true
+    },
+    {
+      "id": 13,
+      "judul": "T-35 (multi-turret)",
+      "negara": "Uni Soviet",
       "gambar": [""],
       "credits": [""],
       "deskripsi": "",
@@ -25,9 +135,349 @@
       "prototype": false
     },
     {
-      "id": 3,
-      "judul": "",
-      "negara": "",
+      "id": 14,
+      "judul": "KV-1",
+      "negara": "Uni Soviet",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 15,
+      "judul": "KV-2",
+      "negara": "Uni Soviet",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 16,
+      "judul": "KV-3",
+      "negara": "Uni Soviet",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": true
+    },
+    {
+      "id": 17,
+      "judul": "SMK",
+      "negara": "Uni Soviet",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": true
+    },
+    {
+      "id": 18,
+      "judul": "T-100",
+      "negara": "Uni Soviet",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": true
+    },
+    {
+      "id": 19,
+      "judul": "IS-1 (JS-1)",
+      "negara": "Uni Soviet",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 20,
+      "judul": "IS-2 (JS-2)",
+      "negara": "Uni Soviet",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 21,
+      "judul": "IS-3 (JS-3)",
+      "negara": "Uni Soviet",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 22,
+      "judul": "IS-4 (JS-4)",
+      "negara": "Uni Soviet",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 23,
+      "judul": "IS-6",
+      "negara": "Uni Soviet",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": true
+    },
+    {
+      "id": 24,
+      "judul": "IS-7",
+      "negara": "Uni Soviet",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": true
+    },
+    {
+      "id": 25,
+      "judul": "ARL 44",
+      "negara": "Prancis",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 26,
+      "judul": "AMX 50 (proyek/varian)",
+      "negara": "Prancis",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": true
+    },
+    {
+      "id": 27,
+      "judul": "M6 (Heavy Tank)",
+      "negara": "Amerika Serikat",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": true
+    },
+    {
+      "id": 28,
+      "judul": "T28 Super Heavy (T95 G.M.C.)",
+      "negara": "Amerika Serikat",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": true
+    },
+    {
+      "id": 29,
+      "judul": "T30 Heavy Tank (proyek)",
+      "negara": "Amerika Serikat",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": true
+    },
+    {
+      "id": 30,
+      "judul": "T32 Heavy Tank (proyek)",
+      "negara": "Amerika Serikat",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": true
+    },
+    {
+      "id": 31,
+      "judul": "M26 Pershing",
+      "negara": "Amerika Serikat",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 32,
+      "judul": "M103 (Heavy Tank)",
+      "negara": "Amerika Serikat",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 33,
+      "judul": "TOG 1",
+      "negara": "Inggris",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": true
+    },
+    {
+      "id": 34,
+      "judul": "TOG 2",
+      "negara": "Inggris",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": true
+    },
+    {
+      "id": 35,
+      "judul": "Churchill",
+      "negara": "Inggris",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 36,
+      "judul": "FV214 Conqueror",
+      "negara": "Inggris",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 37,
+      "judul": "FV215b (proyek / varian berat)",
+      "negara": "Inggris",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": true
+    },
+    {
+      "id": 38,
+      "judul": "O-I (super-heavy Japanese project)",
+      "negara": "Jepang",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": true
+    },
+    {
+      "id": 39,
+      "judul": "P26/40 (Carro Armato P26/40)",
+      "negara": "Italia",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 40,
+      "judul": "Char G1 (varian berat)",
+      "negara": "Prancis",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": true
+    },
+    {
+      "id": 41,
+      "judul": "TOG/AT and other large British experimental designs",
+      "negara": "Inggris",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": true
+    },
+    {
+      "id": 42,
+      "judul": "Maus-like derivatives / super-heavy proposals",
+      "negara": "Berbagai",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": true
+    },
+    {
+      "id": 43,
+      "judul": "Löwe / Neubau-series other cancelled heavy concepts",
+      "negara": "Jerman",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": true
+    },
+    {
+      "id": 44,
+      "judul": "KV-4 / KV-5 (super-armoured projects)",
+      "negara": "Uni Soviet",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": true
+    },
+    {
+      "id": 45,
+      "judul": "Churchill Gun Carrier / Assault variants",
+      "negara": "Inggris",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 46,
+      "judul": "Char 2C derivatives / French super-heavy projects",
+      "negara": "Prancis",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": true
+    },
+    {
+      "id": 47,
+      "judul": "Other super-heavy experimental US projects (post-WWII)",
+      "negara": "Amerika Serikat",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": true
+    },
+    {
+      "id": 48,
+      "judul": "Large tank-destroyer / assault gun designs (heavy-based)",
+      "negara": "Berbagai",
       "gambar": [""],
       "credits": [""],
       "deskripsi": "",
@@ -35,7 +485,19 @@
       "prototype": false
     }
   ],
-  "referensi": ["", "", ""],
+  "referensi": [
+    "Chamberlain, P., & Ellis, C. (1969). British and American tanks of World War Two. London, UK: Cassell.",
+    "Forty, G. (2005). The world encyclopedia of tanks: An illustrated history of tanks from World War I to the present day. London, UK: Lorenz Books.",
+    "Fletcher, D. (2011). Heavy tanks of World War Two. Oxford, UK: Osprey Publishing.",
+    "Hogg, I. V., & Weeks, J. (1980). Armoured fighting vehicles. London, UK: Macdonald and Jane's.",
+    "Jentz, T. L. (1996). Panzertruppen: The complete guide to the creation and combat employment of Germany's tank force, 1933–1942. Atglen, PA: Schiffer Publishing.",
+    "Ogorkiewicz, R. M. (1970). Armoured forces: A history of armoured forces and their vehicles. London, UK: Arms and Armour Press.",
+    "Zaloga, S. J. (2015). Tanks of World War II. London, UK: Osprey Publishing.",
+    "The Tank Museum. (n.d.). Heavy tanks. Bovington, UK. Diakses dari https://tankmuseum.org",
+    "Tank-AFV. (n.d.). World heavy tanks (WWI–WWII). Diakses dari https://tank-afv.com",
+    "Encyclopaedia Britannica. (n.d.). Tank. Diakses dari https://www.britannica.com",
+    "Wikipedia contributors. (n.d.). Heavy tank. Wikipedia, The Free Encyclopedia. Diakses dari https://en.wikipedia.org/wiki/Heavy_tank"
+  ],
   "card_tank": {
     "judul": "",
     "gambar": "",
