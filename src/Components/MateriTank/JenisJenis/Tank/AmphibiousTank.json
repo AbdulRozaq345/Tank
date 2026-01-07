@@ -1,13 +1,13 @@
 ﻿{
-  "title": "",
-  "pengenalan": "",
-  "karakteristik": "",
-  "sejarah": "",
+  "title": "Amphibious Tank",
+  "pengenalan": "Amphibious tank adalah jenis tank yang dirancang untuk melakukan operasi lintas air, baik untuk menyeberangi sungai, rawa, dan perairan dangkal, maupun mendukung pendaratan amfibi di pantai. Kendaraan ini menggabungkan kemampuan tempur tank konvensional dengan kemampuan mengapung dan bergerak di air, sehingga memberikan fleksibilitas strategis dalam operasi lintas medan yang kompleks.\n\nKonsep amphibious tank mulai dikembangkan sebelum dan selama Perang Dunia II, ketika kebutuhan akan dukungan lapis baja untuk pendaratan pantai dan operasi sungai menjadi penting. Amphibious tank memiliki sistem pelindung standar untuk menghadapi infanteri dan senjata ringan musuh, namun lapisan baja dan persenjataannya biasanya lebih ringan dibandingkan tank darat murni, karena pertimbangan bobot untuk kemampuan mengapung. Setelah perang, konsep ini terus dikembangkan dan digunakan dalam operasi militer modern, termasuk dukungan pendaratan amfibi, patroli sungai, dan operasi lintas rawa.",
+  "karakteristik": "Amphibious tank memiliki kombinasi karakteristik antara tank konvensional dan kendaraan terapung. Kendaraan ini dirancang agar memiliki bobot yang cukup ringan untuk mengapung, tetapi tetap mampu menahan tembakan ringan dari infanteri musuh dan memberikan daya tembak yang memadai. Lapisan baja biasanya lebih tipis dibanding tank darat murni, untuk menjaga rasio bobot agar kendaraan tetap bisa bergerak di air.\n\nDari sisi persenjataan, amphibious tank dilengkapi meriam utama berkaliber sedang dan senapan mesin sebagai senjata sekunder. Persenjataan ini cukup untuk menghadapi infanteri dan kendaraan ringan musuh, tetapi tidak dirancang untuk menghadapi tank berat. Awak kendaraan umumnya terdiri dari tiga hingga empat personel, termasuk komandan, pengemudi, penembak, dan operator senjata.\n\nDalam hal mobilitas, amphibious tank mampu bergerak di darat dan air dengan kecepatan sedang, menggunakan sistem propulsi seperti baling-baling, water jet, atau roda/track yang berfungsi di air. Beberapa model dilengkapi sistem ponton atau badan kedap air untuk meningkatkan kemampuan mengapung. Karakteristik ini memungkinkan amphibious tank berperan sebagai unsur penyerang dalam pendaratan pantai, penyebrangan sungai, atau operasi lintas rawa yang sulit dijangkau kendaraan darat biasa",
+  "sejarah": "Konsep amphibious tank pertama kali muncul sebelum dan selama Perang Dunia II sebagai respons terhadap kebutuhan taktis untuk menyeberangi sungai, rawa, dan pantai musuh yang sulit diakses kendaraan darat biasa. Inggris dan Jepang termasuk negara pertama yang mengembangkan amphibious tank untuk mendukung operasi pendaratan dan manuver lintas air. Jepang, misalnya, mengembangkan **Type 2 Ka-Mi** dan **Type 3 Ka-Chi** yang digunakan dalam operasi pulau Pasifik.\n\nBritania Raya dan Amerika Serikat juga mengembangkan versi amphibious tank untuk mendukung pendaratan amfibi, seperti **Valentine DD (Duplex Drive)** dan **Sherman DD**, yang dilengkapi ponton karet dan baling-baling untuk bergerak di air. Tank-tank ini digunakan secara efektif dalam invasi Normandia (D-Day) pada 1944, di mana mereka mendukung infanteri dalam pendaratan pantai melintasi rintangan air.\n\nSetelah Perang Dunia II, pengembangan amphibious tank terus berlangsung dengan integrasi teknologi modern, termasuk sistem propulsi air yang lebih efisien, lapisan baja komposit ringan, dan senjata modular. Amphibious tank tetap digunakan dalam operasi militer khusus, patroli sungai, dan dukungan pendaratan amfibi, meskipun tidak seumum MBT di medan tempur darat utama. Konsep ini tetap relevan dalam operasi gabungan yang membutuhkan fleksibilitas lintas medan, terutama di daerah dengan banyak sungai, rawa, atau garis pantai.",
   "jenis_tanks": [
     {
       "id": 1,
-      "judul": "",
-      "negara": "",
+      "judul": "Valentine DD (Duplex Drive)",
+      "negara": "Inggris",
       "gambar": [""],
       "credits": [""],
       "deskripsi": "",
@@ -16,8 +16,8 @@
     },
     {
       "id": 2,
-      "judul": "",
-      "negara": "",
+      "judul": "M4 Sherman DD",
+      "negara": "Amerika Serikat / Inggris",
       "gambar": [""],
       "credits": [""],
       "deskripsi": "",
@@ -26,8 +26,188 @@
     },
     {
       "id": 3,
-      "judul": "",
-      "negara": "",
+      "judul": "LVT(A)-1",
+      "negara": "Amerika Serikat",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 4,
+      "judul": "LVT(A)-4",
+      "negara": "Amerika Serikat",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 5,
+      "judul": "Type 2 Ka-Mi",
+      "negara": "Jepang",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 6,
+      "judul": "Type 3 Ka-Chi",
+      "negara": "Jepang",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 7,
+      "judul": "Type 5 To-Ku",
+      "negara": "Jepang",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 8,
+      "judul": "T-37A",
+      "negara": "Uni Soviet",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 9,
+      "judul": "T-38",
+      "negara": "Uni Soviet",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 10,
+      "judul": "T-40",
+      "negara": "Uni Soviet",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 11,
+      "judul": "PT-76",
+      "negara": "Uni Soviet",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 12,
+      "judul": "PT-76B",
+      "negara": "Uni Soviet",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 13,
+      "judul": "Type 60 Amphibious Tank",
+      "negara": "Tiongkok",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 14,
+      "judul": "Type 63 Amphibious Tank",
+      "negara": "Tiongkok",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 15,
+      "judul": "Type 62 Amphibious Variant",
+      "negara": "Tiongkok",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 16,
+      "judul": "M551 Sheridan",
+      "negara": "Amerika Serikat",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 17,
+      "judul": "Sprut-SD (2S25)",
+      "negara": "Rusia",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 18,
+      "judul": "Sprut-SDM1",
+      "negara": "Rusia",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 19,
+      "judul": "ZTD-05 (Type 05 Amphibious Assault Tank)",
+      "negara": "Tiongkok",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 20,
+      "judul": "ZTQ-15 Amphibious-capable variant",
+      "negara": "Tiongkok",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 21,
+      "judul": "K21-105 Amphibious Light Tank",
+      "negara": "Korea Selatan",
       "gambar": [""],
       "credits": [""],
       "deskripsi": "",
@@ -35,14 +215,26 @@
       "prototype": false
     }
   ],
-  "referensi": ["", "", ""],
+  "referensi": [
+    "Chamberlain, P., & Ellis, C. (1969). British and American tanks of World War Two. London, UK: Cassell.",
+    "Forty, G. (2005). The world encyclopedia of tanks: An illustrated history of tanks from World War I to the present day. London, UK: Lorenz Books.",
+    "Fletcher, D. (2012). Amphibious tanks and landing vehicles of World War II. Oxford, UK: Osprey Publishing.",
+    "Hogg, I. V., & Weeks, J. (1980). Armoured fighting vehicles. London, UK: Macdonald and Jane’s.",
+    "Ogorkiewicz, R. M. (1970). Armoured forces: A history of armoured forces and their vehicles. London, UK: Arms and Armour Press.",
+    "Zaloga, S. J. (2015). Tanks of World War II: Amphibious and specialized vehicles. London, UK: Osprey Publishing.",
+    "The Tank Museum. (n.d.). Amphibious tanks. Bovington, UK. Diakses dari https://tankmuseum.org",
+    "Tank-AFV. (n.d.). Amphibious tanks (WWII–modern). Diakses dari https://tank-afv.com",
+    "Encyclopaedia Britannica. (n.d.). Tank. Diakses dari https://www.britannica.com",
+    "Wikipedia contributors. (n.d.). Amphibious tank. Wikipedia, The Free Encyclopedia. Diakses dari https://en.wikipedia.org/wiki/Amphibious_tank"
+  ],
   "card_tank": {
-    "judul": "",
-    "gambar": "",
-    "keterangan_gambar": "",
-    "kelas": "",
-    "peran": "",
-    "senjata_utama": "",
-    "perlindungan": ""
+    "judul": "Amphibious",
+    "gambar": "Amphibious.webp",
+    "keterangan_gambar": "China's new amphibious vehicle, a larger variant of the Type 05.",
+    "credits": "https://interestingengineering.com/military/china-next-generation-amphibious-army-vehicle-unmanned-turret",
+    "kelas": "Ringan",
+    "senjata_utama": "Meriam kaliber sedang",
+    "peran": "Operasi amfibi, pengintaian, dan mendukung serangan infanteri",
+    "perlindungan": "Tipis - Menengah"
   }
 }

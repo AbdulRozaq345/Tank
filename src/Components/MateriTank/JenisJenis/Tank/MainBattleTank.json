@@ -1,13 +1,13 @@
 ﻿{
-  "title": "",
-  "pengenalan": "",
-  "karakteristik": "",
-  "sejarah": "",
+  "title": "Main Battle Tank",
+  "pengenalan": "Main Battle Tank (MBT) adalah klasifikasi tank modern yang menggabungkan semua keunggulan medium dan heavy tank dalam satu platform tunggal. MBT dirancang untuk memberikan keseimbangan optimal antara perlindungan lapis baja, daya tembak, dan mobilitas, sehingga mampu menjalankan berbagai peran tempur di medan perang kontemporer. Dengan kemampuan ini, MBT berfungsi sebagai tulang punggung pasukan lapis baja di banyak angkatan darat modern.\n\nKonsep MBT muncul setelah Perang Dunia II, ketika perkembangan teknologi persenjataan, mesin, dan lapisan baja memungkinkan integrasi peran offensive heavy tank dan dukungan medium tank. MBT menghilangkan kebutuhan akan klasifikasi tank terpisah seperti light, medium, atau heavy tank, karena satu kendaraan dapat melaksanakan peran ofensif, defensif, dan manuver secara fleksibel. Hingga saat ini, MBT tetap menjadi standar utama kendaraan tempur lapis baja di berbagai negara, dengan kemampuan adaptasi terhadap perang modern, termasuk integrasi sistem elektronik, sensor canggih, dan persenjataan modular.",
+  "karakteristik": "Main Battle Tank (MBT) dicirikan oleh keseimbangan antara daya tembak, perlindungan, dan mobilitas, sehingga mampu menghadapi berbagai ancaman di medan perang modern. MBT biasanya memiliki bobot sedang hingga berat, tetapi dirancang dengan mesin dan suspensi yang memungkinkan mobilitas tinggi di medan terbuka maupun medan berat. Awak kendaraan umumnya terdiri dari tiga hingga empat personel, termasuk komandan, penembak, pengemudi, dan kadang operator senjata sekunder.\n\nDari sisi persenjataan, MBT dilengkapi meriam utama berkaliber besar yang mampu menembus lapisan baja tank lawan serta menghancurkan sasaran fortifikasi. Persenjataan sekunder, seperti senapan mesin dan peluncur granat, digunakan untuk menghadapi infanteri atau ancaman udara ringan. Lapisan baja pada MBT dirancang untuk menahan tembakan senjata anti-tank modern dan peluru kinetik, sering kali dikombinasikan dengan teknologi komposit atau reaktif untuk meningkatkan perlindungan.\n\nDalam aspek mobilitas, MBT dapat bergerak cepat, melakukan manuver taktis, serta beroperasi dalam berbagai kondisi medan dan iklim. Karakteristik ini memungkinkan MBT berperan ganda sebagai kendaraan pemukul utama, dukungan infanteri bergerak, dan unsur penembus garis pertahanan musuh. Integrasi sistem elektronik, sensor modern, dan kemampuan modular menambah fleksibilitas MBT dalam operasi tempur kontemporer, sehingga menjadikannya kendaraan lapis baja utama bagi angkatan darat modern.",
+  "sejarah": "Konsep Main Battle Tank (MBT) muncul setelah Perang Dunia II sebagai respons terhadap perubahan kebutuhan medan perang dan perkembangan teknologi persenjataan serta kendaraan lapis baja. Pada era perang dunia, tank diklasifikasikan menjadi light, medium, dan heavy tank, masing-masing dengan fungsi spesifik. Namun, pengalaman tempur menunjukkan bahwa klasifikasi terpisah ini tidak efisien karena setiap jenis tank memiliki keterbatasan dalam perlindungan, daya tembak, atau mobilitas.\n\nDengan kemajuan mesin, suspensi, lapisan baja, dan persenjataan, negara-negara pengembang tank mulai merancang kendaraan yang mampu menggabungkan keunggulan medium dan heavy tank ke dalam satu platform. MBT pertama muncul pada akhir 1940-an hingga awal 1950-an, dengan contoh awal seperti **Centurion (Britania Raya)**, **M48 Patton (Amerika Serikat)**, dan **T-54/T-55 (Uni Soviet)**. Kendaraan ini dirancang untuk menyeimbangkan kecepatan, perlindungan, dan daya tembak sehingga dapat beroperasi secara fleksibel di berbagai kondisi medan perang.\n\nSeiring berjalannya waktu, MBT berevolusi dengan integrasi teknologi modern, termasuk sensor canggih, sistem kendali tembakan elektronik, dan perlindungan komposit atau reaktif. MBT menjadi tulang punggung angkatan darat modern, menggantikan semua klasifikasi tank tradisional, dan tetap menjadi standar kendaraan tempur lapis baja hingga era kontemporer. Konsep ini menegaskan bahwa satu kendaraan dapat menjalankan berbagai peran, mulai dari serangan ofensif hingga dukungan infanteri dan operasi manuver skala besar.",
   "jenis_tanks": [
     {
       "id": 1,
-      "judul": "",
-      "negara": "",
+      "judul": "Centurion",
+      "negara": "Inggris",
       "gambar": [""],
       "credits": [""],
       "deskripsi": "",
@@ -16,8 +16,8 @@
     },
     {
       "id": 2,
-      "judul": "",
-      "negara": "",
+      "judul": "M26 Pershing (transisi, awalnya heavy)",
+      "negara": "Amerika Serikat",
       "gambar": [""],
       "credits": [""],
       "deskripsi": "",
@@ -26,23 +26,506 @@
     },
     {
       "id": 3,
-      "judul": "",
-      "negara": "",
+      "judul": "M46 Patton",
+      "negara": "Amerika Serikat",
       "gambar": [""],
       "credits": [""],
       "deskripsi": "",
       "spesifikasi": "",
       "prototype": false
+    },
+    {
+      "id": 4,
+      "judul": "M47 Patton",
+      "negara": "Amerika Serikat",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 5,
+      "judul": "M48 Patton",
+      "negara": "Amerika Serikat",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 6,
+      "judul": "T-54",
+      "negara": "Uni Soviet",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 7,
+      "judul": "T-55",
+      "negara": "Uni Soviet",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 8,
+      "judul": "AMX-30",
+      "negara": "Prancis",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 9,
+      "judul": "Leopard 1",
+      "negara": "Jerman Barat",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 10,
+      "judul": "Type 61",
+      "negara": "Jepang",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 11,
+      "judul": "M60 Patton",
+      "negara": "Amerika Serikat",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 12,
+      "judul": "Chieftain",
+      "negara": "Inggris",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 13,
+      "judul": "T-62",
+      "negara": "Uni Soviet",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 14,
+      "judul": "T-64",
+      "negara": "Uni Soviet",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 15,
+      "judul": "T-72",
+      "negara": "Uni Soviet",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 16,
+      "judul": "T-80",
+      "negara": "Uni Soviet",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 17,
+      "judul": "Leopard 2",
+      "negara": "Jerman",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 18,
+      "judul": "Type 74",
+      "negara": "Jepang",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 19,
+      "judul": "Merkava Mk.1",
+      "negara": "Israel",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 20,
+      "judul": "AMX-40",
+      "negara": "Prancis",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 21,
+      "judul": "M1 Abrams",
+      "negara": "Amerika Serikat",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 22,
+      "judul": "Challenger 1",
+      "negara": "Inggris",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 23,
+      "judul": "Challenger 2",
+      "negara": "Inggris",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 24,
+      "judul": "Leclerc",
+      "negara": "Prancis",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 25,
+      "judul": "Ariete C1",
+      "negara": "Italia",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 26,
+      "judul": "Merkava Mk.2 / Mk.3",
+      "negara": "Israel",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 27,
+      "judul": "Type 90",
+      "negara": "Jepang",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 28,
+      "judul": "K1 / K1A1",
+      "negara": "Korea Selatan",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 29,
+      "judul": "VT-1 / MBT-2000",
+      "negara": "Tiongkok / Pakistan",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 30,
+      "judul": "Al-Khalid",
+      "negara": "Pakistan",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 31,
+      "judul": "T-90",
+      "negara": "Rusia",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 32,
+      "judul": "T-14 Armata",
+      "negara": "Rusia",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 33,
+      "judul": "Type 99",
+      "negara": "Tiongkok",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 34,
+      "judul": "Type 10",
+      "negara": "Jepang",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 35,
+      "judul": "Merkava Mk.4",
+      "negara": "Israel",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 36,
+      "judul": "K2 Black Panther",
+      "negara": "Korea Selatan",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 37,
+      "judul": "Altay",
+      "negara": "Turki",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 38,
+      "judul": "Arjun Mk.1 / Mk.2",
+      "negara": "India",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 39,
+      "judul": "Zulfiqar",
+      "negara": "Iran",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 40,
+      "judul": "Sabra (M60T upgrade)",
+      "negara": "Turki",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 41,
+      "judul": "TAM",
+      "negara": "Argentina",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 42,
+      "judul": "Vickers Mk.3",
+      "negara": "Inggris",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 43,
+      "judul": "Olifant",
+      "negara": "Afrika Selatan",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 44,
+      "judul": "TR-85",
+      "negara": "Rumania",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 45,
+      "judul": "PT-91 Twardy",
+      "negara": "Polandia",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 46,
+      "judul": "Type 88",
+      "negara": "Tiongkok",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 47,
+      "judul": "Type 96",
+      "negara": "Tiongkok",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 48,
+      "judul": "Panther KF51",
+      "negara": "Jerman",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": false
+    },
+    {
+      "id": 49,
+      "judul": "AbramsX",
+      "negara": "Amerika Serikat",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": true
+    },
+    {
+      "id": 50,
+      "judul": "EMBT (Leclerc-Leopard hybrid)",
+      "negara": "Prancis/Jerman",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "",
+      "spesifikasi": "",
+      "prototype": true
     }
+    
   ],
-  "referensi": ["", "", ""],
+  "referensi": [
+    "Chamberlain, P., & Ellis, C. (1969). British and American tanks of World War Two. London, UK: Cassell.",
+    "Forty, G. (2005). The world encyclopedia of tanks: An illustrated history of tanks from World War I to the present day. London, UK: Lorenz Books.",
+    "Fletcher, D. (2012). Modern battle tanks: From post-war to present. Oxford, UK: Osprey Publishing.",
+    "Hogg, I. V., & Weeks, J. (1980). Armoured fighting vehicles. London, UK: Macdonald and Jane’s.",
+    "Ogorkiewicz, R. M. (1970). Armoured forces: A history of armoured forces and their vehicles. London, UK: Arms and Armour Press.",
+    "Zaloga, S. J. (2015). Tanks of the modern era. London, UK: Osprey Publishing.",
+    "The Tank Museum. (n.d.). Main battle tanks. Bovington, UK. Diakses dari https://tankmuseum.org",
+    "Tank-AFV. (n.d.). Modern MBTs: Global overview. Diakses dari https://tank-afv.com",
+    "Encyclopaedia Britannica. (n.d.). Tank. Diakses dari https://www.britannica.com",
+    "Wikipedia contributors. (n.d.). Main battle tank. Wikipedia, The Free Encyclopedia. Diakses dari https://en.wikipedia.org/wiki/Main_battle_tank"
+  ],
   "card_tank": {
-    "judul": "",
-    "gambar": "",
-    "keterangan_gambar": "",
-    "kelas": "",
-    "peran": "",
-    "senjata_utama": "",
-    "perlindungan": ""
+    "judul": "Main Battle Tank",
+    "gambar": "Main-Battle-Tank.jpg",
+    "keterangan_gambar": "Tank tempur utama Leopard 2A5 pada tahun 2010",
+    "credits": "https://upload.wikimedia.org/wikipedia/commons/2/24/Leopard_2_A5_der_Bundeswehr.jpg",
+    "kelas": "Berat - Sedang",
+    "peran": "Tulang punggung pasukan darat, dan mendominasi medan pertempuran",
+    "senjata_utama": "Meriam kaliber besar",
+    "perlindungan": "Komposit + era"
   }
 }
