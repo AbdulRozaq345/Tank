@@ -412,8 +412,10 @@
       "id": 35,
       "judul": "Merkava Mk I",
       "negara": "Israel",
-      "gambar": ["Merkava-Mk-I.png"],
-      "credits": ["https://sumber-gambar"],
+      "gambar": ["Merkava-MK-I.jpg"],
+      "credits": [
+        "https://upload.wikimedia.org/wikipedia/commons/7/7f/Tank_Merkava_Mk1_.jpg"
+      ],
       "deskripsi": "Merkava Mk I adalah generasi awal dari seri tank Merkava yang dikembangkan Israel dengan penekanan kuat pada keselamatan kru dan kemampuan bertahan hidup dalam konteks konflik regional. Uniknya, desain Merkava menempatkan mesin di bagian depan untuk menambah perlindungan kru, serta tata letak internal yang mempermudah evakuasi dan modifikasi misi. Mk I menandai pendekatan desain yang mengedepankan adaptasi terhadap kondisi lokal, termasuk operasi perkotaan dan medan yang beragam.\n\nPengalaman lapangan dengan Merkava Mk I membantu membentuk filosofi desain kelak, yakni menempatkan awak sebagai fokus utama dan memperkenalkan konsep modularitas yang bisa ditingkatkan pada varian berikutnya untuk menambah proteksi serta kapabilitas taktis sesuai kebutuhan operasi nyata.",
       "spesifikasi": "Berat tempur ~60 ton (variasi), awak 4; persenjataan utama meriam 105 mm pada Mk I; persenjataan sekunder MG; desain mesin depan untuk tambahan perlindungan kru; lapis baja dan tata letak internal memudahkan evakuasi dan peran multifungsi; mesin berkekuatan sekitar 900 hp pada varian lebih baru; kecepatan maksimum ~46–60 km/jam; jangkauan beberapa ratus kilometer; dirancang untuk prioritas keselamatan awak dan kemampuan dukungan infanteri.",
       "prototype": false
