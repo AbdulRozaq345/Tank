@@ -499,12 +499,13 @@
     "Wikipedia contributors. (n.d.). Heavy tank. Wikipedia, The Free Encyclopedia. Diakses dari https://en.wikipedia.org/wiki/Heavy_tank"
   ],
   "card_tank": {
-    "judul": "",
-    "gambar": "",
-    "keterangan_gambar": "",
-    "kelas": "",
-    "peran": "",
-    "senjata_utama": "",
-    "perlindungan": ""
+    "judul": "Heavy Tank",
+    "gambar": "Heavy-Tank.jpg",
+    "keterangan_gambar": "Tank berat terakhir Amerika. M103.",
+    "credits": "https://tankhistoria.com/cold-war/m103/",
+    "kelas": "Berat",
+    "peran": "Mendobrak pertahanan musuh",
+    "senjata_utama": "Meriam kaliber besar - sedang",
+    "perlindungan": "Sangat tebal"
   }
 }

@@ -168,12 +168,13 @@
     "Wikipedia contributors. (n.d.).  Wikipedia, The Free Encyclopedia. Diakses dari https://en.wikipedia.org/wiki/Infantry_tank"
   ],
   "card_tank": {
-    "judul": "",
-    "gambar": "",
-    "keterangan_gambar": "",
-    "kelas": "",
-    "peran": "",
-    "senjata_utama": "",
-    "perlindungan": ""
+    "judul": "Infantry Tank",
+    "gambar": "Infantry-Tank.jpg",
+    "keterangan_gambar": "Kendaraan tempur infanteri buatan Rusia, BMP-2.",
+    "credits": "https://commons.wikimedia.org/wiki/File:BVP-2_Korps_Marinir.jpg#/media/Berkas:BVP-2_Korps_Marinir.jpg",
+    "kelas": "Sedang",
+    "peran": "Mendukung infanteri di medan pertempuran",
+    "senjata_utama": "Meriam kaliber kecil - sedang",
+    "perlindungan": "Tebal"
   }
 }
