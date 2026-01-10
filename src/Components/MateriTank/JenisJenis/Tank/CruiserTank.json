@@ -354,8 +354,8 @@
       "id": 31,
       "judul": "T7E1",
       "negara": "Amerika Serikat",
-      "gambar": ["gambar.jpg"],
-      "credits": ["https://sumber-gambar"],
+      "gambar": ["T7E1.jpg"],
+      "credits": ["https://historicalworldoftanks.wordpress.com/t7e1-light/"],
       "deskripsi": "T7E1 varian pengujian awal T7 dengan fokus pada persenjataan dan sistem transmisi.\n\nPerkembangan desain dikaitkan dengan kebutuhan taktis dan industri serta evaluasi operasional di medan uji. Faktor-faktor yang diuji meliputi tata letak internal, ergonomi kru, serta adaptabilitas terhadap varian persenjataan dan paket proteksi. Percobaan lapangan dan uji prototipe berulang kali mengarahkan perubahan desain kecil hingga signifikan, yang tercermin pada setiap iterasi prototipe. Perkembangan desain dikaitkan dengan kebutuhan taktis dan industri serta evaluasi operasional di medan uji. Faktor-faktor yang diuji meliputi tata letak internal, ergonomi kru, serta adaptabilitas terhadap varian persenjataan dan paket proteksi. Percobaan lapangan dan uji prototipe berulang kali mengarahkan perubahan desain kecil hingga signifikan, yang tercermin pada setiap iterasi prototipe.",
       "spesifikasi": "**T7E1** — Varian uji dengan sistem transmisi berbeda; bobot dan output mesin bervariasi; persenjataan eksperimen tergantung uji pabrikan; fokus pada kinerja mekanis.\n\nRincian teknis meliputi bobot, dimensi, mesin dan keluaran daya, konfigurasi suspensi, ketebalan pelindung, persenjataan utama dan sekunder, kapasitas bahan bakar, serta jumlah kru. Data varian sering menunjukan perbedaan signifikan di antara prototipe; oleh karena itu nilai numerik disajikan sebagai kisaran. Informasi ini membantu memahami kecocokan kendaraan untuk peran taktis yang dirancang. Rincian teknis meliputi bobot, dimensi, mesin dan keluaran daya, konfigurasi suspensi, ketebalan pelindung, persenjataan utama dan sekunder, kapasitas bahan bakar, serta jumlah kru. Data varian sering menunjukan perbedaan signifikan di antara prototipe; oleh karena itu nilai numerik disajikan sebagai kisaran. Informasi ini membantu memahami kecocokan kendaraan untuk peran taktis yang dirancang.",
       "prototype": true
@@ -364,8 +364,10 @@
       "id": 32,
       "judul": "T7E2",
       "negara": "Amerika Serikat",
-      "gambar": ["gambar.jpg"],
-      "credits": ["https://sumber-gambar"],
+      "gambar": ["T7E2.jpg"],
+      "credits": [
+        "https://forum.warthunder.com/t/t7e2-too-good-for-a-medium-tank-too-heavy-for-a-light-tank/145809"
+      ],
       "deskripsi": "T7E2 melanjutkan pengujian T7 dengan peningkatan powertrain dan opsi persenjataan lebih berat.\n\nPerkembangan desain dikaitkan dengan kebutuhan taktis dan industri serta evaluasi operasional di medan uji. Faktor-faktor yang diuji meliputi tata letak internal, ergonomi kru, serta adaptabilitas terhadap varian persenjataan dan paket proteksi. Percobaan lapangan dan uji prototipe berulang kali mengarahkan perubahan desain kecil hingga signifikan, yang tercermin pada setiap iterasi prototipe. Perkembangan desain dikaitkan dengan kebutuhan taktis dan industri serta evaluasi operasional di medan uji. Faktor-faktor yang diuji meliputi tata letak internal, ergonomi kru, serta adaptabilitas terhadap varian persenjataan dan paket proteksi. Percobaan lapangan dan uji prototipe berulang kali mengarahkan perubahan desain kecil hingga signifikan, yang tercermin pada setiap iterasi prototipe.",
       "spesifikasi": "**T7E2** — Varian dengan powertrain lebih andal; bobot dan konfigurasi senjata disesuaikan; output mesin 250–350 hp pada beberapa paket; kru 4–5 orang.\n\nRincian teknis meliputi bobot, dimensi, mesin dan keluaran daya, konfigurasi suspensi, ketebalan pelindung, persenjataan utama dan sekunder, kapasitas bahan bakar, serta jumlah kru. Data varian sering menunjukan perbedaan signifikan di antara prototipe; oleh karena itu nilai numerik disajikan sebagai kisaran. Informasi ini membantu memahami kecocokan kendaraan untuk peran taktis yang dirancang. Rincian teknis meliputi bobot, dimensi, mesin dan keluaran daya, konfigurasi suspensi, ketebalan pelindung, persenjataan utama dan sekunder, kapasitas bahan bakar, serta jumlah kru. Data varian sering menunjukan perbedaan signifikan di antara prototipe; oleh karena itu nilai numerik disajikan sebagai kisaran. Informasi ini membantu memahami kecocokan kendaraan untuk peran taktis yang dirancang.",
       "prototype": true
@@ -374,8 +376,8 @@
       "id": 33,
       "judul": "T7E3",
       "negara": "Amerika Serikat",
-      "gambar": ["gambar.jpg"],
-      "credits": ["https://sumber-gambar"],
+      "gambar": ["T7E3.jpg"],
+      "credits": ["https://forum.warthunder.com/t/a7e3-medium-tank/9966"],
       "deskripsi": "T7E3 adalah salah satu varian uji dari program T7 Medium Tank Amerika, menekankan evaluasi transmisi dan penempatan persenjataan.\n\nSejarah pengembangan dan konteks operasional sangat penting untuk memahami tujuan desain ini. Faktor-faktor seperti kebutuhan medan, kapasitas produksi lokal, dan pengalaman taktis mempengaruhi keputusan desain. Versi prototipe sering kali menunjukkan variasi yang signifikan pada tata letak internal dan konfigurasi persenjataan. Sejarah pengembangan dan konteks operasional sangat penting untuk memahami tujuan desain ini. Faktor-faktor seperti kebutuhan medan, kapasitas produksi lokal, dan pengalaman taktis mempengaruhi keputusan desain. Versi prototipe sering kali menunjukkan variasi yang signifikan pada tata letak internal dan konfigurasi persenjataan. Sejarah pengembangan dan konteks operasional sangat penting untuk memahami tujuan desain ini. Faktor-faktor seperti kebutuhan medan, kapasitas produksi lokal, dan pengalaman taktis mempengaruhi keputusan desain. Versi prototipe sering kali menunjukkan variasi yang signifikan pada tata letak internal dan konfigurasi persenjataan.",
       "spesifikasi": "**T7E3** — Kisaran bobot 15–25 ton tergantung konfigurasi; persenjataan uji berkisar 37–75 mm; mesin uji 250+ hp pada beberapa paket; kru 4–5 orang; fokus pada keseimbangan daya tembak dan mobilitas.\n\nRincian teknis meliputi bobot, dimensi, mesin dan keluaran daya, konfigurasi suspensi, ketebalan pelindung, persenjataan utama dan sekunder, kapasitas bahan bakar, serta jumlah kru. Nilai numerik disajikan sebagai kisaran bila data berbeda antar varian. Informasi ini memberi gambaran lengkap tentang kemampuan tempur dan operasional kendaraan. Rincian teknis meliputi bobot, dimensi, mesin dan keluaran daya, konfigurasi suspensi, ketebalan pelindung, persenjataan utama dan sekunder, kapasitas bahan bakar, serta jumlah kru. Nilai numerik disajikan sebagai kisaran bila data berbeda antar varian. Informasi ini memberi gambaran lengkap tentang kemampuan tempur dan operasional kendaraan.",
       "prototype": true
@@ -384,8 +386,8 @@
       "id": 34,
       "judul": "T7E4",
       "negara": "Amerika Serikat",
-      "gambar": ["gambar.jpg"],
-      "credits": ["https://sumber-gambar"],
+      "gambar": ["T7E4.jpg"],
+      "credits": ["https://share.google/M5FRSZ6Aciae8ivHe"],
       "deskripsi": "T7E4 melanjutkan pengujian dengan penekanan pada integrasi sistem pengendalian tembakan dan perbaikan powertrain.\n\nSejarah pengembangan dan konteks operasional sangat penting untuk memahami tujuan desain ini. Faktor-faktor seperti kebutuhan medan, kapasitas produksi lokal, dan pengalaman taktis mempengaruhi keputusan desain. Versi prototipe sering kali menunjukkan variasi yang signifikan pada tata letak internal dan konfigurasi persenjataan. Sejarah pengembangan dan konteks operasional sangat penting untuk memahami tujuan desain ini. Faktor-faktor seperti kebutuhan medan, kapasitas produksi lokal, dan pengalaman taktis mempengaruhi keputusan desain. Versi prototipe sering kali menunjukkan variasi yang signifikan pada tata letak internal dan konfigurasi persenjataan. Sejarah pengembangan dan konteks operasional sangat penting untuk memahami tujuan desain ini. Faktor-faktor seperti kebutuhan medan, kapasitas produksi lokal, dan pengalaman taktis mempengaruhi keputusan desain. Versi prototipe sering kali menunjukkan variasi yang signifikan pada tata letak internal dan konfigurasi persenjataan.",
       "spesifikasi": "**T7E4** — Varian menyediakan opsi mesin 250–350 hp, konfigurasi transmisi berbeda; bobot dan dimensi menyesuaikan paket; kru 4–5 orang; jangkauan operasional tergantung konfigurasi bahan bakar.\n\nRincian teknis meliputi bobot, dimensi, mesin dan keluaran daya, konfigurasi suspensi, ketebalan pelindung, persenjataan utama dan sekunder, kapasitas bahan bakar, serta jumlah kru. Nilai numerik disajikan sebagai kisaran bila data berbeda antar varian. Informasi ini memberi gambaran lengkap tentang kemampuan tempur dan operasional kendaraan. Rincian teknis meliputi bobot, dimensi, mesin dan keluaran daya, konfigurasi suspensi, ketebalan pelindung, persenjataan utama dan sekunder, kapasitas bahan bakar, serta jumlah kru. Nilai numerik disajikan sebagai kisaran bila data berbeda antar varian. Informasi ini memberi gambaran lengkap tentang kemampuan tempur dan operasional kendaraan.",
       "prototype": true
@@ -394,8 +396,8 @@
       "id": 35,
       "judul": "T7E5",
       "negara": "Amerika Serikat",
-      "gambar": ["gambar.jpg"],
-      "credits": ["https://sumber-gambar"],
+      "gambar": ["T7E5.jpg"],
+      "credits": ["https://guidesblitz.com/e-75-ts/"],
       "deskripsi": "T7E5 adalah iterasi akhir sebelum keputusan desain akhir untuk pengembangan tank medium, menilai semua sistem utama secara terpadu.\n\nSejarah pengembangan dan konteks operasional sangat penting untuk memahami tujuan desain ini. Faktor-faktor seperti kebutuhan medan, kapasitas produksi lokal, dan pengalaman taktis mempengaruhi keputusan desain. Versi prototipe sering kali menunjukkan variasi yang signifikan pada tata letak internal dan konfigurasi persenjataan. Sejarah pengembangan dan konteks operasional sangat penting untuk memahami tujuan desain ini. Faktor-faktor seperti kebutuhan medan, kapasitas produksi lokal, dan pengalaman taktis mempengaruhi keputusan desain. Versi prototipe sering kali menunjukkan variasi yang signifikan pada tata letak internal dan konfigurasi persenjataan. Sejarah pengembangan dan konteks operasional sangat penting untuk memahami tujuan desain ini. Faktor-faktor seperti kebutuhan medan, kapasitas produksi lokal, dan pengalaman taktis mempengaruhi keputusan desain. Versi prototipe sering kali menunjukkan variasi yang signifikan pada tata letak internal dan konfigurasi persenjataan.",
       "spesifikasi": "**T7E5** — Konfigurasi final bervariasi; mesin 300+ hp pada paket tertentu; persenjataan dapat mencakup meriam medium; bobot 18–25 ton; kru 4–5 orang; fokus pada reliabilitas dan produksi massal potensial.\n\nRincian teknis meliputi bobot, dimensi, mesin dan keluaran daya, konfigurasi suspensi, ketebalan pelindung, persenjataan utama dan sekunder, kapasitas bahan bakar, serta jumlah kru. Nilai numerik disajikan sebagai kisaran bila data berbeda antar varian. Informasi ini memberi gambaran lengkap tentang kemampuan tempur dan operasional kendaraan. Rincian teknis meliputi bobot, dimensi, mesin dan keluaran daya, konfigurasi suspensi, ketebalan pelindung, persenjataan utama dan sekunder, kapasitas bahan bakar, serta jumlah kru. Nilai numerik disajikan sebagai kisaran bila data berbeda antar varian. Informasi ini memberi gambaran lengkap tentang kemampuan tempur dan operasional kendaraan.",
       "prototype": true
@@ -404,8 +406,10 @@
       "id": 36,
       "judul": "Ram Mk I",
       "negara": "Kanada",
-      "gambar": ["gambar.jpg"],
-      "credits": ["https://sumber-gambar"],
+      "gambar": ["Ram-Mk-I.jpg"],
+      "credits": [
+        "https://commons.wikimedia.org/wiki/File:Ram_Mark_I_tank.jpg"
+      ],
       "deskripsi": "Ram Mk I adalah tank medium Kanada yang dikembangkan untuk memenuhi kebutuhan domestik akan kendaraan lapis baja selama Perang Dunia II.\n\nSejarah pengembangan dan konteks operasional sangat penting untuk memahami tujuan desain ini. Faktor-faktor seperti kebutuhan medan, kapasitas produksi lokal, dan pengalaman taktis mempengaruhi keputusan desain. Versi prototipe sering kali menunjukkan variasi yang signifikan pada tata letak internal dan konfigurasi persenjataan. Sejarah pengembangan dan konteks operasional sangat penting untuk memahami tujuan desain ini. Faktor-faktor seperti kebutuhan medan, kapasitas produksi lokal, dan pengalaman taktis mempengaruhi keputusan desain. Versi prototipe sering kali menunjukkan variasi yang signifikan pada tata letak internal dan konfigurasi persenjataan. Sejarah pengembangan dan konteks operasional sangat penting untuk memahami tujuan desain ini. Faktor-faktor seperti kebutuhan medan, kapasitas produksi lokal, dan pengalaman taktis mempengaruhi keputusan desain. Versi prototipe sering kali menunjukkan variasi yang signifikan pada tata letak internal dan konfigurasi persenjataan.",
       "spesifikasi": "**Ram Mk I** — Bobot tempur sekitar 29–30 ton; persenjataan utama 2-pdr atau varian serupa pada awal; mesin diesel/bensin sesuai produksi lokal; kru 4–5 orang; fokus pada produksi industri Kanada dan adaptasi ke kondisi medan lokal.\n\nRincian teknis meliputi bobot, dimensi, mesin dan keluaran daya, konfigurasi suspensi, ketebalan pelindung, persenjataan utama dan sekunder, kapasitas bahan bakar, serta jumlah kru. Nilai numerik disajikan sebagai kisaran bila data berbeda antar varian. Informasi ini memberi gambaran lengkap tentang kemampuan tempur dan operasional kendaraan. Rincian teknis meliputi bobot, dimensi, mesin dan keluaran daya, konfigurasi suspensi, ketebalan pelindung, persenjataan utama dan sekunder, kapasitas bahan bakar, serta jumlah kru. Nilai numerik disajikan sebagai kisaran bila data berbeda antar varian. Informasi ini memberi gambaran lengkap tentang kemampuan tempur dan operasional kendaraan.",
       "prototype": false
@@ -414,8 +418,10 @@
       "id": 37,
       "judul": "Ram Mk II",
       "negara": "Kanada",
-      "gambar": ["gambar.jpg"],
-      "credits": ["https://sumber-gambar"],
+      "gambar": ["Ram-Mk-II.jpg"],
+      "credits": [
+        "https://commons.wikimedia.org/wiki/File:Cruiser_tank_Ram_MkII_%E2%80%98CT-159602_-_B3%E2%80%99_%28really_159418%29_%2836586358736%29.jpg"
+      ],
       "deskripsi": "Ram Mk II adalah pengembangan dari Ram Mk I dengan penyempurnaan sistem transmisi dan tata letak internal untuk perawatan lebih mudah.\n\nSejarah pengembangan dan konteks operasional sangat penting untuk memahami tujuan desain ini. Faktor-faktor seperti kebutuhan medan, kapasitas produksi lokal, dan pengalaman taktis mempengaruhi keputusan desain. Versi prototipe sering kali menunjukkan variasi yang signifikan pada tata letak internal dan konfigurasi persenjataan. Sejarah pengembangan dan konteks operasional sangat penting untuk memahami tujuan desain ini. Faktor-faktor seperti kebutuhan medan, kapasitas produksi lokal, dan pengalaman taktis mempengaruhi keputusan desain. Versi prototipe sering kali menunjukkan variasi yang signifikan pada tata letak internal dan konfigurasi persenjataan. Sejarah pengembangan dan konteks operasional sangat penting untuk memahami tujuan desain ini. Faktor-faktor seperti kebutuhan medan, kapasitas produksi lokal, dan pengalaman taktis mempengaruhi keputusan desain. Versi prototipe sering kali menunjukkan variasi yang signifikan pada tata letak internal dan konfigurasi persenjataan.",
       "spesifikasi": "**Ram Mk II** — Perbaikan transmisi dan suspensi pada Mk II, bobot serupa dengan Mk I; kemungkinan opsi persenjataan berbeda; mesin disesuaikan untuk keandalan operasional; kru 4–5 orang.\n\nRincian teknis meliputi bobot, dimensi, mesin dan keluaran daya, konfigurasi suspensi, ketebalan pelindung, persenjataan utama dan sekunder, kapasitas bahan bakar, serta jumlah kru. Nilai numerik disajikan sebagai kisaran bila data berbeda antar varian. Informasi ini memberi gambaran lengkap tentang kemampuan tempur dan operasional kendaraan. Rincian teknis meliputi bobot, dimensi, mesin dan keluaran daya, konfigurasi suspensi, ketebalan pelindung, persenjataan utama dan sekunder, kapasitas bahan bakar, serta jumlah kru. Nilai numerik disajikan sebagai kisaran bila data berbeda antar varian. Informasi ini memberi gambaran lengkap tentang kemampuan tempur dan operasional kendaraan.",
       "prototype": false
@@ -424,8 +430,8 @@
       "id": 38,
       "judul": "AC I Sentinel",
       "negara": "Australia",
-      "gambar": ["gambar.jpg"],
-      "credits": ["https://sumber-gambar"],
+      "gambar": ["AC-I-Sentinel.jpg"],
+      "credits": ["https://en.wikipedia.org/wiki/Sentinel_tank"],
       "deskripsi": "AC I Sentinel adalah tank ringan/menengah Australia yang mencerminkan pendekatan lokal terhadap desain kendaraan lapis baja dengan penyesuaian iklim dan medan.\n\nSejarah pengembangan dan konteks operasional sangat penting untuk memahami tujuan desain ini. Faktor-faktor seperti kebutuhan medan, kapasitas produksi lokal, dan pengalaman taktis mempengaruhi keputusan desain. Versi prototipe sering kali menunjukkan variasi yang signifikan pada tata letak internal dan konfigurasi persenjataan. Sejarah pengembangan dan konteks operasional sangat penting untuk memahami tujuan desain ini. Faktor-faktor seperti kebutuhan medan, kapasitas produksi lokal, dan pengalaman taktis mempengaruhi keputusan desain. Versi prototipe sering kali menunjukkan variasi yang signifikan pada tata letak internal dan konfigurasi persenjataan.",
       "spesifikasi": "**AC I Sentinel** — Bobot relatif ringan untuk kelasnya; persenjataan awal berupa meriam kaliber sedang; mesin dan sistem pendinginan disesuaikan dengan operasi di iklim panas; kru 3–4 orang.\n\nRincian teknis meliputi bobot, dimensi, mesin dan keluaran daya, konfigurasi suspensi, ketebalan pelindung, persenjataan utama dan sekunder, kapasitas bahan bakar, serta jumlah kru. Nilai numerik disajikan sebagai kisaran bila data berbeda antar varian. Informasi ini memberi gambaran lengkap tentang kemampuan tempur dan operasional kendaraan. Rincian teknis meliputi bobot, dimensi, mesin dan keluaran daya, konfigurasi suspensi, ketebalan pelindung, persenjataan utama dan sekunder, kapasitas bahan bakar, serta jumlah kru. Nilai numerik disajikan sebagai kisaran bila data berbeda antar varian. Informasi ini memberi gambaran lengkap tentang kemampuan tempur dan operasional kendaraan.",
       "prototype": false
@@ -434,8 +440,8 @@
       "id": 39,
       "judul": "AC II",
       "negara": "Australia",
-      "gambar": ["gambar.jpg"],
-      "credits": ["https://sumber-gambar"],
+      "gambar": ["AC-II.jpg"],
+      "credits": ["https://tanks-encyclopedia.com/ww2/Australia/AC2.php"],
       "deskripsi": "AC II merupakan prototipe lanjutan Sentinel yang menguji konfigurasi menara dan sistem transmisi untuk meningkatkan performa tempur.\n\nSejarah pengembangan dan konteks operasional sangat penting untuk memahami tujuan desain ini. Faktor-faktor seperti kebutuhan medan, kapasitas produksi lokal, dan pengalaman taktis mempengaruhi keputusan desain. Versi prototipe sering kali menunjukkan variasi yang signifikan pada tata letak internal dan konfigurasi persenjataan. Sejarah pengembangan dan konteks operasional sangat penting untuk memahami tujuan desain ini. Faktor-faktor seperti kebutuhan medan, kapasitas produksi lokal, dan pengalaman taktis mempengaruhi keputusan desain. Versi prototipe sering kali menunjukkan variasi yang signifikan pada tata letak internal dan konfigurasi persenjataan. Sejarah pengembangan dan konteks operasional sangat penting untuk memahami tujuan desain ini. Faktor-faktor seperti kebutuhan medan, kapasitas produksi lokal, dan pengalaman taktis mempengaruhi keputusan desain. Versi prototipe sering kali menunjukkan variasi yang signifikan pada tata letak internal dan konfigurasi persenjataan.",
       "spesifikasi": "**AC II** — Prototipe dengan variasi persenjataan; bobot dan mesin diuji untuk keandalan; fokus pada perbaikan modularitas dan kemudahan perawatan lapangan; kru 3–4 orang.\n\nRincian teknis meliputi bobot, dimensi, mesin dan keluaran daya, konfigurasi suspensi, ketebalan pelindung, persenjataan utama dan sekunder, kapasitas bahan bakar, serta jumlah kru. Nilai numerik disajikan sebagai kisaran bila data berbeda antar varian. Informasi ini memberi gambaran lengkap tentang kemampuan tempur dan operasional kendaraan. Rincian teknis meliputi bobot, dimensi, mesin dan keluaran daya, konfigurasi suspensi, ketebalan pelindung, persenjataan utama dan sekunder, kapasitas bahan bakar, serta jumlah kru. Nilai numerik disajikan sebagai kisaran bila data berbeda antar varian. Informasi ini memberi gambaran lengkap tentang kemampuan tempur dan operasional kendaraan.",
       "prototype": true
@@ -444,8 +450,10 @@
       "id": 40,
       "judul": "AC III Thunderbolt",
       "negara": "Australia",
-      "gambar": ["gambar.jpg"],
-      "credits": ["https://sumber-gambar"],
+      "gambar": ["AC-III-Thunderbolt.jpg"],
+      "credits": [
+        "https://forum.warthunder.com/t/a-c-iii-thunderbolt-big-guns-from-down-under/157881"
+      ],
       "deskripsi": "AC III Thunderbolt adalah upaya Australia untuk menggabungkan mobilitas tinggi dengan persenjataan yang memadai pada platform lokal.\n\nSejarah pengembangan dan konteks operasional sangat penting untuk memahami tujuan desain ini. Faktor-faktor seperti kebutuhan medan, kapasitas produksi lokal, dan pengalaman taktis mempengaruhi keputusan desain. Versi prototipe sering kali menunjukkan variasi yang signifikan pada tata letak internal dan konfigurasi persenjataan. Sejarah pengembangan dan konteks operasional sangat penting untuk memahami tujuan desain ini. Faktor-faktor seperti kebutuhan medan, kapasitas produksi lokal, dan pengalaman taktis mempengaruhi keputusan desain. Versi prototipe sering kali menunjukkan variasi yang signifikan pada tata letak internal dan konfigurasi persenjataan. Sejarah pengembangan dan konteks operasional sangat penting untuk memahami tujuan desain ini. Faktor-faktor seperti kebutuhan medan, kapasitas produksi lokal, dan pengalaman taktis mempengaruhi keputusan desain. Versi prototipe sering kali menunjukkan variasi yang signifikan pada tata letak internal dan konfigurasi persenjataan.",
       "spesifikasi": "**AC III Thunderbolt** — Dirancang dengan opsi persenjataan lebih berat pada beberapa varian; mesin disesuaikan untuk daya lebih; bobot dan suspensi ditingkatkan; kru 4 orang.\n\nRincian teknis meliputi bobot, dimensi, mesin dan keluaran daya, konfigurasi suspensi, ketebalan pelindung, persenjataan utama dan sekunder, kapasitas bahan bakar, serta jumlah kru. Nilai numerik disajikan sebagai kisaran bila data berbeda antar varian. Informasi ini memberi gambaran lengkap tentang kemampuan tempur dan operasional kendaraan. Rincian teknis meliputi bobot, dimensi, mesin dan keluaran daya, konfigurasi suspensi, ketebalan pelindung, persenjataan utama dan sekunder, kapasitas bahan bakar, serta jumlah kru. Nilai numerik disajikan sebagai kisaran bila data berbeda antar varian. Informasi ini memberi gambaran lengkap tentang kemampuan tempur dan operasional kendaraan.",
       "prototype": true
@@ -664,7 +672,7 @@
       "id": 62,
       "judul": "Toldi I",
       "negara": "Hungaria",
-      "gambar": ["gambar.jpg"],
+      "gambar": ["Landsverk-L60.jpg"],
       "credits": ["https://sumber-gambar"],
       "deskripsi": "Toldi I adalah tank ringan Hungaria yang diadaptasi dari konsep asing dengan penekanan pada mobilitas dan biaya produksi rendah.\n\nPerkembangan desain dipengaruhi oleh kebutuhan taktis setempat, kapasitas industri, dan pengalaman tempur awal. Setiap model membawa kompromi antara mobilitas, perlindungan, dan daya tembak yang mencerminkan prioritas doktrin masing-masing negara. Versi produksi sering kali berbeda dari prototipe karena keterbatasan produksi atau penyesuaian lapangan. Perkembangan desain dipengaruhi oleh kebutuhan taktis setempat, kapasitas industri, dan pengalaman tempur awal. Setiap model membawa kompromi antara mobilitas, perlindungan, dan daya tembak yang mencerminkan prioritas doktrin masing-masing negara. Versi produksi sering kali berbeda dari prototipe karena keterbatasan produksi atau penyesuaian lapangan.",
       "spesifikasi": "**Toldi I** — Bobot ringan, persenjataan meriam kecil (20–40 mm), mesin kecil dan efisien, kru 3 orang; cocok untuk peran pengintaian dan dukungan ringan.\n\nRincian teknis meliputi bobot, dimensi, mesin dan keluaran daya, konfigurasi suspensi, ketebalan pelindung, persenjataan utama dan sekunder, kapasitas bahan bakar, serta jumlah kru. Data disajikan sebagai kisaran bila variasi ada antar varian produksi atau prototipe. Informasi teknis membantu memahami kemampuan operasional kendaraan pada kondisi nyata. Rincian teknis meliputi bobot, dimensi, mesin dan keluaran daya, konfigurasi suspensi, ketebalan pelindung, persenjataan utama dan sekunder, kapasitas bahan bakar, serta jumlah kru. Data disajikan sebagai kisaran bila variasi ada antar varian produksi atau prototipe. Informasi teknis membantu memahami kemampuan operasional kendaraan pada kondisi nyata.",
@@ -674,8 +682,10 @@
       "id": 63,
       "judul": "Toldi II",
       "negara": "Hungaria",
-      "gambar": ["gambar.jpg"],
-      "credits": ["https://sumber-gambar"],
+      "gambar": ["Toldi-II.jpg"],
+      "credits": [
+        "https://commons.wikimedia.org/wiki/File:Toldi_II_tank_kub.jpg"
+      ],
       "deskripsi": "Toldi II adalah penyempurnaan Toldi I dengan beberapa perbaikan pada mesin dan perlindungan ringan.\n\nPerkembangan desain dipengaruhi oleh kebutuhan taktis setempat, kapasitas industri, dan pengalaman tempur awal. Setiap model membawa kompromi antara mobilitas, perlindungan, dan daya tembak yang mencerminkan prioritas doktrin masing-masing negara. Versi produksi sering kali berbeda dari prototipe karena keterbatasan produksi atau penyesuaian lapangan. Perkembangan desain dipengaruhi oleh kebutuhan taktis setempat, kapasitas industri, dan pengalaman tempur awal. Setiap model membawa kompromi antara mobilitas, perlindungan, dan daya tembak yang mencerminkan prioritas doktrin masing-masing negara. Versi produksi sering kali berbeda dari prototipe karena keterbatasan produksi atau penyesuaian lapangan. Perkembangan desain dipengaruhi oleh kebutuhan taktis setempat, kapasitas industri, dan pengalaman tempur awal. Setiap model membawa kompromi antara mobilitas, perlindungan, dan daya tembak yang mencerminkan prioritas doktrin masing-masing negara. Versi produksi sering kali berbeda dari prototipe karena keterbatasan produksi atau penyesuaian lapangan.",
       "spesifikasi": "**Toldi II** — Perbaikan mesin dan opsi persenjataan kecil; bobot dan dimensi sedikit meningkat; kru 3 orang; lebih cocok untuk peran pengintaian terintegrasi.\n\nRincian teknis meliputi bobot, dimensi, mesin dan keluaran daya, konfigurasi suspensi, ketebalan pelindung, persenjataan utama dan sekunder, kapasitas bahan bakar, serta jumlah kru. Data disajikan sebagai kisaran bila variasi ada antar varian produksi atau prototipe. Informasi teknis membantu memahami kemampuan operasional kendaraan pada kondisi nyata. Rincian teknis meliputi bobot, dimensi, mesin dan keluaran daya, konfigurasi suspensi, ketebalan pelindung, persenjataan utama dan sekunder, kapasitas bahan bakar, serta jumlah kru. Data disajikan sebagai kisaran bila variasi ada antar varian produksi atau prototipe. Informasi teknis membantu memahami kemampuan operasional kendaraan pada kondisi nyata.",
       "prototype": false
@@ -684,8 +694,10 @@
       "id": 64,
       "judul": "Landsverk L-60",
       "negara": "Swedia",
-      "gambar": ["gambar.jpg"],
-      "credits": ["https://sumber-gambar"],
+      "gambar": ["Landsverk-L60.png"],
+      "credits": [
+        "https://fromtheswedisharchives.wordpress.com/2018/09/05/swedish-tanks-landsverk-l-60-revisited/"
+      ],
       "deskripsi": "Landsverk L-60 adalah tank ringan Swedia yang terkenal dengan rancangan suspensi yang inovatif dan peran pengintaian.\n\nPerkembangan desain dipengaruhi oleh kebutuhan taktis setempat, kapasitas industri, dan pengalaman tempur awal. Setiap model membawa kompromi antara mobilitas, perlindungan, dan daya tembak yang mencerminkan prioritas doktrin masing-masing negara. Versi produksi sering kali berbeda dari prototipe karena keterbatasan produksi atau penyesuaian lapangan. Perkembangan desain dipengaruhi oleh kebutuhan taktis setempat, kapasitas industri, dan pengalaman tempur awal. Setiap model membawa kompromi antara mobilitas, perlindungan, dan daya tembak yang mencerminkan prioritas doktrin masing-masing negara. Versi produksi sering kali berbeda dari prototipe karena keterbatasan produksi atau penyesuaian lapangan.",
       "spesifikasi": "**Landsverk L-60** — Bobot ringan, berbagai versi persenjataan (senapan mesin hingga meriam kecil), mesin 100–150 hp pada beberapa varian, kru 3–4 orang; suspensi inovatif memberi kemampuan lintasan yang baik.\n\nRincian teknis meliputi bobot, dimensi, mesin dan keluaran daya, konfigurasi suspensi, ketebalan pelindung, persenjataan utama dan sekunder, kapasitas bahan bakar, serta jumlah kru. Data disajikan sebagai kisaran bila variasi ada antar varian produksi atau prototipe. Informasi teknis membantu memahami kemampuan operasional kendaraan pada kondisi nyata. Rincian teknis meliputi bobot, dimensi, mesin dan keluaran daya, konfigurasi suspensi, ketebalan pelindung, persenjataan utama dan sekunder, kapasitas bahan bakar, serta jumlah kru. Data disajikan sebagai kisaran bila variasi ada antar varian produksi atau prototipe. Informasi teknis membantu memahami kemampuan operasional kendaraan pada kondisi nyata.",
       "prototype": false

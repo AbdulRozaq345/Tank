@@ -1,8 +1,8 @@
 ﻿{
-  "title": "",
-  "pengenalan": "",
-  "karakteristik": "",
-  "sejarah": "",
+  "title": "Assault Gun",
+  "pengenalan": "Assault gun adalah kendaraan tempur lapis baja yang dirancang untuk memberikan dukungan tembakan langsung kepada infanteri, terutama saat menyerang posisi pertahanan musuh. Berbeda dengan tank konvensional, assault gun biasanya tidak memiliki menara (turret) yang dapat berputar, sehingga meriam atau senjatanya dipasang secara tetap pada badan kendaraan. Desain ini memungkinkan produksi lebih cepat, lapisan baja lebih tebal di bagian depan, dan biaya lebih rendah dibanding tank penuh, tetapi membatasi kemampuan menembak secara fleksibel ke arah samping atau belakang.\n\nAssault gun mulai dikembangkan secara signifikan sebelum dan selama Perang Dunia II, terutama di Jerman dan Uni Soviet, untuk mendukung infanteri dalam pertempuran kota atau menembus pertahanan musuh. Kendaraan ini biasanya menggunakan meriam berkaliber besar untuk menghancurkan bunker, parit, atau kendaraan lapis baja ringan, meskipun mobilitasnya terbatas dibanding tank ringan atau medium. Konsep assault gun tetap digunakan hingga era pascaperang, meskipun banyak fungsi tempurnya kemudian diambil alih oleh tank tempur utama (MBT) dan kendaraan tempur infanteri modern.",
+  "karakteristik": "Assault gun dicirikan oleh desain tanpa kubah yang dapat berputar, dengan meriam atau senjata utama dipasang tetap pada sasis kendaraan. Kendaraan ini memiliki lapis baja tebal di bagian depan untuk memberikan perlindungan maksimal saat mendukung infanteri menyerang posisi musuh. Persenjataannya biasanya berkaliber besar, efektif menghancurkan bunker, parit, dan kendaraan lapis baja ringan. Mobilitas assault gun cenderung lebih rendah dibanding tank ringan atau medium karena bobot dan konstruksi sasis yang berat. Awak kendaraan biasanya terdiri dari tiga hingga empat personel, tergantung model dan sistem senjata. Keunggulan assault gun meliputi biaya produksi lebih rendah, konstruksi sederhana, dan daya tembak yang kuat, sementara kekurangannya adalah arah tembakan terbatas karena kubah tidak bisa berputar, serta kemampuan bertahan menghadapi tank atau ancaman dari samping dan belakang lebih rendah.",
+  "sejarah": "Assault gun pertama kali dikembangkan sebelum dan selama Perang Dunia II sebagai respons terhadap kebutuhan taktis untuk memberikan dukungan tembakan langsung kepada infanteri dalam menyerang posisi musuh yang kuat. Jerman adalah salah satu pelopor pengembangan assault gun, dengan seri **StuG III** yang awalnya didasarkan pada sasis Panzer III. Kendaraan ini dirancang untuk menghancurkan bunker, parit, dan kendaraan ringan, sekaligus memberikan perlindungan maksimal bagi awak dari tembakan depan.\n\nUni Soviet juga mengembangkan assault gun, seperti **SU-76** dan **SU-85**, untuk mendukung serangan infanteri dan menanggulangi tank Jerman. Konsep assault gun menekankan **produksi massal, biaya rendah, dan daya tembak besar**, sehingga memungkinkan distribusi luas ke medan perang. Meskipun sangat efektif dalam peran dukungan langsung, keterbatasan arah tembakan dan mobilitas membuat assault gun kurang fleksibel dibanding tank konvensional. Setelah Perang Dunia II, sebagian fungsi assault gun digantikan oleh tank tempur utama (MBT) dan kendaraan tempur infanteri modern, meskipun beberapa model tetap digunakan hingga era pascaperang.",
   "jenis_tanks": [
     {
       "id": 1,
@@ -35,7 +35,18 @@
       "prototype": false
     }
   ],
-  "referensi": ["", "", ""],
+  "referensi": [
+    "Chamberlain, P., & Ellis, C. (1969). British and American tanks of World War Two. London, UK: Cassell.",
+    "Forty, G. (2005). The world encyclopedia of tanks: An illustrated history of tanks from World War I to the present day. London, UK: Lorenz Books.",
+    "Fletcher, D. (2012). Assault guns and self-propelled artillery of World War II. Oxford, UK: Osprey Publishing.",
+    "Hogg, I. V., & Weeks, J. (1980). Armoured fighting vehicles. London, UK: Macdonald and Jane’s.",
+    "Ogorkiewicz, R. M. (1970). Armoured forces: A history of armoured forces and their vehicles. London, UK: Arms and Armour Press.",
+    "Zaloga, S. J. (2015). Tanks and assault guns of World War II. London, UK: Osprey Publishing.",
+    "The Tank Museum. (n.d.). Assault guns. Bovington, UK. Diakses dari https://tankmuseum.org",
+    "Tank-AFV. (n.d.). Assault guns (WWII–modern). Diakses dari https://tank-afv.com",
+    "Encyclopaedia Britannica. (n.d.). Tank. Diakses dari https://www.britannica.com",
+    "Wikipedia contributors. (n.d.). Assault gun. Wikipedia, The Free Encyclopedia. Diakses dari https://en.wikipedia.org/wiki/Assault_gun"
+  ],
   "card_tank": {
     "judul": "",
     "gambar": "",
