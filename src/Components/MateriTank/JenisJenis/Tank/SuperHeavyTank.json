@@ -8,8 +8,8 @@
       "id": 1,
       "judul": "Panzerkampfwagen VIII Maus",
       "negara": "Jerman",
-      "gambar": [""],
-      "credits": [""],
+      "gambar": ["Panzerkampfwagen-VIII-Maus.jpg"],
+      "credits": ["https://id.wikipedia.org/wiki/Panzer_VIII_Maus"],
       "deskripsi": "Panzerkampfwagen VIII Maus adalah proyek super-heavy tank Jerman yang muncul pada akhir Perang Dunia II sebagai upaya menciptakan kendaraan lapis baja yang hampir tak tertembus. Sebagai salah satu konsep terbesar dalam sejarah kendaraan lapis baja, Maus lahir dari ambisi teknis untuk menghadirkan 'benteng bergerak' yang mampu melaju di medan perang sambil menahan tembakan meriam lawan. Dalam konteks pengembangannya, Maus lebih merupakan demonstrasi kemampuan teknik dan aspirasi industri ketika sumber daya mulai menipis; hanya beberapa prototipe dan mock-up yang sempat dikerjakan. Dari sisi sejarah, Maus sering dipelajari sebagai contoh keterbatasan praktikal antara ambisi desain dan realitas logistik perang.",
       "spesifikasi": "perlindungan (armor). Maus dirancang dengan lapis baja ekstrem pada frontal dan menara, dengan ketebalan yang direncanakan mencapai tingkat yang sangat besar untuk menahan tembakan meriam tank dan artileri periode itu. Ketebalan dan volume baja ini menghasilkan bobot kendaraan yang luar biasa besar, yang pada gilirannya menuntut rancangan suspensi dan sasis yang sangat kuat. Konsekuensinya, meskipun perlindungan statisnya luar biasa, aspek praktikal seperti kemampuan melintasi jembatan, mobilitas lintas medan dan kebutuhan bahan bakar menjadi kendala utama, sehingga spesifikasi perlindungan Maus lebih bersifat teoretis dan monumental daripada solusi operasional.",
       "prototype": true
@@ -18,9 +18,9 @@
       "id": 2,
       "judul": "E-100",
       "negara": "Jerman",
-      "gambar": [""],
+      "gambar": ["E-100.jfif"],
+      "credits": ["https://tanks-encyclopedia.com/e100-entwicklung-100/"],
       "deskripsi": "Char 2C adalah salah satu upaya Prancis pascaperang untuk menciptakan tank berat yang mampu memimpin serangan terobosan dan melindungi infanteri dari tembakan meriam lawan. Dirancang setelah Perang Dunia I, Char 2C menonjol karena ukurannya yang besar, konfigurasi menara ganda dalam beberapa rancangan, dan penekanan pada perlindungan serta daya tembak pada tingkat yang jarang dijumpai saat itu. Dalam konteks sejarahnya, Char 2C mencerminkan kecenderungan antara-perang untuk memprioritaskan lapis baja dan daya tahan pada kendaraan tempur, walaupun penerapan praktisnya kemudian menghadapi keterbatasan mobilitas dan kebutuhan logistik besar.\n\nPeran Char 2C lebih bersifat strategis dan simbolis: kendaraan ini dimaksudkan sebagai elemen pemukul yang dapat bertahan terhadap serangan artileri musuh sambil menyediakan dukungan langsung kepada pasukan darat. Namun, jumlah unit yang terbatas, ukuran yang mempersulit transportasi, dan kerumitan teknis menjadikan Char 2C lebih sebagai demonstrasi kapabilitas industri militer Prancis ketimbang solusi yang mudah diterapkan secara luas dalam operasi perang modern.",
-
       "spesifikasi": "modularitas/produksi. Konsep E-100 menekankan penggunaan komponen yang distandarisasi dan modul yang dapat diproduksi lebih mudah daripada beberapa desain heavy tank era awal. Hal ini mencakup upaya merancang sasis, menara, dan komponen internal yang kompatibel antar-varian sehingga proses fabrikasi dan perawatan diharapkan lebih efisien. Meski modularitas tersebut terlihat menjanjikan pada kertas, realisasi teknis untuk menghasilkan komponen besar dan lapis baja tebal tetap menimbulkan tantangan produksi, sehingga spesifikasi produksi E-100 lebih merupakan upaya rekayasa untuk menyelaraskan perlindungan dengan kemampuan industri pada masa krisis.",
       "prototype": true
     },
@@ -28,9 +28,9 @@
       "id": 3,
       "judul": "Landkreuzer P.1000 Ratte",
       "negara": "Jerman",
-      "gambar": [""],
+      "gambar": ["Landkreuzer-P-1000.webp"],
+      "credits": [""],
       "deskripsi": "FCM F1 muncul dari upaya Prancis mengembangkan heavy tank modern yang menggabungkan perlindungan tebal dan kemampuan tembak yang memadai untuk menembus pertahanan lawan. Dikembangkan pada periode yang menegangkan antara-perang dan awal Perang Dunia II, proyek ini berfokus pada integrasi sistem persenjataan yang kuat dengan platform yang menitikberatkan keselamatan awak. FCM F1 merepresentasikan sikap industri Prancis yang ingin menciptakan kendaraan berat yang dapat bertindak sebagai penopang utama dalam serangan terobosan, sekaligus menghadapi perlawanan lapis baja musuh.\n\nSecara operasional, FCM F1 dirancang untuk menjadi platform yang tahan lama dalam pertempuran statis maupun pergerakan terbatas—bukan kendaraan manuver cepat. Keterbatasan produksi, pengembangan mesin, dan prioritas medan perang menyebabkan proyek tidak melahirkan jumlah besar, tetapi rancangan ini tetap menjadi referensi penting dalam kajian desain tank Prancis yang menyeimbangkan perlindungan dan daya tembak pada skala besar.",
-
       "spesifikasi": "daya tembak/persenjataan. Konsep Ratte membayangkan pemasangan meriam laut berkaliber besar dan berbagai sistem persenjataan berat lainnya, sehingga fokus spesifiknya adalah memberikan daya tembak setara instalasi artileri berpindah. Desain persenjataan semacam itu menuntut platform yang sangat stabil dan sistem kendali penembakan besar; namun pemasangan artileri skala itu pada kendaraan bergerak menimbulkan tantangan penyeimbang, recoil management, dan kebutuhan logistik amunisi dalam jumlah massif. Oleh karena itu, spesifikasi daya tembak Ratte lebih bersifat teoritis dan mewakili skala ekstrim yang tidak praktis untuk operasi militer.",
       "prototype": true
     },
@@ -38,9 +38,9 @@
       "id": 4,
       "judul": "Landkreuzer P.1500 Monster",
       "negara": "Jerman",
-      "gambar": [""],
+      "gambar": ["Landkreuzer-P-1500.jfif"],
+      "credits": ["https://id.wikipedia.org/wiki/Landkreuzer_P._1500_Monster"],
       "deskripsi": "O-I adalah konsep super-heavy tank Jepang yang muncul dari kebutuhan untuk memperkuat pertahanan pulau dan menghadapi posisi musuh yang sangat kuat. Meskipun catatan tentang O-I sering bercampur antara rumor, proposal, dan studi konseptual, gagasan dasarnya adalah menciptakan platform berlapis baja tebal dan persenjataan besar untuk mendukung operasi di lingkungan pulau yang keras. Dalam konteks industri Jepang pada masa itu, realitas produksi dan prioritas strategis menjadikan O-I lebih sering dipandang sebagai eksperimen konsep daripada kendaraan yang siap diproduksi massal.\n\nDari perspektif taktis, O-I dimaksudkan untuk memberikan unsur pemukul yang mampu bertahan dalam lingkungan pertempuran yang intens, namun keterbatasan infrastruktur, kesulitan logistik, dan tekanan sumber daya membuat implementasi skala besar menjadi tidak realistis. Oleh karenanya O-I lebih dikenal sebagai studi ambisi teknis yang mencerminkan aspirasi Jepang untuk mengembangkan kendaraan lapis baja dominan pada tahap tertentu selama konflik.",
-
       "spesifikasi": "genset dan tenaga gerak. Untuk menggerakkan platform seberat yang dibayangkan, desain P.1500 memerlukan sumber tenaga luar biasa—mesin, transmisi, dan sistem pendingin yang mampu mempertahankan gerak pada bobot ratusan ton. Spesifikasi sistem penggerak ini menjadi inti tantangan teknis: mesin berdaya besar, gearbox heavy-duty, dan sistem suspensi yang mampu menahan gaya dinamis saat berpindah. Tanpa solusi propulsion yang layak, kendaraan seukuran Monster tetap tidak lebih dari rencana teoretis; masalah tenaga ini menunjukkan sejauh mana ambisi desain melampaui kemampuan mesin dan bahan bakar pada masa itu.",
       "prototype": true
     },
@@ -48,8 +48,8 @@
       "id": 5,
       "judul": "K-Wagen (Großkampfwagen)",
       "negara": "Jerman",
-      "gambar": [""],
-      "credits": [""],
+      "gambar": ["K-Wagen.jfif"],
+      "credits": ["https://tanks-encyclopedia.com/ww1/germany/grosskampfwagen/"],
       "deskripsi": "K-Wagen, atau Großkampfwagen, adalah salah satu upaya pembangunan tank super-heavy Jerman pada akhir Perang Dunia I yang berfokus pada perlindungan dan kapasitas tembakan besar. Konsep ini lahir dari kebutuhan untuk menembus posisi pertahanan yang kuat ketika tank ringan tidak memadai. Meskipun direncanakan untuk membawa persenjataan besar dan lapis baja tebal, proyek K-Wagen menghadapi kendala teknis, kebutuhan energi, dan masalah manufaktur yang besar sehingga tidak pernah berkembang menjadi platform operasi nyata. Proyek ini penting dalam sejarah sebagai contoh kebutuhan rekayasa besar yang dibutuhkan untuk mengubah gagasan super-heavy menjadi mesin operasional.",
       "spesifikasi": "struktur dan distribusi bobot. Rancangan K-Wagen menuntut tata letak internal yang dapat menyalurkan bobot ke sasis dan sistem suspensi secara merata untuk mencegah kerusakan dan mempertahankan mobilitas minimal. Spesifikasi struktur ini mengharuskan perhitungan distribusi massa, titik dukung landasan roda atau trek, serta penguatan sasis yang dapat menahan beban statis dan dinamis. Kegagalan dalam merancang struktur yang tepat akan menyebabkan masalah kelenturan sasis, putusnya komponen, dan kegagalan pada lintasan medan berat—oleh karena itu struktur menjadi fokus spesifik yang menentukan apakah K-Wagen dapat direalisasikan atau tetap sebagai konsep.",
       "prototype": true
@@ -58,8 +58,8 @@
       "id": 6,
       "judul": "Char 2C",
       "negara": "Prancis",
-      "gambar": [""],
-      "credits": [""],
+      "gambar": ["Char-2C.jpg"],
+      "credits": ["https://en.wikipedia.org/wiki/Char_2C"],
       "deskripsi": "Char 2C lahir dari ambisi Prancis pascaperang untuk menghasilkan kendaraan lapis baja yang mampu mendominasi medan tempur lewat kombinasi perlindungan dan daya tembak. Dirancang pada era antara-perang, Char 2C menonjol karena skala dan ukurannya yang jauh melebihi tank-tank kontemporer; rancangan ini mencerminkan kebutuhan strategis untuk kendaraan terobosan yang dapat menahan tembakan artileri dan mengeksekusi serangan terhadap posisi bertahan musuh. Pengembangan Char 2C melibatkan kompromi desain antara kapasitas lapis baja, kapasitas internal untuk awak dan amunisi, serta kemampuan mekanis yang pada zamannya menuntut dukungan logistik besar. Meskipun hanya dibangun dalam jumlah terbatas dan sering dianggap impraktis untuk operasi mobile, Char 2C tetap menjadi studi penting dalam evolusi konsep tank berat dan peran kendaraan raksasa dalam doktrin militer pascaperang.\n\nDalam praktik operasional yang diharapkan, Char 2C dirancang untuk mengisi peran sebagai unsur pemukul berat yang mendukung infanteri dalam serangan terobosan; fokus utamanya adalah mempertahankan keberlangsungan tembakan dan proteksi awak terhadap tembakan langsung. Namun, keterbatasan mobilitas, kebutuhan bahan bakar, dan tantangan transportasi membuat penggunaannya sangat terbatas. Karakter historis Char 2C lebih condong ke simbol kemampuan industri dan eksperimen desain ketimbang solusi praktis di medan perang modern, sehingga penting memahami konteks strategis dan teknis yang membatasi adopsinya.",
       "spesifikasi": "perlindungan (armor) Char 2C. Pada inti desain Char 2C adalah penekanan pada lapisan baja yang tebal di zona frontal dan menara untuk memaksimalkan kelangsungan hidup awak dan sistem persenjataan. Spesifikasi perlindungan ini meliputi ketebalan pelat baja yang dirancang untuk menahan kaliber senjata sampai tingkat tertentu, struktur penopang internal untuk mendistribusikan beban, serta pertimbangan sudut pelat untuk meningkatkan efektivitas pantulan proyektil. Desain juga mengalokasikan ruang internal untuk penyimpanan amunisi dengan perlindungan tambahan guna mengurangi risiko ledakan internal. Konsekuensi teknis dari spesifikasi armor ini adalah peningkatan bobot signifikan yang berpengaruh pada sistem suspensi, transmisi, dan kebutuhan mesin; oleh karena itu spesifikasi armor Char 2C harus dipahami sebagai pilihan yang sangat disengaja untuk prioritas proteksi meskipun mengorbankan mobilitas dan efisiensi logistik.",
       "prototype": false
@@ -68,8 +68,8 @@
       "id": 7,
       "judul": "FCM F1",
       "negara": "Prancis",
-      "gambar": [""],
-      "credits": [""],
+      "gambar": ["FCM-F1.jfif"],
+      "credits": ["https://en.wikipedia.org/wiki/FCM_F1"],
       "deskripsi": "FCM F1 merupakan salah satu upaya Prancis untuk merancang heavy tank yang mampu menyeimbangkan perlindungan, daya tembak, dan kemampuan produksi pada masa transisi menuju Perang Dunia II. Rancangan ini menitikberatkan pada struktur kokoh yang mampu menampung meriam utama berkaliber menengah hingga besar, sambil memberikan ruang internal yang cukup bagi kru dan persediaan amunisi. FCM F1 berkembang dalam konteks kebutuhan taktis untuk kendaraan pendukung serangan yang dapat menembus garis pertahanan dan melindungi infanteri dari tembakan langsung; namun keterbatasan kapasitas industri dan urgensi prioritas produksi membuat proyek ini tidak mencapai produksi massal. Dari sisi desain, FCM F1 menunjukkan perhatian pada keseimbangan antara perlindungan statis dan kemampuan tembak yang stabil dalam operasi jangka pendek.\n\nDalam tinjauan penggunaan, FCM F1 diharapkan berfungsi sebagai platform pendukung berat pada sektor pertempuran yang membutuhkan kendaraan dengan proteksi lebih besar daripada tank menengah konvensional. Desainnya cenderung mendukung operasi-sisi statis atau bergerak lambat di mana keberlangsungan tembakan dan perlindungan awak menjadi prioritas. Walaupun tidak meluas di medan operasi, kajian desain FCM F1 memberikan wawasan pada upaya teknis Prancis dalam memformulasikan kendaraan lapis baja yang lebih tahan dan berdampak pada taktik serangan terfokus.",
       "spesifikasi": "tata letak menara dan stabilitas tembakan. Dalam FCM F1, perhatian teknis diarahkan pada integrasi menara utama yang mampu menahan recoil meriam besar sambil menjaga pusat massa kendaraan agar tidak mengganggu stabilitas saat menembak. Spesifikasi ini meliputi ukuran ruang amunisi di menara, penguatan dudukan meriam, dan sistem kontrol elevasi yang memungkinkan penguncian target dengan presisi. Penempatan instrumentasi serta jalur akses amunisi juga dirancang untuk mempercepat reload dan mengurangi paparan awak saat operasi. Oleh karena itu, tata letak menara menjadi elemen penentu efektivitas FCM F1 sebagai platform tembak yang andal dalam skenario serangan terobosan.",
       "prototype": true
@@ -78,8 +78,8 @@
       "id": 8,
       "judul": "O-I Super Heavy Tank",
       "negara": "Jepang",
-      "gambar": [""],
-      "credits": [""],
+      "gambar": ["O-I-Super-Heavy-Tank.jpg"],
+      "credits": ["https://en.wikipedia.org/wiki/O-I_super-heavy_tank"],
       "deskripsi": "O-I adalah konsep super-heavy tank Jepang yang muncul dari kajian mengenai kebutuhan pertahanan pulau dan kemungkinan menghadapi benteng serta posisi musuh yang sangat dipertahankan. Meskipun referensi mengenai O-I bercampur antara dokumen proposal, laporan internal, dan spekulasi, gagasan umum adalah menciptakan kendaraan yang memiliki perlindungan tebal serta persenjataan memadai untuk mendukung operasi di lingkungan pulau yang keras. Faktor geografis dan strategis kepulauan mendorong pertimbangan desain yang memperhitungkan kondisi medan, namun keterbatasan industri dan fokus pada prioritas lain membuat O-I tetap dalam ranah studi dan prototipe saja.\n\nSecara taktis, O-I diharapkan menjadi unsur pemukul yang dapat beroperasi pada medan yang lebih sulit dari biasanya, seperti pantai atau wilayah bergelombang, dengan menekankan kemampuan bertahan terhadap serangan langsung dan dukungan tembakan berat. Rancangan ini bukanlah jawaban untuk mobilitas tinggi, melainkan sebuah solusi untuk situasi di mana perlindungan dan daya tembak menjadi faktor penentu kelangsungan operasi pada pulau-pulau yang dipertahankan.",
       "spesifikasi": "adaptasi lingkungan operasi (pendinginan dan operasi iklim tropis). Untuk berfungsi efektif di lingkungan pulau tropis, O-I memerlukan sistem pendingin mesin dan ventilasi internal yang dirancang untuk mencegah overheating dan menjaga kinerja mesin pada suhu tinggi dan kelembaban. Selain itu, spesifikasi operasional meliputi bahan dan pelapisan yang tahan terhadap korosi garam laut, serta pengaturan filter udara yang menjaga suplai udara bersih pada mesin dan ruang awak. Karena operasi di pulau seringkali menuntut dukungan logistik terbatas, efisiensi pendinginan dan keandalan mesin menjadi tolok ukur utama bagi kelayakan O-I di lingkungan tersebut.",
       "prototype": true
@@ -88,8 +88,8 @@
       "id": 9,
       "judul": "KV-4",
       "negara": "Uni Soviet",
-      "gambar": [""],
-      "credits": [""],
+      "gambar": ["KV-4.jfif"],
+      "credits": ["https://tanks-encyclopedia.com/kv-4_dukhov/"],
       "deskripsi": "KV-4 adalah salah satu proyek tank berat Uni Soviet yang dirancang pada awal Perang Dunia II sebagai respons terhadap kebutuhan akan kendaraan lapis baja yang mampu menahan serangan musuh dan beroperasi di garis depan. Konsep KV-4 lahir dari pengalaman medan tempur awal yang menekankan kebutuhan akan perlindungan yang lebih tebal, di samping kemampuan tembak yang memadai untuk menghadapi tank lawan. Banyak sketsa dan studi tentang KV-4 menunjukkan kecenderungan Soviet untuk memprioritaskan daya tahan dan keselamatan awak; namun, tekanan produksi dan fokus pada kendaraan yang lebih mudah diproduksi membuat banyak versi KV-4 tetap pada tahap konseptual.",
       "spesifikasi": "reliabilitas struktural. Mengingat tujuan KV-4 adalah menghadirkan perlindungan berat, aspek struktural menjadi kunci—termasuk penguatan sasis, sambungan bodi, dan sistem suspensi yang mampu menanggung beban armor tebal. Spesifikasi ini meliputi pemilihan bahan, desain sambungan yang mengurangi titik lemah pada pelat-pelat tebal, serta redundansi pada komponen kritis untuk mengurangi kegagalan dalam kondisi tempur. Reliabilitas struktural menentukan apakah kendaraan berat seperti KV-4 dapat beroperasi terus-menerus tanpa mengalami deformasi yang merusak kinerja keseluruhan.",
       "prototype": true
@@ -98,8 +98,8 @@
       "id": 10,
       "judul": "KV-5",
       "negara": "Uni Soviet",
-      "gambar": [""],
-      "credits": [""],
+      "gambar": ["KV-5.jfif"],
+      "credits": ["https://tanks-encyclopedia.com/ww2/soviet/kv-5-object-225/"],
       "deskripsi": "KV-5 adalah salah satu rancangan konseptual yang menunjukkan ambisi Soviet untuk meningkatkan perlindungan dan kapasitas pertempuran kendaraan lapis baja pada periode konflik besar. Gagasan di balik KV-5 adalah menggabungkan lapis baja tebal dengan kapasitas tembak yang memungkinkan kendaraan bertahan dan memukul balik serangan musuh di garis depan. Seperti banyak proyek prototipe Soviet, KV-5 lebih banyak berakhir sebagai studi teknis dan dokumen desain karena kebutuhan produksi massal dan keterbatasan sumber daya selama perang.",
       "spesifikasi": "kapasitas amunisi dan penanganan amunisi. Untuk mendukung peran sebagai kendaraan pemukul, KV-5 harus menjamin ruang penyimpanan amunisi yang memadai dan mekanisme penanganan amunisi yang aman dan efisien. Spesifikasi ini menyentuh tata letak ruang amunisi, perlindungan terhadap ledakan internal, akses untuk reload, dan prosedur keselamatan awak dalam situasi penetrasi. Dengan kapasitas amunisi yang dirancang baik, KV-5 dapat mempertahankan daya tembak yang konsisten selama periode kontak tempur yang berkepanjangan.",
       "prototype": true
@@ -108,8 +108,8 @@
       "id": 11,
       "judul": "IS-7",
       "negara": "Uni Soviet",
-      "gambar": [""],
-      "credits": [""],
+      "gambar": ["IS-7.jfif"],
+      "credits": ["https://en.wikipedia.org/wiki/IS-7"],
       "deskripsi": "IS-7 adalah salah satu eksperimen desain tank berat Uni Soviet pasca-Perang Dunia II yang muncul dari kebutuhan untuk mempertahankan keunggulan perlindungan dan daya tembak melawan ancaman artileri serta tank musuh pada era awal Perang Dingin. Rancangan IS-7 menekankan kombinasi lapis baja tebal, bentuk bodi yang berdimensi rendah dibandingkan ukurannya, dan susunan ruang internal yang dirancang untuk melindungi awak serta menyimpan amunisi secara aman. Sebagai kendaraan konseptual yang dibangun dalam jumlah sangat terbatas, IS-7 merefleksikan pendekatan Soviet untuk menguji batas teknologi armor dan sistem persenjataan sebelum memutuskan prioritas produksi massal.",
       "spesifikasi": "perlindungan frontal dan desain hull. IS-7 menonjol karena konfigurasi hull yang menekankan perlindungan frontal melalui penggabungan pelat tebal serta sudut miring untuk memperbesar peluang pantulan proyektil. Pendekatan ini memprioritaskan area frontal sebagai zona paling kritis, sementara desain internal mengalokasikan ruang untuk sistem penguatan struktur yang mengurangi risiko deformasi akibat hantaman berulang. Spesifikasi ini mencerminkan filosofi desain yang menempatkan keselamatan awak dan ketahanan struktur sebagai parameter utama, sehingga aspek lain seperti bobot dan mobilitas dikompromikan demi meningkatkan kelangsungan hidup di medan tempur.",
       "prototype": true
@@ -118,8 +118,8 @@
       "id": 12,
       "judul": "T28 Super Heavy Tank",
       "negara": "Amerika Serikat",
-      "gambar": [""],
-      "credits": [""],
+      "gambar": ["T28-Super-Heavy-Tank.jfif"],
+      "credits": ["https://en.wikipedia.org/wiki/T28_super-heavy_tank"],
       "deskripsi": "T28 adalah proyek super-heavy Amerika Serikat yang dikembangkan sebagai kendaraan pemburu benteng dan penghancur posisi pertahanan yang sangat kuat pada akhir Perang Dunia II. Karena targetnya adalah struktur beton dan garis pertahanan yang kuat, desain T28 menempatkan prioritas pada daya tembak dan proteksi frontal—mengorbankan mobilitas berupa kecepatan dan kemampuan lintas medan. Kendaraan ini lebih menyerupai chasseurs berat atau penghancur tank dengan badan bertipe kasemate daripada tank bermenara penuh, sehingga perannya sangat khusus dan terbatas pada operasi yang memerlukan daya tembak langsung terhadap target statis.",
       "spesifikasi": "persenjataan utama. T28 dirancang untuk membawa meriam berkaliber besar yang mampu menghancurkan struktur pertahanan dan lapis baja berat lawan; tata letak kasemat memfasilitasi stabilitas tembakan dan penempatan senjata besar dalam badan kendaraan. Sistem persenjataan ini menuntut perlakuan khusus terhadap recoil management, penguatan struktur, dan penempatan amunisi yang aman di ruang internal. Oleh karena itu, spesifikasi persenjataan T28 menekankan daya tembak terus-menerus dan stabilitas saat menembak, bukan kemampuan manuver atau kecepatan respon di medan terbuka.",
       "prototype": true
@@ -128,8 +128,8 @@
       "id": 13,
       "judul": "TOG 2",
       "negara": "Inggris",
-      "gambar": [""],
-      "credits": [""],
+      "gambar": ["TOG-2.jfif"],
+      "credits": ["https://en.wikipedia.org/wiki/TOG2"],
       "deskripsi": "TOG 2 lahir dari kelompok insinyur veteran Perang Dunia I yang dijuluki The Old Gang yang mencoba merancang tank berat untuk pertempuran skala besar pada Perang Dunia II. Rancangan TOG 2 mempertahankan pendekatan tradisional terhadap tank super-heavy: badan panjang, konsentrasi pada pelindung dan kapasitas tembak, serta asumsi operasi dalam medan yang relatif terbuka atau terfortifikasi. Meski mencerminkan pengalaman lama, TOG 2 terjebak oleh perubahan taktik dan kebutuhan untuk kendaraan yang lebih lincah; hasilnya proyek ini tetap berada pada fase prototipe dan evaluasi teknis.",
       "spesifikasi": "sistem suspensi dan mobilitas. TOG 2 menggunakan rangka panjang dan sistem suspensi yang dirancang untuk menahan beban armor besar, namun panjangnya badan dan beratnya mengakibatkan tantangan dalam hal radius putar, distribusi massa, dan kemampuan melintasi infrastruktur jembatan. Spesifikasi suspensi yang andal menjadi prioritas teknis sehingga pengujian berfokus pada kemampuan trek dan bogie menahan tekanan terus-menerus, sekaligus menjaga kenyamanan operasi awak. Masalah pada mobilitas inilah yang pada akhirnya membatasi relevansi TOG 2 dalam konteks taktik modern yang menghendaki kendaraan lebih mudah dipindahkan dan disuplai.",
       "prototype": true
@@ -138,8 +138,8 @@
       "id": 14,
       "judul": "Carro Armato da 100t (Ansaldo proposal)",
       "negara": "Italia",
-      "gambar": [""],
-      "credits": [""],
+      "gambar": ["Carro-Armato-da-100t.jfif"],
+      "credits": ["https://tanks-encyclopedia.com/ww2-italy-ansaldo-light-tank-1930-carro-armato-veloce-ansaldo/"],
       "deskripsi": "Carro Armato da 100t merupakan proposal pabrikan Italia Ansaldo untuk sebuah tank berat berukuran sangat besar yang ditujukan untuk meningkatkan kapasitas tembak dan perlindungan di medan perang. Proposal semacam ini muncul dari dorongan untuk menyamakan atau menandingi perkembangan lapis baja negara lain, namun industri Italia pada era tersebut menghadapi keterbatasan kapasitas produksi dan bahan sehingga mewujudkan rancangan 100-ton menjadi sangat menantang. Sebagai dokumen proposal, rancangan ini berfungsi lebih sebagai studi kelayakan yang menimbang kemungkinan teknis daripada rencana produksi realistis.",
       "spesifikasi": "propulsion (tenaga gerak). Mengingat bobot yang diasumsikan mencapai sekitar 100 ton, aspek penggerak menjadi masalah kunci—mulai dari pemilihan mesin dengan tenaga yang mencukupi, gearbox heavy-duty, hingga tata letak sistem pendinginan yang besar. Spesifikasi propulsion harus memastikan bahwa mesin dapat bekerja pada beban tinggi tanpa overheating sambil mempertahankan rasio tenaga-terhadap-berat yang memungkinkan pergerakan minimal. Dalam banyak studi sejenis, kekurangan mesin bertenaga memadai menjadi penghambat utama yang menjadikan proposal 100-ton lebih berupa konsep teknis daripada kendaraan operasi nyata.",
       "prototype": true
@@ -148,8 +148,8 @@
       "id": 15,
       "judul": "Object 279",
       "negara": "Uni Soviet",
-      "gambar": [""],
-      "credits": [""],
+      "gambar": ["Object-279.jpg"],
+      "credits": ["https://en.wikipedia.org/wiki/Obiekt_279"],
       "deskripsi": "Object 279 adalah rancangan tank berat unik Uni Soviet yang dikembangkan pada akhir 1950-an sebagai respons terhadap ancaman nuklir dan senjata massa lainnya—tujuannya adalah menciptakan kendaraan lapis baja yang dapat bertahan pada medan kontaminasi dan menghadapi lingkungan perang yang ekstrem. Desainnya khas: hull bundar dan sistem penggerak empat trek yang memperkecil tekanan per tanah, serta sistem proteksi yang dioptimalkan untuk bertahan dari fragmen dan gelombang kejut. Object 279 menjadi simbol eksperimen Soviet terhadap konsepsi perlindungan maksimum di era pascaperang.",
       "spesifikasi": "sistem penggerak dan penurunan tekanan tanah. Salah satu fitur teknis paling menonjol Object 279 adalah pengaturan empat trek paralel yang dirancang khusus untuk mengurangi tekanan pada tanah sehingga kendaraan dapat bergerak lebih efektif di tanah lembek atau medan yang rusak akibat ledakan besar. Spesifikasi sistem penggerak ini meliputi pengaturan distribusi beban, gearbox yang mampu menggerakkan empat unit trek, dan sistem kendali yang menjaga sinkronisasi antar-trek. Dengan fokus pada pengurangan tekanan tanah, Object 279 menampilkan pendekatan rekayasa yang ingin mempertahankan mobilitas pada lingkungan ekstrem yang akan menghalangi kendaraan lapis baja konvensional.",
       "prototype": true
