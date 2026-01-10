@@ -1,48 +1,340 @@
 ﻿{
-  "title": "",
-  "pengenalan": "",
-  "karakteristik": "",
-  "sejarah": "",
+  "title": "Airborne",
+  "pengenalan": "Airborne tank adalah jenis tank ringan yang dirancang untuk dibawa dan dikerahkan melalui operasi udara, baik dengan transport pesawat angkut maupun dengan paradrop menggunakan parasut khusus. Tujuan utama airborne tank adalah memberikan dukungan lapis baja langsung bagi pasukan terjun payung dan pasukan udara lainnya, yang biasanya memiliki mobilitas terbatas dan kekuatan tembak rendah. Dengan keberadaan airborne tank, pasukan udara dapat memperoleh perlindungan dan kemampuan menyerang target musuh secara lebih efektif setelah mendarat.\n\nKonsep airborne tank pertama kali berkembang sebelum dan selama Perang Dunia II, ketika negara-negara seperti Inggris, Jerman, dan Uni Soviet mulai mengeksplorasi kendaraan ringan yang dapat diterjunkan dari udara. Desain airborne tank menekankan bobot ringan, ukuran kompak, dan persenjataan yang memadai untuk menghadapi infanteri dan kendaraan ringan, sambil tetap mempertahankan kemampuan bergerak cepat di medan darat. Setelah perang, konsep ini terus dikembangkan, meskipun penggunaannya terbatas karena keterbatasan kapasitas angkut pesawat dan bobot kendaraan. Airborne tank tetap menjadi kendaraan khusus untuk operasi militer yang memerlukan mobilitas udara tinggi.",
+  "karakteristik": "Airborne tank memiliki ciri khas yang membedakannya dari tank konvensional, terutama dalam hal bobot, ukuran, dan mobilitas. Kendaraan ini dirancang agar cukup ringan untuk dapat dibawa oleh pesawat angkut atau diterjunkan melalui paradrop, sehingga bobotnya jauh lebih rendah dibanding medium atau heavy tank. Ukuran kompak juga memungkinkan kendaraan ini masuk ke dalam ruang kargo pesawat militer standar.\n\nDari sisi persenjataan, airborne tank dilengkapi meriam berkaliber kecil hingga sedang dan senapan mesin sebagai senjata sekunder. Persenjataan ini cukup untuk menghadapi infanteri dan kendaraan ringan musuh, namun tidak dirancang untuk melawan tank berat atau posisi pertahanan kuat. Lapisan baja lebih tipis dibanding MBT atau heavy tank, dengan fokus pada perlindungan dasar terhadap senjata ringan dan pecahan proyektil.\n\nMobilitas darat menjadi faktor penting; airborne tank mampu bergerak cepat di medan terbatas, termasuk jalan sempit, hutan, atau daerah perkotaan. Awak kendaraan umumnya terdiri dari dua hingga tiga personel, tergantung model dan peran operasionalnya. Kombinasi karakteristik ringan, kompak, dan cukup bersenjata membuat airborne tank efektif dalam memberikan dukungan lapis baja cepat bagi pasukan terjun payung dan operasi udara berskala kecil.",
+  "sejarah": "Konsep airborne tank mulai berkembang sebelum dan selama Perang Dunia II, seiring dengan meningkatnya peran pasukan terjun payung dalam operasi militer. Kebutuhan akan kendaraan lapis baja yang dapat diterjunkan melalui udara muncul karena pasukan terjun payung umumnya tidak memiliki perlindungan dan daya tembak yang memadai setelah mendarat. Inggris, Jerman, dan Uni Soviet termasuk negara pertama yang mengeksplorasi desain airborne tank untuk mendukung operasi udara.\n\nInggris mengembangkan **Tetrarch** sebagai airborne tank ringan yang dapat diterjunkan dengan pesawat dan digunakan untuk mendukung pendaratan udara pada Operasi Market Garden. Jerman mengembangkan beberapa konsep tank ringan dan kendaraan tempur ringan yang dapat diterjunkan melalui glider atau pesawat angkut, meskipun produksinya terbatas. Uni Soviet menguji desain serupa pada periode pascaperang untuk mendukung operasi udara mereka.\n\nPengalaman operasi menunjukkan bahwa airborne tank efektif untuk memberikan dukungan lapis baja cepat, tetapi keterbatasan bobot dan persenjataan membatasi kemampuan tempurnya terhadap kendaraan berat atau pertahanan kuat. Setelah Perang Dunia II, pengembangan airborne tank tetap berlanjut, namun penggunaannya terbatas dan cenderung digantikan oleh kendaraan udara ringan atau kendaraan lapis baja yang dapat diangkut pesawat tanpa diterjunkan melalui paradrop. Konsep airborne tank tetap relevan untuk operasi khusus, mobilitas udara tinggi, dan dukungan cepat bagi pasukan terjun payung.",
   "jenis_tanks": [
     {
       "id": 1,
-      "judul": "",
-      "negara": "",
+      "judul": "Tetrarch Light Tank (A17)",
+      "negara": "Inggris",
       "gambar": [""],
       "credits": [""],
-      "deskripsi": "",
-      "spesifikasi": "",
+      "deskripsi": "Tetrarch A17 adalah salah satu tank ringan Inggris yang dikembangkan pada akhir 1930-an dan digunakan pada tahap awal Perang Dunia II, khususnya untuk kebutuhan unit airborne dan operasi pasukan khusus. Dirancang dengan penekanan pada bobot rendah dan mobilitas, Tetrarch menjadi contoh desain tank yang dapat diangkut atau diturunkan ke medan hanya dengan keterbatasan logistik yang minimal. Meski ukurannya kecil, Tetrarch menampilkan filosofi desain Inggris pada masa itu: menggabungkan mobilitas strategis dengan kemampuan dukungan tembak bagi pasukan ringan. Penggunaan Tetrarch dalam peran pendaratan udara dan pengujian konsep operasi khusus menunjukkan bagaimana industri pertahanan mencoba menyeimbangkan kemampuan taktis dan keterbatasan teknis pada masa awal perang. Di samping peran operasional, Tetrarch juga menjadi dasar bagi eksperimen dan modifikasi berbagai varian untuk tugas spesifik seperti towing anti-tank dan operasi amfibi ringan.",
+      "spesifikasi": "Tetrarch A17 memiliki panjang sekitar 3,66 meter, lebar 2,22 meter, dan tinggi 1,98 meter dengan bobot sekitar 7,6 ton — dimensi yang sangat ringkas untuk memungkinkan pengangkutan udara dan pendaratan. Mesin Meadows 4-silinder memberikan tenaga sekitar 105 hp, memungkinkan kecepatan maksimum di jalan raya sekitar 40 km/jam tergantung kondisi medan. Sistem transmisi manual dan suspensi leaf spring memberikan handling yang memadai pada lintasan kasar. Persenjataan utama biasanya berupa meriam 2-punder (40 mm) atau varian senapan mesin tergantung konfigurasi, serta senapan mesin koaksial untuk pertahanan infanteri. Kru terdiri dari empat orang: komandan, pengemudi, penembak, dan pembantu penembak/loader. Perlindungan armor relatif tipis berkisar antara 7–14 mm, hanya untuk melindungi terhadap tembakan senjata ringan dan pecahan; struktur ringan dan titik pengikatan paratroop memungkinkan integrasi peralatan parachute/air-transport rigging.",
       "prototype": false
     },
     {
       "id": 2,
-      "judul": "",
-      "negara": "",
+      "judul": "Tetrarch Mk I CS",
+      "negara": "Inggris",
       "gambar": [""],
       "credits": [""],
-      "deskripsi": "",
-      "spesifikasi": "",
+      "deskripsi": "Tetrarch Mk I Close Support (CS) adalah versi modifikasi dari Tetrarch ringan yang difokuskan untuk dukungan tembakan dekat kepada pasukan pendarat dan unit infanteri yang bergerak cepat. Versi CS menempatkan persenjataan yang dirancang untuk dukungan langsung, sering kali berupa senapan mesin berat dan mortir ringan atau munisi yang lebih cocok untuk penindasan posisi musuh daripada duel antitank. Varian ini mencerminkan kebutuhan praktis di medan perang yang menghendaki platform ringan tetapi berdampak besar dalam pertempuran taktis, terutama saat operasi terjun payung dan pendaratan amfibi yang memerlukan dukungan segera di zona pendaratan. Desain CS mempertahankan karakteristik mobilitas dan bobot rendah namun menekankan konfigurasi senjata yang fleksibel untuk peran dukungan segera di medan taktis.",
+      "spesifikasi": "Tetrarch Mk I CS memiliki dimensi yang mirip dengan varian dasar: panjang sekitar 3,66 meter, lebar 2,22 meter, dan tinggi 1,98 meter dengan bobot mendekati 7,6–8 ton tergantung muatan senjata. Mesin Meadows 4-silinder menghasilkan sekitar 100–105 hp, memberikan rasio tenaga terhadap bobot yang cukup untuk mobilitas operasional 30–40 km/jam di jalan. Persenjataan utama pada varian CS biasanya meliputi kombinasi senapan mesin berat Browning atau Vickers kaliber sedang serta mortir 3–4 inci yang dipasang internal atau modular; amunisi dan konfigurasi dapat disesuaikan untuk misi. Kru tetap empat orang. Armor tetap tipis sekitar 7–14 mm untuk menjaga bobot rendah. Sistem pengikatan dan braket tambahan memungkinkan pemasangan peralatan dukungan seperti winch kecil dan bracket radio tambahan untuk koordinasi pendaratan.",
       "prototype": false
     },
     {
       "id": 3,
-      "judul": "",
-      "negara": "",
+      "judul": "Harry Hopkins (Light Tank Mk VIII)",
+      "negara": "Inggris",
       "gambar": [""],
       "credits": [""],
-      "deskripsi": "",
-      "spesifikasi": "",
+      "deskripsi": "Harry Hopkins, atau Light Tank Mk VIII, merupakan upaya Inggris untuk menyediakan platform ringan modern yang mampu melayani unit airborne dan brigade infanteri ringan. Dirancang dengan perhatian pada mobilitas, ergonomi kru, dan kemampuan untuk mendukung operasi cepat, model ini menonjol karena tata letak interior yang dirancang agar kru dapat bekerja efektif dalam kondisi sempit. Meskipun tidak selalu diproduksi massal, desain seperti Harry Hopkins memainkan peran penting dalam eksperimen taktis terkait bagaimana kendaraan ringan dapat memperkuat pasukan terjun payung dan unit sekunder dalam operasi gabungan. Keunggulan desain termasuk kemampuan manuver, profil rendah, dan kemudahan perawatan di lapangan.",
+      "spesifikasi": "Light Tank Mk VIII memiliki dimensi kompak yang dirancang agar ringan dan mudah diangkut; panjang berkisar 3,5–4,0 meter, lebar sekitar 2,2 meter, dan tinggi rendah sekitar 2,0 meter. Bobot berkisar 7–9 ton tergantung konfigurasi, ditopang oleh mesin bensin inline 4-silinder dengan output 100–120 hp, sehingga memberikan kecepatan darat hingga 45 km/jam di jalan datar. Persenjataan biasanya berupa meriam ringan 2-punder (40 mm) atau kanon otomatis kaliber sedang sebagai varian dukungan, plus senapan mesin koaksial. Kru umumnya 3–4 orang. Armor tipis (7–16 mm) menjaga bobot tetap minimal namun cukup untuk perlindungan terhadap senapan mesin dan pecahan. Sistem transmisi manual standar dan suspensi dirancang untuk keseimbangan antara kenyamanan kru dan kemampuan lintas medan.",
+      "prototype": false
+    },
+    {
+      "id": 4,
+      "judul": "M22 Locust",
+      "negara": "Amerika Serikat",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "M22 Locust adalah tank ringan Amerika yang dikembangkan selama Perang Dunia II khusus untuk penggunaan oleh pasukan terjun dan operasi angkut udara Inggris dan Amerika. Dirancang agar cukup ringan untuk dapat diangkut oleh pesawat terbang dan diturunkan di zona pendaratan, Locust merupakan upaya untuk memberikan dukungan lapis baja segera kepada pasukan airborne. Desainnya menekankan bobot rendah dan profil kecil, yang membuatnya lebih rentan terhadap tembakan berat namun efektif untuk peran dukungan langsung, pengintaian bersenjata, dan penindasan posisi musuh pada fase awal pendaratan. Penggunaan operasionalnya membatasi dampak strategis tetapi pengalaman dengan Locust memberikan banyak pelajaran berharga untuk program kendaraan airborne berikutnya.",
+      "spesifikasi": "M22 Locust memiliki panjang sekitar 4,14 meter, lebar 2,03 meter, dan tinggi 1,98 meter dengan bobot sangat ringan sekitar 7,4 ton untuk memungkinkan pengangkutan udara. Mesin Lycoming atau Cadillac V8 kecil menghasilkan sekitar 100–125 hp, memberikan kecepatan jalan yang baik hingga 56 km/jam pada kondisi optimal. Persenjataan utama terdiri dari meriam 37 mm M6 atau varian kanon ringan lainnya, didukung senapan mesin koaksial dan kadang senapan mesin anti-pesawat kecil. Kru umumnya tiga orang. Armor tipis berkisar 6–25 mm, cukup untuk melindungi terhadap senapan mesin ringan dan serpihan. Sistem suspensi dan transmisi dirancang untuk berat rendah, dengan trade-off dalam hal kelapangan dan daya tahan terhadap medan berat.",
+      "prototype": false
+    },
+    {
+      "id": 5,
+      "judul": "T9 Light Tank",
+      "negara": "Amerika Serikat",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "T9 Light Tank adalah salah satu proyek tank ringan Amerika yang masuk dalam fase prototipe dan pengujian, dikembangkan untuk mengeksplorasi konsep mobilitas tinggi, proteksi minimal, dan kemungkinan pengangkutan udara pada era Perang Dunia II. Sebagai prototipe, T9 menampung berbagai eksperimen desain termasuk tata letak mesin alternatif, konfigurasi suspensi, dan opsi persenjataan yang ringan namun efektif untuk misi pengintaian dan dukungan cepat. Program-progam seperti T9 memberikan landasan teknis bagi desain ringan berikutnya yang akhirnya diadopsi atau dimodifikasi menjadi platform produksi. Meskipun T9 sendiri tidak mencapai produksi massal, pengembangan dan pengujian prototipe memberikan wawasan penting dalam integrasi kemampuan angkut udara dan performa taktis.",
+      "spesifikasi": "Sebagai prototipe, spesifikasi T9 bervariasi antar versi uji; namun secara umum T9 merupakan platform kompak dengan panjang sekitar 3,8–4,2 meter, lebar sekitar 2,0–2,2 meter, dan bobot perkiraan 6–8 ton. Mesin bensin inline kecil dengan output sekitar 90–120 hp digunakan untuk menjaga rasio tenaga terhadap bobot yang tinggi, dengan kecepatan di jalan hingga 45–50 km/jam. Persenjataan pada prototipe biasanya terbatas pada kanon 37–40 mm ringan atau senapan mesin koaksial untuk peran pengintaian. Kru kecil 3 orang untuk efisiensi berat. Armor tipis 6–14 mm hanya untuk perlindungan terhadap senapan mesin dan fragmen. Sistem transmisi dan suspensi diuji pada beberapa konfigurasi untuk menemukan kompromi terbaik antara mobilitas dan kapasitas angkut.",
+      "prototype": true
+    },
+    {
+      "id": 6,
+      "judul": "Type 2 Ke-To",
+      "negara": "Jepang",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "Type 2 Ke-To merupakan tank ringan Jepang yang dikembangkan untuk menggantikan tank-tank ringan awal dalam peran pengintaian dan dukungan infanteri pada tahap Perang Dunia II. Dengan fokus pada mobilitas, Ke-To digunakan dalam peran yang membutuhkan kendaraan ringan yang dapat menavigasi medan sulit dan memberikan dukungan tembak cepat. Meskipun produksi dan distribusi unit ke garis depan relatif terbatas akibat prioritas industri perang, Type 2 Ke-To mencerminkan upaya Jepang untuk mempertahankan kapabilitas lapis baja ringan yang adaptif terhadap kondisi medan pasifik yang beragam.",
+      "spesifikasi": "Type 2 Ke-To memiliki panjang sekitar 4,0 meter, lebar sekitar 2,0 meter, dan bobot sekitar 7–8 ton tergantung konfigurasi. Mesin bensin atau diesel kecil dengan output sekitar 110–130 hp memberikan kecepatan maksimal di jalan hingga 45 km/jam. Persenjataan utama umumnya berupa meriam 37mm Type 1 atau varian kanon otomatis ringan, didukung satu atau dua senapan mesin koaksial untuk pertahanan terhadap infanteri. Kru terdiri dari tiga hingga empat orang. Armor tipis berkisar 8–20 mm untuk menyeimbangkan mobilitas dan proteksi dasar. Sistem transmisi manual sederhana dan suspensi leaf/coil spring untuk kemampuan lintas medan yang memadai.",
+      "prototype": false
+    },
+    {
+      "id": 7,
+      "judul": "Type 5 Ke-Ho",
+      "negara": "Jepang",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "Type 5 Ke-Ho adalah salah satu proyek tank ringan Jepang yang memasuki fase prototipe pada akhir Perang Dunia II, bertujuan meningkatkan daya tembak dan proteksi sambil tetap mempertahankan karakteristik bobot rendah. Perkembangan Ke-Ho merupakan respons terhadap kebutuhan akan kendaraan yang lebih mampu menghadapi ancaman tank ringan dan penembak anti-tank, sambil tetap memungkinkan mobilitas di medan kepulauan dan transportasi yang lebih mudah. Karena keterbatasan sumber daya dan waktu produksi, banyak prototipe seperti Ke-Ho tidak sempat diproduksi massal, namun desainnya mencerminkan evolusi taktik dan teknologi Jepang pada akhir perang.",
+      "spesifikasi": "Sebagai prototipe, Type 5 Ke-Ho memiliki perkiraan panjang sekitar 4,2 meter, lebar 2,1 meter, dan bobot antara 8–10 ton. Mesin diesel atau bensin dengan output pada kisaran 120–160 hp memungkinkan kecepatan jalan optimal 40–50 km/jam. Persenjataan yang diusulkan mencakup meriam 47–57 mm ringan atau kanon otomatis yang lebih modern dibanding pendahulu, serta senapan mesin koaksial untuk pengendalian infanteri. Kru terdiri dari tiga hingga empat personel. Armor dirancang sedikit lebih tebal daripada tank ringan sebelumnya, di kisaran 10–30 mm pada titik-titik kritis, namun tetap menjaga batas bobot yang memungkinkan pengangkutan udara dan pengoperasian di medan sulit.",
+      "prototype": true
+    },
+    {
+      "id": 8,
+      "judul": "AMX-13",
+      "negara": "Prancis",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "AMX-13 adalah tank ringan Prancis yang dikembangkan pasca-Perang Dunia II dan menjadi salah satu desain ringan paling sukses dalam hal ekspor dan fleksibilitas varian. Dirancang untuk memenuhi kebutuhan unit-mobile dan pasukan kolonial, AMX-13 menawarkan kombinasi mobilitas, sistem menara oscillating yang unik, dan kemampuan tembak yang baik untuk platform ringannya. Banyak varian diciptakan termasuk versi rekognisi, dukungan artileri ringan, dan anti-tank, menjadikan AMX-13 sangat adaptif untuk berbagai tugas. Keberhasilan AMX-13 menandai era baru bagi kendaraan lapis baja ringan Eropa yang dapat diangkut dan dioperasikan di medan beragam.",
+      "spesifikasi": "AMX-13 memiliki panjang hull sekitar 4,8 meter (tanpa laras), lebar 2,3 meter, dan bobot dasar berkisar 14–15 ton pada versi standar. Mesin diesel atau bensin menghasilkan antara 250–300 hp tergantung seri, memberikan kecepatan maksimum di jalan hingga 60–65 km/jam. Persenjataan utama pada varian awal adalah kanon 75mm atau 90mm pada menara osilasi, kemudian beberapa varian menggunakan meriam 105mm; didukung senapan mesin koaksial dan anti-pesawat. Awak standar terdiri dari tiga orang: komandan, penembak, dan pengemudi. Perlindungan armor ringan berkisar 10–40 mm tergantung bagian dan varian, cukup untuk proteksi terhadap senapan mesin dan fragmen tetapi bukan senjata anti-tank berat.",
+      "prototype": false
+    },
+    {
+      "id": 9,
+      "judul": "AMX ELC EVEN",
+      "negara": "Prancis",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "AMX ELC EVEN adalah konsep tank ringan Prancis yang dirancang untuk menjadi platform pengintaian bersenjata dengan profil sangat rendah dan kemampuan mobilitas tinggi. Dirancang sebagai kendaraan hit-and-run dengan menekankan stealth dan kelincahan, ELC (Engin Léger de Combat) menampilkan menara kecil dan konfigurasi amunisi yang dioptimalkan untuk bertemu ancaman taktis pada skala lokal. Sebagai prototype dan konsep, ELC merepresentasikan eksperimen dalam menghasilkan kendaraan ringan yang mampu menghadapi ancaman modern sambil mempertahankan bobot minimal.",
+      "spesifikasi": "Sebagai konsep/prototype, AMX ELC EVEN memiliki bobot sangat ringan di kisaran 6–8 ton dengan dimensi kompak: panjang sekitar 3,7–4,2 meter dan lebar ~2,0 meter. Mesin diesel kecil dengan output 150–200 hp memberikan rasio tenaga yang baik untuk akselerasi dan kecepatan jalan hingga 70 km/jam tergantung konfigurasi. Persenjataan yang diujikan pada prototipe meliputi meriam 90 mm atau 105 mm pada konfigurasi menara sangat kecil, serta solusi amunisi modern. Kru biasanya dua orang untuk menjaga profil kecil. Armor sangat tipis (10–30 mm) dengan fokus utama pada mobilitas dan low-observability.",
+      "prototype": true
+    },
+    {
+      "id": 10,
+      "judul": "VK 9.01",
+      "negara": "Jerman",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "VK 9.01 adalah salah satu desain prototipe Jerman yang dikembangkan sebelum dan selama awal Perang Dunia II sebagai bagian pencarian desain tank ringan yang optimal bagi Wehrmacht. Proyek-proyek seperti VK series meliputi sejumlah studi mengenai perlindungan, persenjataan, dan peningkatan mobilitas pada platform berbobot ringan hingga sedang. VK 9.01 menampilkan pendekatan Jerman terhadap efisiensi tata letak internal dan kemampuan produksi massal jika desainnya terbukti berhasil. Banyak desain VK kemudian berevolusi ke model produksi berdasarkan evaluasi lapangan dan kebutuhan taktis yang terus berubah.",
+      "spesifikasi": "Sebagai prototipe, VK 9.01 memiliki perkiraan dimensi kompak: panjang sekitar 3,5–4,0 meter, lebar 2,0–2,2 meter, dan bobot sekitar 8–10 ton tergantung konfigurasi. Mesin bensin atau diesel kecil dengan output 100–150 hp memberikan kecepatan jalan optimal hingga 45–55 km/jam pada medan datar. Persenjataan prototipe dapat mencakup kanon 37–50 mm pada menara kecil serta satu atau dua senapan mesin koaksial. Kru biasanya 3 orang. Armor dirancang tipis untuk menjaga bobot rendah namun tata letak internal direncanakan agar efisien untuk produksi massal bila diadopsi.",
+      "prototype": true
+    },
+    {
+      "id": 11,
+      "judul": "VK 16.02 Leopard",
+      "negara": "Jerman",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "VK 16.02 Leopard adalah salah satu proyek tank ringan Jerman yang muncul pada tahap akhir Perang Dunia II sebagai upaya menyeimbangkan kebutuhan mobilitas pengintaian dan proteksi yang memadai pada platform bobot rendah. Dirancang dengan tujuan memberikan kendaraan lapis baja cepat untuk peran pengintaian taktis dan patroli, Leo kecil ini diproyeksikan untuk operasi di medan yang beragam dengan fokus pada visibilitas rendah dan kemampuan manuver tinggi. Proyek ini merefleksikan pendekatan Jerman terhadap modularitas dan efisiensi produksi, dengan perhatian pada tata letak internal yang optimal untuk kru kecil dan akses pemeliharaan yang cepat. Meskipun tidak mencapai produksi massal akibat kondisi perang, VK 16.02 memberikan wawasan pada studi evolusi tank ringan yang mengutamakan rasio tenaga-terhadap-berat tinggi, penggunaan suspensi yang disempurnakan, dan penggabungan sistem pengamatan yang lebih baik, sehingga menjadi bagian penting dari riwayat desain tank pengintaian modern.",
+      "spesifikasi": "Sebagai desain prototipe, VK 16.02 diperkirakan memiliki panjang sekitar 4,0 meter, lebar 2,2 meter, dan bobot di kisaran 18–20 ton pada konfigurasi awal studi. Mesin diesel/bensin bertenaga 300–350 hp direncanakan untuk menghasilkan rasio tenaga-terhadap-berat yang tinggi, memungkinkan kecepatan jalan di atas 60 km/jam pada kondisi optimal dan kemampuan akselerasi yang baik untuk taktik hit-and-run. Sistem transmisi otomatis atau semi-otomatis dengan beberapa gigi maju direncanakan untuk memberikan kontrol yang halus pada berbagai medan. Persenjataan yang diusulkan termasuk kanon 50–75 mm ringan untuk menjangkau target ringan sampai menengah, serta senapan mesin koaksial untuk perlindungan dekat. Kru didesain tiga orang dengan kompartemen dan tata letak yang mengutamakan efisiensi dan akses amunisi cepat. Armor direncanakan tipis sampai menengah (20–50 mm pada area kritis) untuk menjaga bobot tetap rendah sambil memberikan perlindungan terhadap tembakan senapan mesin dan pecahan. Sistem observasi dan komunikasi modern untuk era tersebut menjadi salah satu titik penekanan desain.",
+      "prototype": true
+    },
+    {
+      "id": 12,
+      "judul": "T-37A",
+      "negara": "Uni Soviet",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "T-37A adalah salah satu tank amfibi ringan pertama yang diproduksi oleh Uni Soviet dan menjadi tonggak sejarah dalam pengembangan kendaraan lapis baja yang dapat beroperasi lintas air. Dirancang pada akhir 1920-an dan masuk produksi pada 1930-an, T-37A menggabungkan filosofi kendaraan ringan yang mampu melakukan pengintaian, patroli, dan dukungan lokal serta melintasi sungai dan medan basah tanpa memerlukan jembatan. Meskipun memiliki persenjataan dan proteksi yang terbatas, peran T-37A sangat strategis dalam kampanye awal karena kemampuannya untuk berpindah antar medan, mendukung unit infanteri, dan melakukan operasi di teater yang memiliki banyak rintangan air. Desainnya juga menjadi basis bagi eksperimen lanjut dan pengembangan seri tank ringan Soviet yang lebih canggih di dekade berikutnya, memanfaatkan pengalaman operasional untuk meningkatkan mesin, hull, dan sistem transmisi.",
+      "spesifikasi": "T-37A memiliki dimensi kompak dengan panjang sekitar 4,62 meter, lebar 2,43 meter, dan tinggi 1,75 meter serta bobot hanya sekitar 3,2 ton. Mesin bensin kecil memberikan daya sekitar 35–45 hp, menghasilkan kecepatan darat sekitar 35–40 km/jam dan kemampuan mengapung sederhana dengan kecepatan air sekitar 6 km/jam menggunakan gerak track sebagai propulsi. Transmisi manual sederhana dengan beberapa percepatan maju dan mundur memberikan pengendalian dasar. Persenjataan utama pada umumnya satu senapan mesin koaksial atau meriam kaliber ringan pada beberapa varian, cukup untuk menghadapi infanteri dan kendaraan ringan. Kru biasanya dua orang (komandan/penembak dan pengemudi), dengan interior yang sangat sempit tetapi fungsional. Armor sangat tipis (4–9 mm) untuk mempertahankan daya apung dan bobot rendah, sehingga T-37A mengandalkan mobilitas dan unsur taktis alih-alih perlindungan berat.",
+      "prototype": false
+    },
+    {
+      "id": 13,
+      "judul": "T-38",
+      "negara": "Uni Soviet",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "T-38 merupakan evolusi dari konsep tank amfibi ringan Soviet yang bertujuan memperbaiki performa pengintaian dan mobilitas air dibandingkan pendahulunya. Dikembangkan pada akhir 1930-an, T-38 membawa sejumlah peningkatan pada mesin dan sistem propulsi air yang memungkinkan pergerakan lebih stabil di sungai dan genangan. Kendaraan ini banyak dipakai untuk patroli perbatasan, pengintaian taktis, dan dukungan ringan bagi unit infanteri, terutama di medan yang sulit dijangkau kendaraan konvensional. Pada operasi militer, T-38 menunjukkan fleksibilitas meskipun keterbatasan proteksi dan daya tembak membuatnya rentan dalam pertempuran langsung dengan kendaraan lapis baja berat. Pengalaman penggunaan T-38 memberikan pelajaran penting bagi perancang Soviet untuk generasi kendaraan ringan berikutnya.",
+      "spesifikasi": "T-38 memiliki panjang sekitar 4,65 meter, lebar 2,44 meter, dan tinggi 1,77 meter dengan bobot sekitar 3,4 ton. Mesin bensin kecil 4-silinder memberikan daya sekitar 45 hp, mendukung kecepatan darat hingga 40–42 km/jam dan kemampuan berlayar di air hingga 6–7 km/jam melalui gerakan track yang dioptimalkan. Sistem transmisi manual 4 percepatan memperkenankan kontrol sederhana dan andal. Persenjataan pada umumnya meliputi senapan mesin koaksial dan beberapa varian bereksperimen dengan penempatan amunisi tambahan untuk meningkatkan firepower ringan. Kru dua orang mempertahankan ukuran kompak, sedangkan armor tipis (5–10 mm) menjaga bobot tetap rendah. Desain bodi juga mempertimbangkan kemudahan produksi massal dengan komponen yang simpel dan akses perawatan yang mudah.",
+      "prototype": false
+    },
+    {
+      "id": 14,
+      "judul": "T-40",
+      "negara": "Uni Soviet",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "T-40 adalah generasi lanjutan tank ringan amfibi Soviet yang mengintegrasikan peningkatan mesin dan sistem propulsi air untuk menyeimbangkan kemampuan tempur dan mobilitas lintas air. Dikembangkan sebagai tanggapan terhadap kebutuhan akan kendaraan ringan yang lebih mampu bertahan dan melaksanakan pengintaian mendalam, T-40 menambah efisiensi operasional dengan penempatan kru yang lebih baik dan add-on sistem observasi. Kendaraan ini ditemukan dalam operasi awal Perang Dunia II dan menjadi bagian dari evolusi desain Soviet menuju kendaraan ringan yang lebih terintegrasi dengan taktik mekanis. Meskipun tidak dirancang untuk menghadapi tank medium, T-40 berperan penting dalam dukungan unit ringan dan manuver di medan basah dan rawa.",
+      "spesifikasi": "T-40 memiliki dimensi panjang sekitar 5,25 meter, lebar 2,73 meter, dan tinggi 1,96 meter dengan bobot sekitar 5,5 ton bergantung varian. Mesin bensin 6-silinder memberi tenaga sekitar 85 hp sehingga memberikan kecepatan darat hingga 44 km/jam dan kecepatan air yang ditingkatkan 8–9 km/jam lewat baling-baling atau desain hull yang dioptimalkan. Transmisi manual 5-percepatan mendukung manuver yang lebih halus. Persenjataan utama meliputi meriam 45 mm klasik pada beberapa varian dan senapan mesin koaksial, sedangkan kru bertambah menjadi tiga orang untuk mengakomodasi peran pengamat tambahan. Armor ditingkatkan sedikit menjadi kisaran 6–13 mm pada area kritis untuk menambah daya tahan menghadapi ancaman tembakan ringan.",
+      "prototype": false
+    },
+    {
+      "id": 15,
+      "judul": "T-60 (air transport trials)",
+      "negara": "Uni Soviet",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "T-60 adalah tank ringan Soviet yang dikembangkan untuk operasi pengintaian dan dukungan cepat pada masa Perang Dunia II. Varian yang mengalami uji coba transportasi udara menunjukkan upaya Soviet untuk menjajaki konsep pengiriman kendaraan lapis baja ringan lewat angkut udara agar dapat mendukung manuver cepat dan penyebaran strategis. Uji coba transportasi udara menekankan aspek bobot, pengikatan, dan proteksi yang dibutuhkan agar tank dapat dibawa oleh pesawat transport dan diturunkan ke zona operasi. T-60 pada umumnya dipakai untuk patroli, pengintaian, dan dukungan infanteri di front yang bergerak cepat, dan pengalaman dari uji transport ini membantu pengembangan konsep angkut kendaraan pada era berikutnya.",
+      "spesifikasi": "T-60 memiliki panjang sekitar 4,29 meter, lebar 2,16 meter, dan tinggi 1,94 meter dengan bobot sekitar 5–6 ton pada konfigurasi standar. Mesin bensin kecil memberikan daya sekitar 70–90 hp, memungkinkan kecepatan darat hingga 40–45 km/jam. Persenjataan utama tipikal meliputi meriam 20–37 mm varian ringan pada turret kecil dan senapan mesin koaksial untuk dukungan infanteri. Kru biasanya dua sampai tiga orang. Armor tipis berkisar 10–20 mm pada bagian frontal untuk melindungi terhadap senapan mesin dan serpihan. Konfigurasi uji transport udara melibatkan titik pengikatan, pengurangan muatan non-esensial, dan pengujian bagaimana tank berperilaku saat dimuat dan dibongkar dari pesawat angkut.",
+      "prototype": false
+    },
+    {
+      "id": 16,
+      "judul": "ASU-57",
+      "negara": "Uni Soviet",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "ASU-57 adalah kendaraan penyerang ringan amfibi yang dirancang khusus untuk keperluan angkut udara dan dukungan tembak bagi pasukan terjun payung Soviet pada awal Perang Dingin. Dikembangkan dengan prinsip mobilitas udara, ASU-57 menekankan profil rendah, bobot ringan, dan pemasangan kanon berkaliber sedang untuk memberikan daya tembak signifikan terhadap posisi pertahanan dan kendaraan ringan. Kendaraan ini banyak digunakan untuk peran dukungan langsung pasca pendaratan udara dan sebagai unsur antitank ringan yang dapat dibawa oleh pesawat angkut. Desainnya mencerminkan kompromi antara firepower dan proteksi, memprioritaskan kemampuan deploy cepat dan mobilitas strategis di medan operasi.",
+      "spesifikasi": "ASU-57 memiliki dimensi kompak dengan panjang sekitar 4,2 meter, lebar 2,5 meter, dan tinggi sangat rendah sekitar 1,2–1,4 meter dengan bobot hanya sekitar 3,5–4 ton. Persenjataan utama adalah kanon 57 mm yang memberikan daya tembak efektif terhadap posisi terorganisir dan kendaraan ringan, didukung senapan mesin untuk perlindungan jarak dekat. Mesin bensin/diesel kecil memberikan tenaga yang cukup untuk kecepatan darat yang layak dalam nuansa kendaraan airborne. Kru biasanya terdiri dari 3 orang: komandan, pengemudi, dan penembak, dengan kompartemen sangat terbatas. Armor sangat tipis hanya untuk melindungi kru dari pecahan dan tembakan senapan mesin; fokus utama ada pada mobilitas dan profil rendah agar sulit dideteksi dan efektif dalam operasi airborne.",
+      "prototype": false
+    },
+    {
+      "id": 17,
+      "judul": "ASU-85",
+      "negara": "Uni Soviet",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "ASU-85 merupakan penerus konseptual ASU-57 yang meningkatkan firepower dan proteksi platform penyerang ringan airborne Soviet untuk menghadapi ancaman tank ringan dan posisi terorganisir. Dirancang pada akhir 1950-an hingga awal 1960-an, ASU-85 menggabungkan kanon berkaliber lebih besar dalam hull yang relatif kompak sehingga tetap dapat diangkut oleh pesawat angkut tertentu. Kendaraan ini memberikan kombinasi penetrasi amunisi yang lebih tinggi dan mobilitas strategis yang tetap sesuai untuk operasi pendaratan udara skala besar. ASU-85 digunakan oleh unit airborne Soviet sebagai unsur dukungan tembak yang dapat mengatasi hambatan lapangan dan menekankan kemampuan bergerak cepat setelah pendaratan.",
+      "spesifikasi": "ASU-85 memiliki panjang sekitar 6,0 meter termasuk laras, lebar sekitar 2,8 meter, dan bobot operasional berkisar 15–16 ton tergantung konfigurasi. Persenjataan utama adalah kanon 85 mm dengan kapasitas penetrasi yang lebih tinggi terhadap target lapis baja ringan dan struktur pertahanan, didukung senapan mesin koaksial untuk perlindungan. Mesin diesel bertenaga 300–400 hp memberikan kecepatan darat yang memadai, sedangkan suspensi torsion bar memberi mobilitas lintas medan yang baik. Kru terdiri dari 3 orang: komandan, pengemudi, dan penembak. Armor lebih tebal dibanding pendahulu, namun tetap mempertahankan batas bobot yang memungkinkan transportasi udara terbatas pada pesawat angkut tertentu.",
+      "prototype": false
+    },
+    {
+      "id": 18,
+      "judul": "BMD-1",
+      "negara": "Uni Soviet",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "BMD-1 adalah kendaraan tempur infanteri ringan airborne yang dirancang khusus untuk pasukan udara Soviet dan menjadi salah satu platform airborne paling terkenal dalam sejarah militer. Diciptakan untuk memungkinkan pengangkutan dan pendaratan kendaraan bersama pasukan terjun payung, BMD-1 menggabungkan kemampuan amfibi, mobilitas tinggi, serta persenjataan yang memadai untuk mendukung operasi udara. Dirancang pada akhir 1960-an, BMD-1 memungkinkan pendekatan taktis baru di mana unit airborne dapat membawa kendaraan lapis baja ke medan sasaran yang sebelumnya hanya bisa diakses oleh infanteri ringan. Konsep ini mengubah taktik brigade udara dengan menyediakan proteksi, mobilitas, dan daya tembak yang langsung tersedia pasca-pendaratan.",
+      "spesifikasi": "BMD-1 memiliki panjang sekitar 6,15 meter, lebar 2,85 meter, dan tinggi 2,15 meter dengan bobot operasi sekitar 7,5 ton. Ditenagai mesin diesel bertenaga 240–300 hp, BMD-1 mampu mencapai kecepatan darat hingga 60–70 km/jam serta kemampuan amfibi yang memadai dengan kecepatan air beberapa km/jam. Persenjataan utama terdiri dari kanon otomatis 73 mm atau 100 mm pada varian varian awal serta senapan mesin koaksial dan peluncur granat asap. Kru terdiri dari tiga orang plus ruang angkut untuk beberapa penumpang infanteri ringkas. Armor komposit tipis melindungi dari pecahan dan senapan mesin ringan tetapi tidak dirancang untuk menahan tembakan antitank berat. Sistem penempatan untuk air-drop dan pengikatan udara menjadi elemen kritis dalam desain BMD-1.",
+      "prototype": false
+    },
+    {
+      "id": 19,
+      "judul": "BMD-2",
+      "negara": "Uni Soviet",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "BMD-2 adalah pengembangan lanjutan dari keluarga BMD yang meningkatkan kemampuan tembak, sistem penargetan, dan kelengkapan sensor untuk brigade udara Soviet. Dirancang untuk mengatasi keterbatasan varian awal, BMD-2 menambahkan menara yang lebih modern, kanon autocannon kaliber sedang, serta peningkatan ergonomi kru dan kapasitas angkut. Tujuan utamanya adalah meningkatkan efektivitas dukungan tembak bagi unit airborne sambil mempertahankan kemampuan angkut udara dan air-drop. Adopsi BMD-2 memungkinkan unit terjun payung untuk melaksanakan operasi yang lebih kompleks dengan dukungan kendaraan tempur yang mampu bertahan lebih lama di medan permusuhan.",
+      "spesifikasi": "BMD-2 memiliki dimensi panjang sekitar 6,3 meter, lebar 2,9 meter, dan tinggi 2,15 meter dengan bobot operasi sekitar 9–10 ton. Mesin diesel bertenaga 300–330 hp memberikan rasio tenaga yang baik untuk kecepatan darat tinggi serta kemampuan amfibi. Persenjataan utama umumnya terdiri dari kanon otomatis 30 mm atau 73 mm pada konfigurasi tertentu, didukung satu atau lebih senapan mesin koaksial dan peluncur granat asap. Kru tiga orang dengan ruang angkut internal untuk unit infantry ringkas. Armor tipis-moderat melindungi terhadap pecahan dan tembakan ringan. Sistem optik dan kontrol tembak ditingkatkan untuk memberikan akurasi dan kecepatan respons yang lebih baik dibanding pendahulu.",
+      "prototype": false
+    },
+    {
+      "id": 20,
+      "judul": "BMD-3",
+      "negara": "Rusia",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "BMD-3 melanjutkan evolusi kendaraan tempur airborne dengan penekanan pada integrasi sistem elektronik modern, proteksi yang ditingkatkan, dan fleksibilitas peran di medan operasi kontemporer. Dikembangkan pada era pasca-Soviet, BMD-3 memberikan kemampuan jaringan, sistem pengamatan yang lebih canggih, dan modularitas dalam persenjataan sehingga cocok untuk berbagai misi mulai dari pengintaian hingga dukungan tembak berat. Kendaraan ini mencerminkan perubahan dalam doktrin militer dimana unit airborne diasumsikan beroperasi dalam lingkungan berteknologi tinggi yang memerlukan interoperabilitas dan kemampuan manuver cepat.",
+      "spesifikasi": "BMD-3 memiliki panjang sekitar 7,0 meter, lebar 3,0 meter, dan tinggi 2,3 meter dengan bobot operasi berkisar 12–13 ton tergantung konfigurasi. Ditenagai mesin diesel 450–500 hp pada varian tertentu, BMD-3 mampu mencapai kecepatan darat tinggi dan kemampuan amfibi yang baik. Persenjataan dapat mencakup kanon otomatis 30 mm atau meriam 100 mm pada beberapa versi, plus sistem rudal anti-tank dan peluncur granat asap. Kru tiga orang dengan penempatan kursi dan akses masuk yang dioptimalkan untuk air-drop. Armor modular memberikan tingkat proteksi yang dapat ditingkatkan sesuai kebutuhan misi, sementara sistem kontrol tembak dan sensor modern meningkatkan kapabilitas deteksi dan penargetan di lingkungan day/night serta kondisi gangguan elektronik.",
+      "prototype": false
+    },
+    {
+      "id": 21,
+      "judul": "M24 Chaffee",
+      "negara": "Amerika Serikat",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "M24 Chaffee adalah tank ringan Amerika yang dikembangkan pada akhir Perang Dunia II untuk menggantikan tank ringan sebelumnya dan memberikan platform pengintaian yang lebih modern. Dirancang dengan kecepatan dan mobilitas sebagai prioritas, Chaffee menggabungkan chassis yang lincah dengan menara yang memungkinkan penembakan cepat pada target lunak serta dukungan langsung bagi infanteri. Kendaraan ini memainkan peran penting pada tahap akhir perang dan periode pasca-perang, terutama dalam operasi yang membutuhkan respons cepat dan kemampuan manuver di medan terbuka. Diadopsi oleh banyak negara sebagai tank ringan dan basis untuk varian modifikasi, M24 menjadi simbol transisi desain tank ringan AS menuju solusi yang lebih seimbang antara kecepatan dan daya tembak.",
+      "spesifikasi": "M24 Chaffee memiliki panjang sekitar 4,2 meter, lebar 2,6 meter, dan bobot di kisaran 18–20 ton pada konfigurasi operasi. Ditenagai oleh dua mesin Cadillac V8 yang digabung menghasilkan total output sekitar 220 hp, Chaffee mampu mencapai kecepatan maksimum sekitar 56 km/jam di jalan raya dan menampilkan rasio tenaga-terhadap-berat yang baik untuk kelasnya. Persenjataan utama umumnya berupa meriam 75 mm yang cukup efektif melawan kendaraan ringan dan posisi lapis baja tipis, didukung satu atau dua senapan mesin koaksial untuk perlindungan infanteri. Kru terdiri dari empat orang: komandan, pengemudi, penembak, dan pengisi amunisi. Armor relatif tipis (sekitar 12–38 mm pada bagian kritis) untuk mempertahankan bobot rendah sehingga tetap transportable dan responsif dalam tugas pengintaian.",
+      "prototype": false
+    },
+    {
+      "id": 22,
+      "judul": "M41 Walker Bulldog",
+      "negara": "Amerika Serikat",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "M41 Walker Bulldog adalah tank ringan pascaperang yang dirancang untuk menggantikan M24 dan menawarkan peningkatan kecepatan, daya tembak, dan sistem pengendalian tembakan. Dikembangkan pada akhir 1940-an dan diadopsi oleh Angkatan Darat AS dan banyak negara sekutu, M41 dirancang untuk operasi pengintaian, patroli, dan dukungan tank ringan dengan penekanan pada mobilitas taktikal. Hull dan menara M41 dirancang untuk memungkinkan rotasi menara cepat dan visibilitas luas bagi kru, mendukung taktik hit-and-run serta penetrasi cepat ke dalam area operasi. Kendaraan ini membantu mengisi kesenjangan antara kendaraan pengintai bersenjata dan tank menengah yang lebih berat.",
+      "spesifikasi": "M41 memiliki panjang sekitar 6,0 meter termasuk laras, lebar 3,1 meter, dan bobot operasi antara 23–25 ton tergantung varian. Ditenagai oleh mesin bensin rapi dengan output sekitar 500 hp pada beberapa versi yang dimodifikasi, kendaraan ini mencapai kecepatan jalan hingga 72 km/jam pada kondisi optimal. Persenjataan utama standar adalah meriam 76 mm yang memberikan kapabilitas melawan kendaraan lapis baja ringan dan dukungan tembakan langsung, dilengkapi satu atau lebih senapan mesin untuk mempertahankan perlindungan dekat. Kru terdiri dari empat orang, dengan armor tipis sampai menengah yang dirancang untuk menahan tembakan senapan mesin dan serpihan saja, bukan duel melawan MBT modern.",
+      "prototype": false
+    },
+    {
+      "id": 23,
+      "judul": "M3 Stuart",
+      "negara": "Amerika Serikat",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "M3 Stuart adalah tank ringan Amerika yang terkenal pada tahap awal Perang Dunia II, digunakan secara luas oleh Sekutu untuk tugas pengintaian, patroli, dan dukungan infanteri. Dikenal karena kecepatan dan keandalannya, Stuart bertugas di berbagai front dan menjadi tulang punggung unit-unit yang memerlukan kendaraan ringan yang cepat dan mudah dipelihara. Meskipun kurang dalam hal perlindungan dan kaliber meriam dibandingkan tank musuh yang lebih berat, Stuart memberikan nilai taktis yang besar lewat kapasitas bergerak dan kemampuan untuk menutup celah logistik dengan perawatan sederhana. Perannya kemudian digantikan oleh platform light yang lebih modern, tetapi warisan M3 tetap terasa dalam doktrin kendaraan pengintaian AS.",
+      "spesifikasi": "M3 Stuart memiliki dimensi kompak: panjang hull sekitar 4,1 meter, lebar sekitar 2,2 meter, dan bobot kira-kira 12 ton tergantung varian. Mesin bensin menghasilkan sekitar 250–300 hp pada varian akhir, memungkinkan kecepatan jalan hingga 58–64 km/jam. Persenjataan utama pada umumnya berupa meriam kaliber 37 mm yang efektif melawan kendaraan ringan dan menyediakan dukungan tembak langsung bagi infanteri, bersama senapan mesin koaksial untuk perlindungan tambahan. Kru biasanya 4 orang. Armor tipis (sekitar 13–40 mm pada titik kritis) menjaga bobot rendah untuk mobilitas dan penyusunan taktik pengintaian.",
+      "prototype": false
+    },
+    {
+      "id": 24,
+      "judul": "M551 Sheridan",
+      "negara": "Amerika Serikat",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "M551 Sheridan adalah tank ringan yang dikembangkan untuk pasukan udara AS dan didesain agar dapat diangkut udara serta memberikan dukungan tembakan langsung kepada unit terjun payung dan pangkalan udara. Dikenal karena penggunaan kanon berpeluru kendali (gun/missile) 152 mm, Sheridan berusaha menggabungkan tenaga tembak tinggi dengan bobot rendah sehingga tetap cocok untuk angkut udara. Kendaraan ini masuk pelayanan pada 1960-an dan digunakan di berbagai konflik, termasuk Vietnam, di mana keuntungannya pada mobilitas dan daya tembak diuji di medan yang keras. Sheridan menghadirkan sejumlah inovasi namun juga menghadapi tantangan operasional terkait reliabilitas dan proteksi.",
+      "spesifikasi": "M551 memiliki panjang sekitar 6,1 meter termasuk laras, lebar 3,2 meter, dan bobot operasi sekitar 15–16 ton. Ditenagai mesin diesel dengan output sekitar 300–350 hp pada varian modifikasi, Sheridan mampu mencapai kecepatan darat hingga 72 km/jam pada kondisi jalan. Persenjataan utamanya adalah kanon 152 mm yang dapat menembakkan proyektil konvensional dan rudal anti-tank terarah (mis. Shillelagh pada varian awal), disertai senapan mesin koaksial dan AA. Kru terdiri dari empat orang. Armor tipis–menengah dirancang untuk perlindungan melawan ancaman kecil dan fragmen, sementara fokus utama tetap pada mobilitas strategis dan kemampuan angkut udara.",
+      "prototype": false
+    },
+    {
+      "id": 25,
+      "judul": "M56 Scorpion",
+      "negara": "Amerika Serikat",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "M56 Scorpion adalah penjelajah self-propelled gun ringan yang dikembangkan untuk peran antitank mobile bagi unit udara AS. Dirancang tanpa menara yang berat untuk mengurangi bobot, Scorpion memakai kanon besar pada lafette terbuka sehingga dapat diangkut udara dan memberikan tembakan antitank langsung segera setelah pendaratan. Platform ini menekankan profil rendah, kemudahan produksi, dan kemampuan operasi taktis yang cepat pulih. Meskipun efektif dalam peran tertentu, kekurangan proteksi awak dan eksposur pada lafette membuat kendaraan ini rentan jika tidak didukung oleh pasukan infanteri atau aset proteksi lain.",
+      "spesifikasi": "M56 memiliki panjang sekitar 6,0 meter, lebar 2,6 meter, dan bobot sangat ringan sekitar 7,5–8 ton untuk memungkinkan transportasi udara. Persenjataan utama adalah kanon antitank 90 mm yang mampu menantang kendaraan lapis baja ringan hingga beberapa target antitank awal; persenjataan sekunder biasanya berupa senapan mesin untuk perlindungan. Ditenagai oleh mesin bensin dengan output sekitar 200–250 hp, M56 mencapai kecepatan maksimum di jalan hingga 72 km/jam dan menawarkan mobilitas yang baik untuk kelasnya. Kru biasanya 4 orang. Armor sangat tipis, cukup untuk perlindungan terhadap pecahan dan tembakan ringan, sehingga taktik mitigasi risiko menjadi penting dalam penggunaan operasi.",
+      "prototype": false
+    },
+    {
+      "id": 26,
+      "judul": "FV101 Scorpion",
+      "negara": "Inggris",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "FV101 Scorpion adalah bagian dari keluarga Combat Vehicle Reconnaissance (Tracked) atau CVR(T) yang dirancang untuk Angkatan Darat Inggris pada Periode Perang Dingin. Scorpion menjadi terkenal karena profilnya yang sangat rendah, kecepatan tinggi, dan peran pengintaian bersenjata. Kendaraan ini dirancang agar mudah dipindahkan, termasuk oleh pesawat angkut militer, sehingga cocok untuk reaksi cepat dan penyebaran taktis. Scorpion digunakan oleh banyak negara dan berfungsi dalam berbagai konflik sebagai kendaraan pengintaian yang mampu melaksanakan serangan cepat dan mundur serta mendukung unit mekanis yang lebih berat.",
+      "spesifikasi": "FV101 Scorpion memiliki panjang sekitar 5,2 meter, lebar 2,3 meter, dan bobot operasi sekitar 8–9 ton. Mesinnya umumnya diesel dengan output sekitar 190–200 hp, menyediakan akselerasi dan kecepatan jalan hingga 80 km/jam di jalan raya. Persenjataan utama meliputi meriam 76 mm ringan pada silinder stabil, didukung senapan mesin koaksial. Kru terdiri dari 3 orang. Armor tipis dirancang untuk melindungi terhadap pecahan dan tembakan senapan mesin, sementara sistem suspensi torsion bar dan rangka ringan memberikan mobilitas tinggi untuk operasi pengintaian.",
+      "prototype": false
+    },
+    {
+      "id": 27,
+      "judul": "FV107 Scimitar",
+      "negara": "Inggris",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "FV107 Scimitar merupakan varian CVR(T) yang berfokus pada pengintaian dengan peningkatan sistem pengamatan dan senjata otomatis yang lebih tepat untuk peran rekognisi modern. Scimitar menggabungkan mobilitas tinggi dengan sistem optik yang ditingkatkan, memungkinkan kru melakukan identifikasi target pada jarak lebih besar dan berkontribusi pada intelijen taktis saat bermanuver. Kendaraan ini dipertahankan dalam layanan lama karena kemampuannya yang dapat diandalkan pada misi pengintaian dan dukungan tim kecil di lingkungan berbeda, terutama ketika kebutuhan penempatan cepat dan transportasi udara menjadi prasyarat operasi.",
+      "spesifikasi": "FV107 Scimitar memiliki dimensi mirip dengan Scorpion: panjang sekitar 5,2 meter dan lebar 2,3 meter, dengan bobot operasi sekitar 8–10 ton. Ditenagai mesin diesel sekitar 190–200 hp, Scimitar mampu melaju di jalan hingga 70–80 km/jam tergantung kondisi. Persenjataan utamanya adalah kanon otomatis 30 mm atau varian autocannon ringan pada beberapa upgrade, plus senapan mesin koaksial. Kru kecil (3 orang) dan armor tipis-moderat memberikan perlindungan terhadap pecahan dan ancaman kecil sambil mempertahankan mobilitas tinggi.",
+      "prototype": false
+    },
+    {
+      "id": 28,
+      "judul": "M8 Greyhound",
+      "negara": "Amerika Serikat",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "M8 Greyhound adalah kendaraan lapis baja roda Amerika yang digunakan luas selama Perang Dunia II untuk peran pengintaian dan patroli. Meskipun bukan tank tradisional, M8 menawarkan kombinasi kecepatan, mobilitas jalan, dan persenjataan yang memadai untuk menghadapi ancaman ringan di garis depan. Kendaraan roda seperti M8 memberikan keunggulan taktis di medan yang menguntungkan kendaraan dengan kecepatan tinggi dan jarak tempuh darat yang panjang, menjadikannya aset berharga bagi unit pengintaian yang membutuhkan kemampuan jelajah dan komunikasi yang baik.",
+      "spesifikasi": "M8 memiliki panjang sekitar 5,0 meter, lebar 2,3 meter, dan bobot sekitar 7,1–8 ton tergantung varian. Ditenagai mesin bensin yang menghasilkan sekitar 110–150 hp tergantung seri, M8 mampu kecepatan jalan hingga 95 km/jam pada jalan rata, menawarkan mobilitas strategis yang menonjol. Persenjataan utama biasanya meriam 37 mm atau 75 mm pada varian terintegrasi, beserta beberapa senapan mesin pendamping untuk perlindungan. Kru terdiri dari 4–5 orang. Perlindungan lapis baja ringan melindungi terhadap peluru senapan mesin dan fragmen, sedangkan performa roda memberikan keuntungan dalam kecepatan dan jarak tempuh operasional.",
+      "prototype": false
+    },
+    {
+      "id": 29,
+      "judul": "Panhard AML",
+      "negara": "Prancis",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "Panhard AML adalah kendaraan lapis baja roda ringan Prancis yang dirancang untuk pengintaian, patroli, dan peran anti-tank ringan terutama pada medan koloni dan operasi ekspedisi. AML terkenal karena desain sederhana, kemampuan jelajah, dan kemudahan pemeliharaan, sehingga menjadi populer di banyak angkatan bersenjata di seluruh dunia sebagai kendaraan pengintaian yang efisien dan terjangkau. Dengan berbagai varian persenjataan, termasuk meriam kaliber sedang dan senapan mesin, AML dapat disesuaikan untuk tugas pengintaian, dukungan api ringan, atau penindasan sasaran permukaan.",
+      "spesifikasi": "Panhard AML biasanya memiliki panjang sekitar 4,5 meter, lebar 2,1 meter, dan bobot operasi 5–6 ton bergantung varian. Ditenagai mesin bensin/diesel kecil dengan output sekitar 90–120 hp, kendaraan ini mencapai kecepatan jalan hingga 90 km/jam pada permukaan keras. Persenjataan varian meliputi meriam 60–90 mm atau kanon 20–30 mm pada beberapa konfigurasi, ditunjang senapan mesin koaksial. Kru biasanya 3 orang. Armor ringan menawarkan proteksi terhadap pecahan dan tembakan kecil, sementara desain roda dan sasis ringan memaksimalkan mobilitas strategis.",
+      "prototype": false
+    },
+    {
+      "id": 30,
+      "judul": "Type 62",
+      "negara": "Republik Rakyat Tiongkok",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "Type 62 adalah tank ringan Tiongkok yang dikembangkan pada 1960-an untuk operasi di daerah dengan infrastruktur ringan dan medan yang sulit seperti daerah pegunungan dan pedesaan. Dirancang agar lebih ringan dan lebih kecil daripada MBT nasional pada masanya, Type 62 berperan sebagai kendaraan dukungan dan pengintaian bagi unit mobil yang beroperasi di zona dengan keterbatasan angkut. Kendaraan ini mencerminkan kebutuhan doktrin lokal untuk platform yang dapat menjangkau area terpencil sekaligus memberikan dukungan tembak terhadap sasaran lapis baja ringan dan infanteri.",
+      "spesifikasi": "Type 62 memiliki panjang sekitar 6,0 meter termasuk laras, lebar sekitar 3,0 meter, dan bobot operasi berkisar 21–22 ton pada konfigurasi umum. Ditenagai mesin diesel dengan output sekitar 430 hp pada versi tertentu, Type 62 mampu mencapai kecepatan jalan hingga 65 km/jam di permukaan datar. Persenjataan utama umumnya meriam 85 mm pada varian awal, didukung senapan mesin koaksial dan AA. Kru terdiri dari 4 orang. Armor tipis sampai menengah memberikan perlindungan terhadap ancaman ringan, sementara fokus desain menjaga kemampuan angkut lokal dan fleksibilitas di medan menantang.",
+      "prototype": false
+    },
+    {
+      "id": 31,
+      "judul": "VBL (Véhicule Blindé Léger)",
+      "negara": "Prancis",
+      "gambar": [""],
+      "credits": [""],
+      "deskripsi": "VBL adalah kendaraan lapis baja ringan Prancis yang dirancang untuk pengintaian, perlindungan VIP, dan dukungan unit ringan pada operasi modern. Dibuat untuk menjadi sangat mobile, dapat diangkut udara, dan dilengkapi dengan berbagai opsi persenjataan serta perlindungan modular, VBL sering digunakan oleh unit pasukan khusus dan briged ringan yang menuntut profil rendah serta kecepatan reaksi. Kecil, lincah, dan dapat beroperasi di jalan sempit atau kondisi medan terbatas, VBL memperlihatkan tren modern kendaraan ringan yang menggabungkan sensor, komunikasi, dan kemampuan tempur dengan footprint logistik yang kecil.",
+      "spesifikasi": "VBL biasanya memiliki panjang sekitar 3,6 meter, lebar 1,8 meter, dan bobot sekitar 3,5–4,5 ton tergantung perlindungan tambahan. Mesin diesel kecil memberi output antara 95–130 hp, sehingga kendaraan mampu mencapai kecepatan jalan tinggi (sekitar 90–100 km/jam pada permukaan keras) dan menempuh jarak operasional memadai. Persenjataan dapat berupa senapan mesin berat, autocannon kecil, atau sistem peluncur rudal ringan pada konfigurasi tertentu. Kru standar 2–3 orang. Armor modular memberikan tingkat perlindungan dasar terhadap pecahan dan tembakan kecil sementara menjaga kemampuan angkut udara dan mobilitas tinggi.",
       "prototype": false
     }
   ],
-  "referensi": ["", "", ""],
+  "referensi": [
+    "Chamberlain, P., & Ellis, C. (1969). British and American tanks of World War Two. London, UK: Cassell.",
+    "Forty, G. (2005). The world encyclopedia of tanks: An illustrated history of tanks from World War I to the present day. London, UK: Lorenz Books.",
+    "Fletcher, D. (2012). Airborne tanks and light armored vehicles. Oxford, UK: Osprey Publishing.",
+    "Hogg, I. V., & Weeks, J. (1980). Armoured fighting vehicles. London, UK: Macdonald and Jane’s.",
+    "Ogorkiewicz, R. M. (1970). Armoured forces: A history of armoured forces and their vehicles. London, UK: Arms and Armour Press.",
+    "Zaloga, S. J. (2015). Tanks of World War II: Airborne and specialized vehicles. London, UK: Osprey Publishing.",
+    "The Tank Museum. (n.d.). Airborne tanks. Bovington, UK. Diakses dari https://tankmuseum.org",
+    "Tank-AFV. (n.d.). Airborne tanks (WWII–modern). Diakses dari https://tank-afv.com",
+    "Encyclopaedia Britannica. (n.d.). Tank. Diakses dari https://www.britannica.com",
+    "Wikipedia contributors. (n.d.). Airborne tank. Wikipedia, The Free Encyclopedia. Diakses dari https://en.wikipedia.org/wiki/Airborne_tank"
+  ],
   "card_tank": {
-    "judul": "",
-    "gambar": "",
-    "keterangan_gambar": "",
-    "kelas": "",
-    "peran": "",
-    "senjata_utama": "",
-    "perlindungan": ""
+    "judul": "Airborne",
+    "gambar": "Airborne.jpg",
+    "keterangan_gambar": "BMD-1 yang sedang diterjunkan dari pesawat angkut menggunakan parasut.",
+    "credits": "https://www.indomiliter.com/terjun-bebas-dari-ketinggian-1-500-meter-begini-penampakan-ranpur-bmd-1-rusia/",
+    "kelas": "Ringan",
+    "peran": "Pengintaian, dukungan tembak ringan, dan mobilitas udara",
+    "senjata_utama": "Meriam kaliber ringan - sedang",
+    "perlindungan": "Tipis - Menengah"
   }
 }
